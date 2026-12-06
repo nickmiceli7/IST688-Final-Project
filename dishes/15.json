@@ -1,0 +1,679 @@
+{
+  "restaurant_id": 15,
+  "restaurant_name": "The York",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:18",
+  "dishes": [
+    {
+      "dish_id": "15-1",
+      "restaurant_id": 15,
+      "name": "Middleneck Clams - 1/2 DZ",
+      "description": "Raw -or- Steamed",
+      "section": "Raw Bar",
+      "price": 11.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-2",
+      "restaurant_id": 15,
+      "name": "Middleneck Clams - DZ",
+      "description": "Raw -or- Steamed",
+      "section": "Raw Bar",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-3",
+      "restaurant_id": 15,
+      "name": "Shrimp Tempura Roll",
+      "description": "Tempura Shrimp, Flamin' Hot Cheetos, Avocado, Carrot, Cucumber, Jalapeno, Thai Chili Sauce, Sriracha, Black Sesame Seed",
+      "section": "Raw Bar",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-4",
+      "restaurant_id": 15,
+      "name": "Bacon Cheeseburger Mac 'n Cheese",
+      "description": "Ground Beef, Bacon, Tri-Blend Cheese",
+      "section": "Starters",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-5",
+      "restaurant_id": 15,
+      "name": "Bone Marrow",
+      "description": "Gorgonzola, Onion Jam, Panko, Cran-Apple Chutney, Crostini",
+      "section": "Starters",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-6",
+      "restaurant_id": 15,
+      "name": "Cast Iron Meatballs (4)",
+      "description": "Marinara, Ricotta, Parmesan Cheese, Crostini",
+      "section": "Starters",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-7",
+      "restaurant_id": 15,
+      "name": "Chicken Tacos",
+      "description": "Corn Pico de Gallo, Fresno Creme, Pepper Jack, Corn Tortilla",
+      "section": "Starters",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-8",
+      "restaurant_id": 15,
+      "name": "Crab Rangoons",
+      "description": "Lump Crab, Cream Cheese, Sweet and Sour Sauce",
+      "section": "Starters",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-9",
+      "restaurant_id": 15,
+      "name": "Flatbread - Chicken Bacon Ranch",
+      "description": "Chicken, Bacon, Ranch, Mozzarella, Buffalo Drizzle",
+      "section": "Starters",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-10",
+      "restaurant_id": 15,
+      "name": "Flatbread - Meat & Cheese",
+      "description": "San Marzano Tomato Sauce, Soppressata, Prosciutto, Mozzarella, Cherry Peppers",
+      "section": "Starters",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-11",
+      "restaurant_id": 15,
+      "name": "Flatbread - Spinach Artichoke",
+      "description": "Spinach, Artichoke, Mozzarella, Cream Cheese, Pecorino Romano",
+      "section": "Starters",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-12",
+      "restaurant_id": 15,
+      "name": "Gorgonzola Fondue",
+      "description": "Served with House Chips",
+      "section": "Starters",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-13",
+      "restaurant_id": 15,
+      "name": "Poutine",
+      "description": "Braised Short Rib, Beef Gravy, Cheddar Cheese Curds, Bacon, Fries",
+      "section": "Starters",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-14",
+      "restaurant_id": 15,
+      "name": "Tenderloin Skewers (3)",
+      "description": "Adobo Marinade, Ginger, Jalapeno, & Carrot Slaw",
+      "section": "Starters",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-15",
+      "restaurant_id": 15,
+      "name": "Tuna Poke Rice Cakes",
+      "description": "Crispy Rice Cake, Ponzu, Tuna, Avocado, Sesame Seeds, Scallions, Jalapeno, Sriracha Aioli",
+      "section": "Starters",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-16",
+      "restaurant_id": 15,
+      "name": "Wings",
+      "description": "",
+      "section": "Starters",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-17",
+      "restaurant_id": 15,
+      "name": "Togarashi Ahi Tuna",
+      "description": "",
+      "section": "Starters",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-18",
+      "restaurant_id": 15,
+      "name": "Wedge",
+      "description": "Iceberg Lettuce, Egg, Bacon, Fried onions, Cherry Heirloom Tomatoes, Blue Cheese",
+      "section": "Soup & Salads",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-19",
+      "restaurant_id": 15,
+      "name": "Caesar - Small",
+      "description": "Romaine Hearts, Grated Parmesan, Sriracha Breadcrumbs, White Anchovy, Lemon, Ancho-Chili Dressing",
+      "section": "Soup & Salads",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-20",
+      "restaurant_id": 15,
+      "name": "Caesar - Large",
+      "description": "Romaine Hearts, Grated Parmesan, Sriracha Breadcrumbs, White Anchovy, Lemon, Ancho-Chili Dressing",
+      "section": "Soup & Salads",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-21",
+      "restaurant_id": 15,
+      "name": "Burrata Caprese",
+      "description": "Heirloom Cherry Tomatoes, Burrata, Arugula, Balsamic-Truffle Drizzle",
+      "section": "Soup & Salads",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-22",
+      "restaurant_id": 15,
+      "name": "The York Cobb",
+      "description": "Romaine Hearts, Egg, Bacon, Cucumber, Heirloom Cherry Tomatoes, Avocado, Bleu Cheese Crumbles, House Vinaigrette",
+      "section": "Soup & Salads",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-23",
+      "restaurant_id": 15,
+      "name": "SML York Cobb Salad",
+      "description": "",
+      "section": "Soup & Salads",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-24",
+      "restaurant_id": 15,
+      "name": "House Salad",
+      "description": "",
+      "section": "Soup & Salads",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-25",
+      "restaurant_id": 15,
+      "name": "Soup",
+      "description": "",
+      "section": "Soup & Salads",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-26",
+      "restaurant_id": 15,
+      "name": "Fish & Chips",
+      "description": "",
+      "section": "Sandwiches",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-27",
+      "restaurant_id": 15,
+      "name": "Nashville Hot Chicken",
+      "description": "Nashville Hot Fried Chicken Breast, Slab Bacon, Lettuce, Tomato, Avocado-Ranch, Brioche, Fries",
+      "section": "Sandwiches",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-28",
+      "restaurant_id": 15,
+      "name": "The York Burger",
+      "description": "1/2 lb. Tri-Blend Patty (Short Rib, Sirloin, & Chuck), Fried Onions, Slab Bacon, Shaved Lettuce, Tomato Slice, House Sauce, Cheddar, Brioche, Fries",
+      "section": "Sandwiches",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-29",
+      "restaurant_id": 15,
+      "name": "Blackened Scallops",
+      "description": "U-10 Scallops (4), Spanish Rice, Cherry Heirloom Pico de Gallo, Chimichurri",
+      "section": "Entrees",
+      "price": 40.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-30",
+      "restaurant_id": 15,
+      "name": "Calabrian Rigate",
+      "description": "Pipette Rigate Pasta, Chicken, Calabrian Chili Paste, Serrano Peppers, Garlic, Onion, Blistered Heirloom Cherry Tomatoes, Vodka Cream Sauce, Crostini",
+      "section": "Entrees",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-31",
+      "restaurant_id": 15,
+      "name": "Filet Mignon 8oz",
+      "description": "Certified Angus 35 Day Aged Served with Chef's Butter & Choice of Sauce",
+      "section": "Entrees",
+      "price": 60.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-32",
+      "restaurant_id": 15,
+      "name": "Halibut",
+      "description": "Prosciutto Wrapped, Mashed Potatoes, Asparagus, Garlic Cream",
+      "section": "Entrees",
+      "price": 48.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-33",
+      "restaurant_id": 15,
+      "name": "Linguine Catalan",
+      "description": "Jumbo Shrimp, Middleneck Clams, Chorizo, Chili Flakes, Bread Crumbs, White Wine-Garlic-Butter Sauce, Crostini",
+      "section": "Entrees",
+      "price": 36.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-34",
+      "restaurant_id": 15,
+      "name": "NY Strip 14oz",
+      "description": "Certified Angus 35 Day Aged Served with Chef's Butter & Choice of Sauce",
+      "section": "Entrees",
+      "price": 52.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-35",
+      "restaurant_id": 15,
+      "name": "Pork Chop",
+      "description": "12oz Bone-In Center Cut Berkshire Pork Chop, Gochujang Rub, Fried Rice, Fried Egg",
+      "section": "Entrees",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-36",
+      "restaurant_id": 15,
+      "name": "Ribeye 24oz",
+      "description": "Certifed Angus, 35 Day Aged, Roasted Bone Marrow",
+      "section": "Entrees",
+      "price": 69.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-37",
+      "restaurant_id": 15,
+      "name": "Salmon",
+      "description": "Everything Crust, Lemon Herb Cous Cous, Dill Crème Fraiche",
+      "section": "Entrees",
+      "price": 32.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-38",
+      "restaurant_id": 15,
+      "name": "Short Rib Ravioli",
+      "description": "Bordelaise, Wild Mushroom Duxelle, Horseradish Creme",
+      "section": "Entrees",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-39",
+      "restaurant_id": 15,
+      "name": "Tanglewood Chicken",
+      "description": "Tanglewood Farms Free-Range Chicken Breast, Pan-Seared Crispy Skin, Collard Greens, Mashed Potatoes, Gravy, Diced Fried Ham",
+      "section": "Entrees",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-40",
+      "restaurant_id": 15,
+      "name": "Truffle Strozzapretti",
+      "description": "Strozzapretti Pasta, Sweet Italian Sausage, Wile Mushroom Blend, Asparagus, Parmesan-Truffle Cream Sauce, Crostini",
+      "section": "Entrees",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-41",
+      "restaurant_id": 15,
+      "name": "6oz Cold Water Lobster Tail",
+      "description": "",
+      "section": "Sides",
+      "price": 29.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-42",
+      "restaurant_id": 15,
+      "name": "Asparagus",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-43",
+      "restaurant_id": 15,
+      "name": "Brussels Sprouts",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-44",
+      "restaurant_id": 15,
+      "name": "Chicken Breast",
+      "description": "",
+      "section": "Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-45",
+      "restaurant_id": 15,
+      "name": "Collard Greens",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-46",
+      "restaurant_id": 15,
+      "name": "Creamed Spinach",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-47",
+      "restaurant_id": 15,
+      "name": "French Fries",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-48",
+      "restaurant_id": 15,
+      "name": "Kimchi Fried Rice",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-49",
+      "restaurant_id": 15,
+      "name": "Mac & Cheese",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-50",
+      "restaurant_id": 15,
+      "name": "Mashed Potatoes",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-51",
+      "restaurant_id": 15,
+      "name": "Sautéed Mushrooms",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-52",
+      "restaurant_id": 15,
+      "name": "Sautéed Onions",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-53",
+      "restaurant_id": 15,
+      "name": "Sautéed Spinach",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-54",
+      "restaurant_id": 15,
+      "name": "Spanish Rice",
+      "description": "",
+      "section": "Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-55",
+      "restaurant_id": 15,
+      "name": "Truffle Parmesan Fries",
+      "description": "",
+      "section": "Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-56",
+      "restaurant_id": 15,
+      "name": "Crostinis",
+      "description": "",
+      "section": "Sides",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-57",
+      "restaurant_id": 15,
+      "name": "Extra Sauce",
+      "description": "",
+      "section": "Sides",
+      "price": 0.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-58",
+      "restaurant_id": 15,
+      "name": "Potato Chips",
+      "description": "",
+      "section": "Sides",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-59",
+      "restaurant_id": 15,
+      "name": "BYO-Dessert/Cake Cutting Fee",
+      "description": "",
+      "section": "Desserts",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-60",
+      "restaurant_id": 15,
+      "name": "Cookie A La Mode",
+      "description": "",
+      "section": "Desserts",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-61",
+      "restaurant_id": 15,
+      "name": "Strawberry Rhubarb Crumble",
+      "description": "",
+      "section": "Desserts",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-62",
+      "restaurant_id": 15,
+      "name": "Graham Crackers",
+      "description": "",
+      "section": "Desserts",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-63",
+      "restaurant_id": 15,
+      "name": "S'mores Skillet",
+      "description": "",
+      "section": "Desserts",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-64",
+      "restaurant_id": 15,
+      "name": "Seasonal Cheesecake",
+      "description": "",
+      "section": "Desserts",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-65",
+      "restaurant_id": 15,
+      "name": "Gluten Free Belgian Chocolate Cake",
+      "description": "",
+      "section": "Desserts",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-66",
+      "restaurant_id": 15,
+      "name": "Vanilla Ice Cream (2)",
+      "description": "",
+      "section": "Desserts",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "15-67",
+      "restaurant_id": 15,
+      "name": "Chocolate Panna Cotta",
+      "description": "",
+      "section": "Desserts",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

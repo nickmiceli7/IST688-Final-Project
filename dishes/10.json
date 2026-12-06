@@ -1,0 +1,1437 @@
+{
+  "restaurant_id": 10,
+  "restaurant_name": "Big Fella’s",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:14",
+  "dishes": [
+    {
+      "dish_id": "10-1",
+      "restaurant_id": 10,
+      "name": "Chubs Big Back Meal",
+      "description": "The Chubs Big Back Meal consist of our crispy fries on the bottom with our saucy Cajun pasta on top. Then we add 5 hot honey wings on top of everything with our Edball seasoning. The meal comes with the Chubs Drink. The Meal comes exactly this way. NO adjustments allow. The Chubs way only!",
+      "section": "",
+      "price": 29.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-2",
+      "restaurant_id": 10,
+      "name": "Little Fellas Cajun Chicken Cutlet Pasta",
+      "description": "Hand-breaded chicken cutlets served on top of our tender penne pasta with our creamy Cajun sauce.",
+      "section": "Pasta",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-3",
+      "restaurant_id": 10,
+      "name": "Little Fellas Cajun Grilled Chicken Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-4",
+      "restaurant_id": 10,
+      "name": "Little Fellas Cajun Shrimp Pasta",
+      "description": "Classic penne pasta and shrimp brought to life with our signature Cajun cream sauce.",
+      "section": "Pasta",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-5",
+      "restaurant_id": 10,
+      "name": "Little Fellas Cajun Jalapeño Cheddar Sausage Pasta",
+      "description": "Penne pasta tossed in a creamy Cajun sauce with smoky jalapeno cheddar sausage for a bold, flavorful kick.",
+      "section": "Pasta",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-6",
+      "restaurant_id": 10,
+      "name": "Little Fellas Cajun Veggie Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-7",
+      "restaurant_id": 10,
+      "name": "Cajun Chicken Pasta",
+      "description": "Hand-breaded chicken cutlets served on top of our tender penne pasta with our creamy Cajun sauce.",
+      "section": "Pasta",
+      "price": 28.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-8",
+      "restaurant_id": 10,
+      "name": "Grilled Chicken Cajun Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 28.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-9",
+      "restaurant_id": 10,
+      "name": "Cajun Shrimp Pasta",
+      "description": "Our Big classic penne pasta and shrimp brought to life with our signature Cajun cream sauce.",
+      "section": "Pasta",
+      "price": 29.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-10",
+      "restaurant_id": 10,
+      "name": "Cajun Jalapeño Cheddar Sausage Pasta",
+      "description": "Our Big penne pasta tossed in a creamy Cajun sauce with smoky jalapeno cheddar sausage for a bold, flavorful kick.",
+      "section": "Pasta",
+      "price": 28.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-11",
+      "restaurant_id": 10,
+      "name": "Veggie Cajun Pasta",
+      "description": "Our Cajun pasta with broccoli, spinach, and asparagus!",
+      "section": "Pasta",
+      "price": 24.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-12",
+      "restaurant_id": 10,
+      "name": "Fried Shrimp Cajun Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 34.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-13",
+      "restaurant_id": 10,
+      "name": "Cajun Fried Catfish Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 38.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-14",
+      "restaurant_id": 10,
+      "name": "Cajun Steak Pasta",
+      "description": "Tender ribeye steak seared to perfection and folded into penne pasta with our signature Cajun cream sauce.",
+      "section": "Pasta",
+      "price": 39.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-15",
+      "restaurant_id": 10,
+      "name": "Cajun Salmon Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 39.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-16",
+      "restaurant_id": 10,
+      "name": "Cajun Lobster Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 39.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-17",
+      "restaurant_id": 10,
+      "name": "4pc Lamb Chop Cajun Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 39.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-18",
+      "restaurant_id": 10,
+      "name": "6pc Lamb Chop Cajun Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 45.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-19",
+      "restaurant_id": 10,
+      "name": "Little Fellas Plain Cajun Pasta",
+      "description": "",
+      "section": "Pasta",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-20",
+      "restaurant_id": 10,
+      "name": "Big Fellas Plain Cajun Pasta",
+      "description": "Our Cajun pasta with no meat!",
+      "section": "Pasta",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-21",
+      "restaurant_id": 10,
+      "name": "Little Fellas Crispy Chicken Cutlet Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-22",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Chicken Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-23",
+      "restaurant_id": 10,
+      "name": "Little Fellas Shrimp Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-24",
+      "restaurant_id": 10,
+      "name": "Little Fellas Jalapeño Cheddar Sausage Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-25",
+      "restaurant_id": 10,
+      "name": "Little Fellas Veggie Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-26",
+      "restaurant_id": 10,
+      "name": "Crispy Chicken Cutlet Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-27",
+      "restaurant_id": 10,
+      "name": "Grilled Chicken Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-28",
+      "restaurant_id": 10,
+      "name": "Shrimp Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 22.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-29",
+      "restaurant_id": 10,
+      "name": "Jalapeño Cheddar Sausage Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-30",
+      "restaurant_id": 10,
+      "name": "Veggie Rice Bowl",
+      "description": "Our Veggie rice bowl comes with broccoli, spinach, and asparagus!",
+      "section": "Rice Bowl",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-31",
+      "restaurant_id": 10,
+      "name": "Fried Shrimp Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 26.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-32",
+      "restaurant_id": 10,
+      "name": "Catfish Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 31.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-33",
+      "restaurant_id": 10,
+      "name": "10oz Ribeye Steak Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-34",
+      "restaurant_id": 10,
+      "name": "Salmon Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-35",
+      "restaurant_id": 10,
+      "name": "Lobster Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-36",
+      "restaurant_id": 10,
+      "name": "4pc Lamb Chop Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 36.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-37",
+      "restaurant_id": 10,
+      "name": "6pc Lamb Chop Rice Bowl",
+      "description": "",
+      "section": "Rice Bowl",
+      "price": 42.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-38",
+      "restaurant_id": 10,
+      "name": "Little Fellas Plain Rice Bowl",
+      "description": "Little Fellas Size rice bowl plain with no MEAT. Comes with rice, broccoli, yum yum sauce, and teriyaki.",
+      "section": "Rice Bowl",
+      "price": 7.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-39",
+      "restaurant_id": 10,
+      "name": "Big Fellas Plain Rice Bowl",
+      "description": "Big Fellas Size rice bowl plain with no MEAT. Comes with rice, broccoli, yum yum sauce, and teriyaki.",
+      "section": "Rice Bowl",
+      "price": 11.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-40",
+      "restaurant_id": 10,
+      "name": "Little Fellas Crispy Chicken Cutlet N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-41",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Chicken N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-42",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Shrimp N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-43",
+      "restaurant_id": 10,
+      "name": "Little Fellas Jalapeno Cheddar Sausage N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-44",
+      "restaurant_id": 10,
+      "name": "Little Fellas Veggie N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-45",
+      "restaurant_id": 10,
+      "name": "Chicken N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 23.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-46",
+      "restaurant_id": 10,
+      "name": "Grilled Chicken N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 23.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-47",
+      "restaurant_id": 10,
+      "name": "Shrimp N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 24.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-48",
+      "restaurant_id": 10,
+      "name": "Jalapeño Cheddar Sausage N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 23.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-49",
+      "restaurant_id": 10,
+      "name": "Veggie N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-50",
+      "restaurant_id": 10,
+      "name": "Fried Shrimp N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 29.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-51",
+      "restaurant_id": 10,
+      "name": "Catfish N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-52",
+      "restaurant_id": 10,
+      "name": "Steak N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 33.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-53",
+      "restaurant_id": 10,
+      "name": "Salmon N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 33.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-54",
+      "restaurant_id": 10,
+      "name": "Lobster N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 33.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-55",
+      "restaurant_id": 10,
+      "name": "4pc Lamb Chops N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 39.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-56",
+      "restaurant_id": 10,
+      "name": "6pc Lamb Chop N' Frites",
+      "description": "",
+      "section": "Frites",
+      "price": 44.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-57",
+      "restaurant_id": 10,
+      "name": "Little Fellas Crispy Chicken Cutlet Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-58",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Chicken Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-59",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Shrimp Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-60",
+      "restaurant_id": 10,
+      "name": "Little Fellas Jalapeno Cheddar Sausage Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-61",
+      "restaurant_id": 10,
+      "name": "Little Fellas Veggie Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-62",
+      "restaurant_id": 10,
+      "name": "Big Salad- Cutlet",
+      "description": "",
+      "section": "Salad",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-63",
+      "restaurant_id": 10,
+      "name": "Grilled Chicken Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-64",
+      "restaurant_id": 10,
+      "name": "Grilled Shrimp Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-65",
+      "restaurant_id": 10,
+      "name": "Jalapeno Cheddar Sausage Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-66",
+      "restaurant_id": 10,
+      "name": "Veggie Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-67",
+      "restaurant_id": 10,
+      "name": "Fried Shrimp Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 24.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-68",
+      "restaurant_id": 10,
+      "name": "Fried Catfish Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 28.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-69",
+      "restaurant_id": 10,
+      "name": "10oz Ribeye Steak Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 30.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-70",
+      "restaurant_id": 10,
+      "name": "8oz Salmon Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 30.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-71",
+      "restaurant_id": 10,
+      "name": "8oz Lobster Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 30.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-72",
+      "restaurant_id": 10,
+      "name": "4pc Lamb Chop Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 36.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-73",
+      "restaurant_id": 10,
+      "name": "6pc Lamb Chop Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 40.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-74",
+      "restaurant_id": 10,
+      "name": "Little Plain Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 8.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-75",
+      "restaurant_id": 10,
+      "name": "Big Fellas Plain Salad",
+      "description": "",
+      "section": "Salad",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-76",
+      "restaurant_id": 10,
+      "name": "Little Fellas Crispy Chicken Cutlet Low- Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-77",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Chicken Low- Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-78",
+      "restaurant_id": 10,
+      "name": "Little Fellas Grilled Shrimp Low- Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-79",
+      "restaurant_id": 10,
+      "name": "Little Fellas Jalapeno Cheddar Sausage Low- Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-80",
+      "restaurant_id": 10,
+      "name": "Little Fellas Veggie Low- Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-81",
+      "restaurant_id": 10,
+      "name": "Crispy Chicken Cutlet Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-82",
+      "restaurant_id": 10,
+      "name": "Grilled Chicken Low- Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-83",
+      "restaurant_id": 10,
+      "name": "Grilled Shrimp Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 22.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-84",
+      "restaurant_id": 10,
+      "name": "Jalapeno Cheddar Sausage Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-85",
+      "restaurant_id": 10,
+      "name": "Veggie Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-86",
+      "restaurant_id": 10,
+      "name": "Fried Shrimp Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 26.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-87",
+      "restaurant_id": 10,
+      "name": "Fried Catfish Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 31.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-88",
+      "restaurant_id": 10,
+      "name": "10oz Ribeye Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-89",
+      "restaurant_id": 10,
+      "name": "8oz Salmon Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-90",
+      "restaurant_id": 10,
+      "name": "8oz Lobster Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 32.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-91",
+      "restaurant_id": 10,
+      "name": "4pc Lamb Chop Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 36.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-92",
+      "restaurant_id": 10,
+      "name": "6pc Lamb Chop Low-Carb Bowl",
+      "description": "",
+      "section": "Low- Carb Bowls",
+      "price": 42.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-93",
+      "restaurant_id": 10,
+      "name": "5pc Ribs N' Fries",
+      "description": "5 St. Louis style pork ribs with fries!",
+      "section": "Wings N' Tings",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-94",
+      "restaurant_id": 10,
+      "name": "Cheeseburger Eggrolls and Fries",
+      "description": "4 Cheeseburger eggrolls with fries. Each eggroll comes with hamburger meat, and cheese. Our burger sauce will come on the side with each order.",
+      "section": "Wings N' Tings",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-95",
+      "restaurant_id": 10,
+      "name": "Bacon Cheeseburger Eggrolls with Fries",
+      "description": "4 Cheeseburger eggrolls with fries. Each eggroll comes with hamburger meat, bacon and cheese. Our burger sauce will come on the side with each order.",
+      "section": "Wings N' Tings",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-96",
+      "restaurant_id": 10,
+      "name": "10pc Nugs N' Fries",
+      "description": "10pc chicken nuggets and fries. You can get the nuggets with any of our sauces or dry rubs.",
+      "section": "Wings N' Tings",
+      "price": 8.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-97",
+      "restaurant_id": 10,
+      "name": "20pc Nugs N' Fries",
+      "description": "20 Chicken nuggets with fries and your choice of sauce.",
+      "section": "Wings N' Tings",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-98",
+      "restaurant_id": 10,
+      "name": "5pc Wings N' Fries",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-99",
+      "restaurant_id": 10,
+      "name": "10 Wing N' Fries",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-100",
+      "restaurant_id": 10,
+      "name": "20 Wings N' Fries",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 36.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-101",
+      "restaurant_id": 10,
+      "name": "30 Wings N' Fries",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 49.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-102",
+      "restaurant_id": 10,
+      "name": "40 Wings N' Fries",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 62.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-103",
+      "restaurant_id": 10,
+      "name": "50 Wings N' Fries",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 74.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-104",
+      "restaurant_id": 10,
+      "name": "5pc Wings NO FRIES",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 9.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-105",
+      "restaurant_id": 10,
+      "name": "10pc Wings NO FRIES",
+      "description": "",
+      "section": "Wings N' Tings",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-106",
+      "restaurant_id": 10,
+      "name": "Personal Fries",
+      "description": "Our signature crispy battered fries with our Edball Seasoning. Personal Size!",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-107",
+      "restaurant_id": 10,
+      "name": "Large Fries",
+      "description": "Our signature crispy battered fries with our Edball Seasoning. Large Size!",
+      "section": "Sides",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-108",
+      "restaurant_id": 10,
+      "name": "Bacon Cheese Fries",
+      "description": "Fries topped with American cheese, Shredded cheese, and Bacon",
+      "section": "Sides",
+      "price": 11.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-109",
+      "restaurant_id": 10,
+      "name": "Chicken Bacon Ranch Cheese Fries",
+      "description": "",
+      "section": "Sides",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-110",
+      "restaurant_id": 10,
+      "name": "Single Hash Browns",
+      "description": "Our hash browns come sprinkled with Edball Seasoning and topped with honey.",
+      "section": "Sides",
+      "price": 1.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-111",
+      "restaurant_id": 10,
+      "name": "4 Hashbrowns",
+      "description": "Our hash browns come sprinkled with Edball Seasoning and topped with honey.",
+      "section": "Sides",
+      "price": 3.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-112",
+      "restaurant_id": 10,
+      "name": "Side of Broccoli",
+      "description": "",
+      "section": "Sides",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-113",
+      "restaurant_id": 10,
+      "name": "Side of Grilled Asparagus",
+      "description": "",
+      "section": "Sides",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-114",
+      "restaurant_id": 10,
+      "name": "Side of Spinach",
+      "description": "",
+      "section": "Sides",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-115",
+      "restaurant_id": 10,
+      "name": "Side of Onions and Bell Peppers",
+      "description": "",
+      "section": "Sides",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-116",
+      "restaurant_id": 10,
+      "name": "Side of Cajun Sauce",
+      "description": "Side of our amazing Cajun Sauce",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-117",
+      "restaurant_id": 10,
+      "name": "Side of Yum Yum Sauce",
+      "description": "",
+      "section": "Sides",
+      "price": 0.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-118",
+      "restaurant_id": 10,
+      "name": "Side of Teriyaki Sauce",
+      "description": "",
+      "section": "Sides",
+      "price": 0.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-119",
+      "restaurant_id": 10,
+      "name": "Side of Ranch",
+      "description": "",
+      "section": "Sides",
+      "price": 0.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-120",
+      "restaurant_id": 10,
+      "name": "Side of Blue Cheese",
+      "description": "",
+      "section": "Sides",
+      "price": 0.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-121",
+      "restaurant_id": 10,
+      "name": "Side Salad",
+      "description": "Small Side Salad. Comes with salad dressing.",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-122",
+      "restaurant_id": 10,
+      "name": "Side of Tarter Sauce",
+      "description": "",
+      "section": "Sides",
+      "price": 0.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-123",
+      "restaurant_id": 10,
+      "name": "Mini Sweet Potato Pie",
+      "description": "A little taste of home. Silky, spiced homemade mini sweet potato pie baked in a buttery graham cracker crust for the perfect mix of cozy, creamy, and crunchy.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": "OUT OF STOCK"
+    },
+    {
+      "dish_id": "10-124",
+      "restaurant_id": 10,
+      "name": "Cocoa Puffs Rice Crispy Treat",
+      "description": "Rich, chocolate Cocoa Puffs cereal blended with gooey melted marshmallows for an irresistibly sweet, chocolatey, crunchy treat.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-125",
+      "restaurant_id": 10,
+      "name": "Cookies n Cream Rice Crispy Treat",
+      "description": "A thick, gooey marshmallow treat loaded with crunchy Rice Krispies and crushed Oreo cookies, bringing together rich cookies n’ cream flavor and sweet, buttery marshmallow goodness in every bite!",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-126",
+      "restaurant_id": 10,
+      "name": "Fruity Pebble Rice Crispy Treat",
+      "description": "A colorful blast of nostalgia. Soft, chewy rice crispy treats packed with crunchy Fruity Pebbles. Sweet, fruity, and guaranteed to make you feel like a kid again.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-127",
+      "restaurant_id": 10,
+      "name": "Opps All Berries Rice Crispy Treat",
+      "description": "A colorful, berry-packed twist on a classic marshmallow treat! Made with Oops all Berries cereal for the perfect combination of fruity crunch and marshmallow goodness.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-128",
+      "restaurant_id": 10,
+      "name": "Reese's Puff Rice Crispy Treat",
+      "description": "Delicious blend of chocolate and peanut butter Reese's puff cereal folded into gooey marshmallow for the ultimate sweet and crunchy treat!",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-129",
+      "restaurant_id": 10,
+      "name": "Biscoff Cookie",
+      "description": "A warm, brown‑butter cookie infused with creamy Biscoff cookie butter, packed with Biscoff cookie crumbles, and stuffed with a molten center of cookie butter and cookie pieces. Topped with Biscoff cookie butter and an extra cookie bite on top for the ultimate cookie‑butter experience.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-130",
+      "restaurant_id": 10,
+      "name": "Chocolate Chip Cookie",
+      "description": "A warm, brown‑butter cookie loaded with rich chocolate chips and baked to golden perfection. Crispy on the edges, soft and gooey in the center. Everything a classic chocolate chip cookie should be.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-131",
+      "restaurant_id": 10,
+      "name": "Cookies n Cream Cookie",
+      "description": "A rich brown‑butter cookie loaded with creamy white chocolate chips, Hershey's cookie n cream bits, and crunchy chocolate cookie creme crumble. Soft, sweet, and packed with that classic cookies‑and‑cream flavor.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-132",
+      "restaurant_id": 10,
+      "name": "Hot Cocoa Cookie",
+      "description": "A rich, chocolate cookie infused with hot cocoa right into the base and loaded with mini marshmallows, hot cocoa and marshmallow chips and finished with a sweet vanilla drizzle. All the cozy goodness of a cup of hot cocoa in every bite.",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-133",
+      "restaurant_id": 10,
+      "name": "Santa's Cookie",
+      "description": "Our signature cookie dough loaded with festive red and green mini M&ms and crushed Oreo pieces, A sweet holiday favorite that is sure to make Santa's nice list!",
+      "section": "Desserts",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-134",
+      "restaurant_id": 10,
+      "name": "Biscoff Bliss Crave Cup",
+      "description": "Our Biscoff Bliss Crave Cup is a Biscoff Cheesecake in a cup!",
+      "section": "Desserts",
+      "price": 9.99,
+      "price_known": true,
+      "dietary_text": "OUT OF STOCK"
+    },
+    {
+      "dish_id": "10-135",
+      "restaurant_id": 10,
+      "name": "Cookies n Cream Crave Cup",
+      "description": "Layers of creamy cheesecake, Oreo cookie crumbs, and our rich cookies & cream white chocolate spread loaded with Oreo pieces. Finished with a generous layer of crushed Oreos for the ultimate cookies & cream treat.",
+      "section": "Desserts",
+      "price": 9.99,
+      "price_known": true,
+      "dietary_text": "OUT OF STOCK"
+    },
+    {
+      "dish_id": "10-136",
+      "restaurant_id": 10,
+      "name": "S'mores Overload Crave Cup",
+      "description": "S'mores Overload Crave Cup is a S'more Cheesecake in a cup!",
+      "section": "Desserts",
+      "price": 9.99,
+      "price_known": true,
+      "dietary_text": "OUT OF STOCK"
+    },
+    {
+      "dish_id": "10-137",
+      "restaurant_id": 10,
+      "name": "Handmade Ice cream",
+      "description": "",
+      "section": "Desserts",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-138",
+      "restaurant_id": 10,
+      "name": "Animal Cookie Ice Cream",
+      "description": "",
+      "section": "Desserts",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-139",
+      "restaurant_id": 10,
+      "name": "Biscoff Ice Cream",
+      "description": "A creamy vanilla ice cream infused with smooth Biscoff cookie butter and crushed Biscoff cookies, giving the base a warm, caramel‑spiced flavor. Thick cookie chunks are folded throughout for extra crunch, then the pint is finished with a generous layer of Biscoff cookie crumbs on top for the ultimate cookie‑butter experience.",
+      "section": "",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-140",
+      "restaurant_id": 10,
+      "name": "Halfway Loaded Ice Cream",
+      "description": "A delicious blend of rich chocolate and creamy vanilla ice cream, loaded with chunks of chocolate chip cookie dough and fudgy brownie bites. Two classic desserts packed into one irresistible scoop!",
+      "section": "",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-141",
+      "restaurant_id": 10,
+      "name": "Strawberry Oreo Ice Cream",
+      "description": "A sweet, creamy strawberry ice cream infused with crushed Oreo cookies, giving the base a blend of fruity freshness and deep chocolate cookie flavor. Thick Oreo chunks are folded throughout for extra crunch, then each scoop is finished with a light topping of Oreo crumble for the perfect strawberries‑and‑cream‑meets‑cookies‑and‑cream bite.",
+      "section": "",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "10-142",
+      "restaurant_id": 10,
+      "name": "Little Fellas Italian Ice",
+      "description": "Little Fellas Italian Ice aka Water Ice. 2 scoops",
+      "section": "",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": [
+    {
+      "name": "",
+      "description": "All the sweet, nostalgic goodness of your favorite frosted animal cookies in one irresistible scoop! A rich, creamy ice cream with a hint of birthday cake flavor, loaded with crunchy Golden Oreo cookie pieces and colorful sprinkles. Sweet and buttery, like biting into a frosted animal cookie, only creamier!",
+      "section": "",
+      "price": 8,
+      "dietary_text": ""
+    }
+  ]
+}

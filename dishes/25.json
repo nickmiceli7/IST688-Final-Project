@@ -1,0 +1,529 @@
+{
+  "restaurant_id": 25,
+  "restaurant_name": "Water Street Bagel Co.",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:25",
+  "dishes": [
+    {
+      "dish_id": "25-1",
+      "restaurant_id": 25,
+      "name": "The ONE EGG Bacon Classic",
+      "description": "Double smoked bacon, 1 egg, American Cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Featured Items",
+      "price": 7.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-2",
+      "restaurant_id": 25,
+      "name": "The Western",
+      "description": "Double smoked bacon, egg, red & green peppers, red onions, cheddar cheese and house made chipotle sauce on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Featured Items",
+      "price": 8.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-3",
+      "restaurant_id": 25,
+      "name": "The ONE EGG Classic-Sausage",
+      "description": "Sausage, 1 egg, American Cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Featured Items",
+      "price": 7.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-4",
+      "restaurant_id": 25,
+      "name": "Dozen",
+      "description": "",
+      "section": "Bagels",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-5",
+      "restaurant_id": 25,
+      "name": "1/2 Dozen",
+      "description": "",
+      "section": "Bagels",
+      "price": 12.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-6",
+      "restaurant_id": 25,
+      "name": "(5) One Day Old Bag",
+      "description": "A bag of 5 bagels that were baked the day before, it is a \"surprise\" bag of bagels, they are prebagged the day before- **Bagels can not be chosen**",
+      "section": "Bagels",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-7",
+      "restaurant_id": 25,
+      "name": "(6) One Day Old Bag",
+      "description": "A bag of 6 bagels that were baked the day before, it is a \"surprise\" bag of bagels, they are prebagged the day before- **Bagels can not be chosen**",
+      "section": "Bagels",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-8",
+      "restaurant_id": 25,
+      "name": "Plain' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-9",
+      "restaurant_id": 25,
+      "name": "Everything' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-10",
+      "restaurant_id": 25,
+      "name": "Cinnamon Raisin' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-11",
+      "restaurant_id": 25,
+      "name": "English Muffin' (v)",
+      "description": "OUT OF STOCK",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-12",
+      "restaurant_id": 25,
+      "name": "Salt & Pepper' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-13",
+      "restaurant_id": 25,
+      "name": "Onion' (v)",
+      "description": "OUT OF STOCK",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-14",
+      "restaurant_id": 25,
+      "name": "Spicy Everything' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-15",
+      "restaurant_id": 25,
+      "name": "Rosemary Salt' (v)",
+      "description": "OUT OF STOCK",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-16",
+      "restaurant_id": 25,
+      "name": "French Toast' -",
+      "description": "OUT OF STOCK",
+      "section": "Bagels",
+      "price": 2.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-17",
+      "restaurant_id": 25,
+      "name": "Sesame Seed' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-18",
+      "restaurant_id": 25,
+      "name": "Poppy Seed' (v)",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "(v)"
+    },
+    {
+      "dish_id": "25-19",
+      "restaurant_id": 25,
+      "name": "Asiago Cheese'' .",
+      "description": "OUT OF STOCK",
+      "section": "Bagels",
+      "price": 2.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-20",
+      "restaurant_id": 25,
+      "name": "Little Northern Bakehouse Gluten Free Plain Bagel'",
+      "description": "",
+      "section": "Bagels",
+      "price": 3.5,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "25-21",
+      "restaurant_id": 25,
+      "name": "New York Roll",
+      "description": "",
+      "section": "Bagels",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-22",
+      "restaurant_id": 25,
+      "name": "The ONE EGG Classic-Ham",
+      "description": "Ham, 1 egg, American Cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 7.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-23",
+      "restaurant_id": 25,
+      "name": "Egg & Cheese (2 Eggs)",
+      "description": "2 eggs, American Cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 6.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-24",
+      "restaurant_id": 25,
+      "name": "Nice 'n Spicy",
+      "description": "Double Smoked Bacon, fresh egg, in-house pickled jalapenos, Sriracha sauce and pepper jack cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-25",
+      "restaurant_id": 25,
+      "name": "Nova Salmon",
+      "description": "Acme Smoked Nova Salmon from Brooklyn, NY, fresh ripe tomato, red onion, capers, plain cream cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 14.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-26",
+      "restaurant_id": 25,
+      "name": "The Basic \"Lox\"",
+      "description": "Acme Smoked Nova Salmon from Brooklyn, NY, and plain cream cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 12.15,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-27",
+      "restaurant_id": 25,
+      "name": "The Maple",
+      "description": "Sausage, 1 egg, 100% pure maple syrup drizzle from 'Dutch Hill Maple' and Cheddar Cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 8.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-28",
+      "restaurant_id": 25,
+      "name": "The Spicy Vegan",
+      "description": "Vegan Beyond Meat Sausage Patty, vegan Tofutti Cream Cheese, avocado, red peppers, red onions, & Franks Red Hot Sauce **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 10.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-29",
+      "restaurant_id": 25,
+      "name": "**Vegan Patty with Egg**",
+      "description": "Beyond Meat Vegan Patty and one egg **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Breakfast Sandwiches",
+      "price": 6.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-30",
+      "restaurant_id": 25,
+      "name": "The Jersey",
+      "description": "Taylor Ham, Egg, American Cheese, Salt, Pepper, Ketchup",
+      "section": "Breakfast Sandwiches",
+      "price": 7.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-31",
+      "restaurant_id": 25,
+      "name": "The New Yorker",
+      "description": "Thinly sliced pastrami, egg, swiss cheese, & Guldens spicy brown mustard on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-32",
+      "restaurant_id": 25,
+      "name": "TBR Turkey Bacon Ranch",
+      "description": "Thinly sliced oven roasted turkey, crispy double smoked bacon, roasted red peppers, bibb lettuce, Cheddar cheese, & ranch dressing on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-33",
+      "restaurant_id": 25,
+      "name": "The Cranberry",
+      "description": "Thinly sliced oven roasted turkey, house made cranberry spread, sliced Granny Smith apples, bibb lettuce, cheddar cheese, & honey mustard on**Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-34",
+      "restaurant_id": 25,
+      "name": "Caprese Turkey",
+      "description": "Thinly sliced oven roasted turkey, fresh mozzarella, spinach, fresh ripe tomato, house made pesto mayo, & balsamic drizzle on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-35",
+      "restaurant_id": 25,
+      "name": "Super Veggie",
+      "description": "Fresh cucumbers, spinach, tomato, red onion, sprouts, & roasted garlic humus on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 8.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-36",
+      "restaurant_id": 25,
+      "name": "BLT",
+      "description": "Double smoked bacon, bibb lettuce, tomato, & mayo on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-37",
+      "restaurant_id": 25,
+      "name": "The Vermonter",
+      "description": "Maple aioli, Granny Smith Apples, cheddar cheese, double smoked bacon, & Turkey on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-38",
+      "restaurant_id": 25,
+      "name": "Full Cheese Pizza Bagel",
+      "description": "Seasoned pizza sauce, shredded mozzarella on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 7.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-39",
+      "restaurant_id": 25,
+      "name": "Full Pepperoni Pizza Bagel",
+      "description": "Seasoned pizza sauce, shredded mozzarella, cup & char pepperoni slices on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 8.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-40",
+      "restaurant_id": 25,
+      "name": "The Crunchy Clarky",
+      "description": "OUT OF STOCK",
+      "section": "Lunch Sandwiches",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-41",
+      "restaurant_id": 25,
+      "name": "The Clark",
+      "description": "Thinly sliced rare roast beef, Cheddar cheese, red onion, house made horseradish mayo on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Lunch Sandwiches",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-42",
+      "restaurant_id": 25,
+      "name": "Jalapeño Popper",
+      "description": "Our house made Jalapeno Cream Cheese, cheddar cheese, double smoked bacon, & house made pickled jalapenos on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Daily Specials",
+      "price": 8.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-43",
+      "restaurant_id": 25,
+      "name": "Monte Cristo",
+      "description": "Thinly sliced ham, 1 egg, Swiss cheese, & Pure Maple Syrup drizzle from \"Dutch Hill Maple\" on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Daily Specials",
+      "price": 7.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-44",
+      "restaurant_id": 25,
+      "name": "The ADK",
+      "description": "Thinly sliced ham, bacon, egg, cheddar, & house made honey walnut cream cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Daily Specials",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-45",
+      "restaurant_id": 25,
+      "name": "The Albuquerque",
+      "description": "Turkey, avocado, chipotle mayo, bibb lettuce, red onion, & pepper jack cheese on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Daily Specials",
+      "price": 9.95,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-46",
+      "restaurant_id": 25,
+      "name": "The Buffy",
+      "description": "Scallion Cream Cheese, red onions, sprouts, tomatoes, cheddar cheese, & cucumbers, on **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Daily Specials",
+      "price": 8.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-47",
+      "restaurant_id": 25,
+      "name": "The United",
+      "description": "One egg, Bacon, avocado, and Cheddar Cheese **Choice Bagel** PLEASE NOTE: If your preferred bagel choice becomes unavailable, we will sub plain or the closest thing.",
+      "section": "Daily Specials",
+      "price": 9.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-48",
+      "restaurant_id": 25,
+      "name": "The Hot Honey Egg",
+      "description": "Bacon, Egg, Cheddar, Scallion Cream Cheese, & Mikes Hot Honey",
+      "section": "Daily Specials",
+      "price": 9.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-49",
+      "restaurant_id": 25,
+      "name": "Extra Large Chocolate Chip Cookie",
+      "description": "Baked fresh daily!",
+      "section": "Grab & Go's",
+      "price": 3.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-50",
+      "restaurant_id": 25,
+      "name": "8 oz Plain Cream Cheese",
+      "description": "",
+      "section": "Grab & Go's",
+      "price": 6.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-51",
+      "restaurant_id": 25,
+      "name": "8 oz Specialty Cream Cheese",
+      "description": "",
+      "section": "Grab & Go's",
+      "price": 7.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "25-52",
+      "restaurant_id": 25,
+      "name": "Dirty Potato Chips",
+      "description": "",
+      "section": "Grab & Go's",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

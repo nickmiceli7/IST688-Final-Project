@@ -1,0 +1,519 @@
+{
+  "restaurant_id": 20,
+  "restaurant_name": "LM Social",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:23",
+  "dishes": [
+    {
+      "dish_id": "20-1",
+      "restaurant_id": 20,
+      "name": "Arancini",
+      "description": "Hand-rolled herb risotto balls, filled with mozzarella, marinara, and Parmesan.",
+      "section": "Starters",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-2",
+      "restaurant_id": 20,
+      "name": "Blazing Shrimp Stack",
+      "description": "Chilled organic shrimp in a Calabrian scampi cocktail, flambéed tableside for a bold aromatic experience! Served with cocktail sauce.",
+      "section": "Starters",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-3",
+      "restaurant_id": 20,
+      "name": "Calamari",
+      "description": "Golden-fried calamari, paired with cocktail sauce and fresh lemon.",
+      "section": "Starters",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-4",
+      "restaurant_id": 20,
+      "name": "Cucumber Crunch",
+      "description": "Fresh cucumber, whipped feta, hot honey, and candied pecans. CNY Appetizer of the Year 2023!",
+      "section": "Starters",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-5",
+      "restaurant_id": 20,
+      "name": "Lovely Lobster",
+      "description": "Maine lobster in creamy crème fraîche, served with warm stretch bread. Smoked tableside.",
+      "section": "Starters",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-6",
+      "restaurant_id": 20,
+      "name": "Whipped Feta Board",
+      "description": "Crispy whipped feta, drizzled with hot honey and topped with candied pecans.",
+      "section": "Starters",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-7",
+      "restaurant_id": 20,
+      "name": "Burrata Board",
+      "description": "Crispy on the outside, gooey on the inside, with spicy house vodka sauce.",
+      "section": "Starters",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-8",
+      "restaurant_id": 20,
+      "name": "Caprese on Fire",
+      "description": "Grilled Heirloom tomatoes, creamy mozzarella, basil, flambe balsamic reduction",
+      "section": "Starters",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-9",
+      "restaurant_id": 20,
+      "name": "Mediterranean Fries",
+      "description": "House Fries, parsley, lemon zest, sea salt, crumbled feta.",
+      "section": "Starters",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-10",
+      "restaurant_id": 20,
+      "name": "Grand Seafood Tower",
+      "description": "An abundant display of chilled lobster tail, jumbo shrimp cocktail, littleneck clams and freshly shucked raw oysters presented over salted ice with classic sauces and accompaniments. (assortment based on availability)**NOT AVAILABLE FOR TO-GO**",
+      "section": "Starters",
+      "price": 135.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-11",
+      "restaurant_id": 20,
+      "name": "Per La Tavola",
+      "description": "",
+      "section": "Starters",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-12",
+      "restaurant_id": 20,
+      "name": "Spinach & Artichoke Dip",
+      "description": "",
+      "section": "Starters",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-13",
+      "restaurant_id": 20,
+      "name": "Tomato Bisque",
+      "description": "Creamy house-made Tuscan tomato bisque with rustic depth.",
+      "section": "Soups",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-14",
+      "restaurant_id": 20,
+      "name": "French Onion",
+      "description": "Our rich take on French onion — slow-cooked onions, toasted baguette, and bubbly Gruyère.",
+      "section": "Soups",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-15",
+      "restaurant_id": 20,
+      "name": "Grilled Artichoke Caesar",
+      "description": "Romain, Grilled artichokes, house croutons, parmesan cheese, caesar dressing",
+      "section": "Salad",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-16",
+      "restaurant_id": 20,
+      "name": "Shaved Brussel Sprout salad",
+      "description": "Shaved Brussel sprouts, grilled artichokes, cannellini beans, lemon vinaigrette dressing",
+      "section": "Salad",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-17",
+      "restaurant_id": 20,
+      "name": "Prima House Salad",
+      "description": "Romain , red onion, cherry tomatoes, olives, parmesan cheese and Italian dressing",
+      "section": "Salad",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-18",
+      "restaurant_id": 20,
+      "name": "Chilean Sea Bass",
+      "description": "Crispy pan-seared sea bass over Parmesan risotto, topped with pineapple mango salsa.",
+      "section": "Curated Dishes",
+      "price": 58.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-19",
+      "restaurant_id": 20,
+      "name": "Limoncello Chicken Francaise",
+      "description": "Lightly battered free-range chicken breast, pan-seared and finished in a lemon-thyme beurre blanc. Served with Parmesan risotto and chef's vegetable.",
+      "section": "Curated Dishes",
+      "price": 27.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-20",
+      "restaurant_id": 20,
+      "name": "Rack of Lamb",
+      "description": "Grass-fed lamb chops, served medium-rare with roasted potatoes and chimichurri. Accompanied with chefs choice of a vegetable.",
+      "section": "Curated Dishes",
+      "price": 45.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-21",
+      "restaurant_id": 20,
+      "name": "Atlantic Salmon",
+      "description": "Wild-caught salmon pan-seared to perfection and finished in a delicate garlic, parsley, and lemon scampi sauce. Served over creamy Parmesan risotto and accompanied by the chef’s seasonal vegetable.",
+      "section": "Curated Dishes",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-22",
+      "restaurant_id": 20,
+      "name": "Scallops Bourbon Glaze",
+      "description": "Pan-seared scallops glazed with bourbon reduction, served over sweet potato purée and seasonal vegetables.",
+      "section": "Curated Dishes",
+      "price": 38.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-23",
+      "restaurant_id": 20,
+      "name": "Tuscan Beef Bourguingnon",
+      "description": "Red wine-braised short rib with Tuscan spices, confit carrots, and whipped potato.",
+      "section": "Curated Dishes",
+      "price": 32.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-24",
+      "restaurant_id": 20,
+      "name": "Hot Honey Chicken Cutlet",
+      "description": "",
+      "section": "Curated Dishes",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-25",
+      "restaurant_id": 20,
+      "name": "Cacio alla roman",
+      "description": "A simple yet bold dish featuring Pecorino Romano, Parmigiano Reggiano, and freshly cracked black pepper.",
+      "section": "Pastas",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-26",
+      "restaurant_id": 20,
+      "name": "Lobster Buccatinni",
+      "description": "Bucatini pasta in a velvety lobster crème fraîche sauce, crowned with a 10 oz rock lobster tail.",
+      "section": "Pastas",
+      "price": 58.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-27",
+      "restaurant_id": 20,
+      "name": "Pappardelle with Wild Mushroom and Proscuitto",
+      "description": "Fresh pappardelle pasta, tossed in a creamy Alfredo-style sauce with wild mushrooms, sage, garlic, and prosciutto.",
+      "section": "Pastas",
+      "price": 29.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-28",
+      "restaurant_id": 20,
+      "name": "Wicked Chicken Riggies",
+      "description": "Free-range chicken breast in a creamy, spicy tomato sauce, with cherry peppers for a kick.",
+      "section": "Pastas",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-29",
+      "restaurant_id": 20,
+      "name": "Penne Alla Vodka",
+      "description": "A creamy, indulgent tomato vodka sauce with rigatoni, finished with fresh basil and a touch of Calabrian chili for a subtle kick.",
+      "section": "Pastas",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-30",
+      "restaurant_id": 20,
+      "name": "Chicken Parmesan",
+      "description": "Breaded cutlet, mediterranean red sauce, melted mozzarella, spaghetti.",
+      "section": "Pastas",
+      "price": 25.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-31",
+      "restaurant_id": 20,
+      "name": "Lobster Pasta Pie",
+      "description": "",
+      "section": "Pastas",
+      "price": 42.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-32",
+      "restaurant_id": 20,
+      "name": "16oz Prime Royal Ribeye",
+      "description": "18oz Angus Reserve ribeye, dry-aged for rich flavor and finished with tableside torched aromatics. Served with your choice of two sides.",
+      "section": "Meats",
+      "price": 63.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-33",
+      "restaurant_id": 20,
+      "name": "8oz premium Filet",
+      "description": "8oz Prime grade, wet-aged filet mignon, known for exceptional tenderness. Finished with table-side torched aromatics. Served with your choice of two sides.",
+      "section": "Meats",
+      "price": 68.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-34",
+      "restaurant_id": 20,
+      "name": "8oz Filet with Jumbo Shrimp",
+      "description": "Hand -cut USDA Prime filet, served with grilled Jumbo Shrimp and drawn butter",
+      "section": "Meats",
+      "price": 75.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-35",
+      "restaurant_id": 20,
+      "name": "Steak Fritti with med fries",
+      "description": "",
+      "section": "Meats",
+      "price": 32.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-36",
+      "restaurant_id": 20,
+      "name": "Mediterranean Cauliflower Steak",
+      "description": "Vegan Mediterranean cauliflower steak plate served with creamy risotto **VEGAN**",
+      "section": "Meats",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": "**VEGAN**"
+    },
+    {
+      "dish_id": "20-37",
+      "restaurant_id": 20,
+      "name": "Black and Blue",
+      "description": "",
+      "section": "Meats",
+      "price": 68.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-38",
+      "restaurant_id": 20,
+      "name": "Chicken Tenders and fries",
+      "description": "",
+      "section": "Kid Menu, soda, fries, dessert",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-39",
+      "restaurant_id": 20,
+      "name": "Kids Pizza",
+      "description": "",
+      "section": "Kid Menu, soda, fries, dessert",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-40",
+      "restaurant_id": 20,
+      "name": "Kids Butter noodles",
+      "description": "",
+      "section": "Kid Menu, soda, fries, dessert",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-41",
+      "restaurant_id": 20,
+      "name": "Noodles and red sauce",
+      "description": "",
+      "section": "Kid Menu, soda, fries, dessert",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-42",
+      "restaurant_id": 20,
+      "name": "Hot Honey Sweet Potato Mash",
+      "description": "",
+      "section": "Additional Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-43",
+      "restaurant_id": 20,
+      "name": "Fingerling Potatoes",
+      "description": "",
+      "section": "Additional Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-44",
+      "restaurant_id": 20,
+      "name": "Seasonal Vegetable",
+      "description": "",
+      "section": "Additional Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-45",
+      "restaurant_id": 20,
+      "name": "Med Fries side(half portion)",
+      "description": "",
+      "section": "Additional Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-46",
+      "restaurant_id": 20,
+      "name": "Risotto",
+      "description": "",
+      "section": "Additional Sides",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-47",
+      "restaurant_id": 20,
+      "name": "mashed potatoes",
+      "description": "",
+      "section": "Additional Sides",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-48",
+      "restaurant_id": 20,
+      "name": "GLUTEN FREE Torte",
+      "description": "Rich velvety chocolate perfection in a gluten free torte, served with a dollop of whipped cream. melt in your mouth experience--GLUTEN FREE",
+      "section": "Dessert",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": "GLUTEN FREE"
+    },
+    {
+      "dish_id": "20-49",
+      "restaurant_id": 20,
+      "name": "Mountain Man",
+      "description": "A towering, three-layer peanut butter and chocolate cake, garnished with caramel and chocolate drizzle. rich, indulgent and built for sharing (or not)",
+      "section": "Dessert",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-50",
+      "restaurant_id": 20,
+      "name": "New York State of Mind",
+      "description": "velvety cream style cheesecake, crafted with premium cheese and butter, graham cracker crust, whipped cream and a drizzle of chocolate, caramel and raspberry Classic and elegant with a modern twist.",
+      "section": "Dessert",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "20-51",
+      "restaurant_id": 20,
+      "name": "SOHO Pistachio Cheesecake",
+      "description": "New York inspired cheesecake, infused with roasted pistachios. Creamy and light, finished with a caramel drizzle and whipped cream. nutty, indulgent and unforgettable",
+      "section": "Dessert",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

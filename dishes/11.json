@@ -1,0 +1,619 @@
+{
+  "restaurant_id": 11,
+  "restaurant_name": "Pastabilities",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:15",
+  "dishes": [
+    {
+      "dish_id": "11-1",
+      "restaurant_id": 11,
+      "name": "Calamari Fritti *dine-in only*",
+      "description": "",
+      "section": "Appetizers",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-2",
+      "restaurant_id": 11,
+      "name": "50/50",
+      "description": "",
+      "section": "Appetizers",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-3",
+      "restaurant_id": 11,
+      "name": "WICKED RIGGIE PASTA-CINI *DINE-IN ONLY*",
+      "description": "breaded and fried angel hair, riggie sauce, mozzarella",
+      "section": "Appetizers",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-4",
+      "restaurant_id": 11,
+      "name": "\"DIRTY MARTINI\" BURRATA *dine-in only*",
+      "description": "castelveltrano olives, lemon zest, gorgonzola, stretch bread toast points",
+      "section": "Appetizers",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-5",
+      "restaurant_id": 11,
+      "name": "MEATBALL BAKE *DINE-IN ONLY*",
+      "description": "house-made meatballs,50/50 sauce, mozzarella, whipped herb ricotta",
+      "section": "Appetizers",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-6",
+      "restaurant_id": 11,
+      "name": "Pasta’s Duck Bacon Flatbread Pizza",
+      "description": "house-cured, smoked duck bacon, Humboldt Fog aged goat cheese, mozzarella, tart cherries, shallots, pomegranate drizzle, cracked black pepper, our bakery flatbread",
+      "section": "Appetizers",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-7",
+      "restaurant_id": 11,
+      "name": "SHAWARMA CAULIFLOWER",
+      "description": "harissa roasted cauliflower, spiced carrot and yogurt dip, fried onions, pomegranate seeds (Vegan)",
+      "section": "Appetizers",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": "(Vegan)"
+    },
+    {
+      "dish_id": "11-8",
+      "restaurant_id": 11,
+      "name": "GARLIC STRETCH BREAD",
+      "description": "mozzarella, house tomato sauce",
+      "section": "Appetizers",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-9",
+      "restaurant_id": 11,
+      "name": "CAESAR FRIES",
+      "description": "french fries tossed in caesar dressing drizzle, parmesan cheese, parsley",
+      "section": "Appetizers",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-10",
+      "restaurant_id": 11,
+      "name": "HOT TOM & STRETCH BREAD",
+      "description": "Our signature sauce for dipping",
+      "section": "Appetizers",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-11",
+      "restaurant_id": 11,
+      "name": "Soup D'Jour",
+      "description": "",
+      "section": "Appetizers",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-12",
+      "restaurant_id": 11,
+      "name": "Sonoma Caesar",
+      "description": "asiago, parmesan, romano, sundried tomatoes, smashed stretch bread croutons",
+      "section": "Salads",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-13",
+      "restaurant_id": 11,
+      "name": "House Antipasto *great to share*",
+      "description": "provolone, gorgonzola, roasted red and yellow peppers, cauliflower, capicola, artichokes, mixed olives, red onion, anchovy, basil italian vinaigrette",
+      "section": "Salads",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-14",
+      "restaurant_id": 11,
+      "name": "SEASONAL SALAD",
+      "description": "little gem lettuce, belgian endive, pomegranate seeds, sliced pear, goat cheese, champagne vinaigrette",
+      "section": "Salads",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-15",
+      "restaurant_id": 11,
+      "name": "Tossed Salad **VEGAN**",
+      "description": "",
+      "section": "Salads",
+      "price": 11.0,
+      "price_known": true,
+      "dietary_text": "**VEGAN**"
+    },
+    {
+      "dish_id": "11-16",
+      "restaurant_id": 11,
+      "name": "Mixed Field Greens",
+      "description": "asiago, champagne vinaigrette",
+      "section": "Salads",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-17",
+      "restaurant_id": 11,
+      "name": "MEATBALL SMASH BURGER*dine-in only*",
+      "description": "smashed house meatball, hot tom burger sauce, provolone, caramelized onions, pickles, lettuce, garlic-parmesan fries",
+      "section": "ENTREE SPECIALS",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-18",
+      "restaurant_id": 11,
+      "name": "POPPA FRANK'S CHICKEN *DINE-IN ONLY*",
+      "description": "garlic & parmesan crusted chicken with oregano & thyme, roasted broccolini, house made linguine in garlic oil.",
+      "section": "ENTREE SPECIALS",
+      "price": 33.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-19",
+      "restaurant_id": 11,
+      "name": "SHRIMP SCAMPI *DINE-IN ONLY*",
+      "description": "garlic, lemon, white wine, butter, house-made linguine, garlic crostini *make it Fra Diavolo +3",
+      "section": "ENTREE SPECIALS",
+      "price": 33.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-20",
+      "restaurant_id": 11,
+      "name": "SHORT RIB STROGONOFF",
+      "description": "chianti braised short ribs, mushroom cream sauce, house-made pappardelle garlic cream, crispy fries",
+      "section": "ENTREE SPECIALS",
+      "price": 39.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-21",
+      "restaurant_id": 11,
+      "name": "FOUR CHEESE LASAGNA",
+      "description": "house-made noodles layered with tomato sauce, alfredo, fontina, mozzarella, herbed ricotta",
+      "section": "ENTREE SPECIALS",
+      "price": 28.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-22",
+      "restaurant_id": 11,
+      "name": "PASTA'S CREAMY MAC AND CHEESE BAKE",
+      "description": "campanelle pasta, italian cheeses, romano breadcrumbs",
+      "section": "ENTREE SPECIALS",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-23",
+      "restaurant_id": 11,
+      "name": "WEST OF UTICA PORK CHOP",
+      "description": "berkshire pork chop, utica greens, gnocchi, breadcrumbs, parmesan cheese",
+      "section": "ENTREE SPECIALS",
+      "price": 31.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-24",
+      "restaurant_id": 11,
+      "name": "HOT TOM PAD THAI",
+      "description": "house-made linguine, peanut pad thai sauce, roasted red peppers, red onions, peas, green onion. add grilled chicken + 7 or shrimp +10",
+      "section": "ENTREE SPECIALS",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-25",
+      "restaurant_id": 11,
+      "name": "KING SALMON *DINE-IN ONLY* *CONTAINS NUTS*",
+      "description": "\"everything\" crusted King salmon, house-made angel hair, lemon dill cream, blistered tomatoes & shallots, dijon caper aioli",
+      "section": "ENTREE SPECIALS",
+      "price": 35.0,
+      "price_known": true,
+      "dietary_text": "*CONTAINS NUTS*"
+    },
+    {
+      "dish_id": "11-26",
+      "restaurant_id": 11,
+      "name": "BAKED MANICOTTI",
+      "description": "spinach, feta, ricotta, mozzarella, house tomato sauce",
+      "section": "ENTREE SPECIALS",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-27",
+      "restaurant_id": 11,
+      "name": "CHICKEN PARMESAN",
+      "description": "sundried tomato tapenade, house ricotta, mozzarella, housemade linguine",
+      "section": "ENTREE SPECIALS",
+      "price": 29.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-28",
+      "restaurant_id": 11,
+      "name": "HOUSE TOMATO SAUCE",
+      "description": "",
+      "section": "pasta",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-29",
+      "restaurant_id": 11,
+      "name": "OUR FAMOUS SPICY HOT TOMATO OIL",
+      "description": "locatelli cheese",
+      "section": "pasta",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-30",
+      "restaurant_id": 11,
+      "name": "WICKY-WICKY CHICKEN RIGGIES",
+      "description": "(OR MEATBALL) rigatoni, spicy-spicy tomato cream, locatelli cheese",
+      "section": "pasta",
+      "price": 27.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-31",
+      "restaurant_id": 11,
+      "name": "RIGGIE TURN DOWN",
+      "description": "alfredo & wicky-wicky chicken (or meatball) riggies, locatelli cheese",
+      "section": "pasta",
+      "price": 27.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-32",
+      "restaurant_id": 11,
+      "name": "**VEGAN** MEATBALL RIGGIES",
+      "description": "rigatoni, spicy-spicy tomato cream, house Impossible Beef meatballs (contains nuts)",
+      "section": "pasta",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": "**VEGAN**"
+    },
+    {
+      "dish_id": "11-33",
+      "restaurant_id": 11,
+      "name": "HOUSEMADE CHEESE RAVIOLI",
+      "description": "herbed ricotta, house 50/50 sauce",
+      "section": "pasta",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-34",
+      "restaurant_id": 11,
+      "name": "ALFREDO",
+      "description": "",
+      "section": "pasta",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-35",
+      "restaurant_id": 11,
+      "name": "PINK VODKA CREAM",
+      "description": "",
+      "section": "pasta",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-36",
+      "restaurant_id": 11,
+      "name": "**VEGAN VODKA CREAM**",
+      "description": "*contains nuts*",
+      "section": "pasta",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": "*contains nuts*"
+    },
+    {
+      "dish_id": "11-37",
+      "restaurant_id": 11,
+      "name": "CARBONARA",
+      "description": "peas, bacon, egg, cream, romano cheese",
+      "section": "pasta",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-38",
+      "restaurant_id": 11,
+      "name": "BOLOGNESE",
+      "description": "beef and pork bolognese, pappardelle, parmigiano-reggiano",
+      "section": "pasta",
+      "price": 25.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-39",
+      "restaurant_id": 11,
+      "name": "Garlic Oil, Broccoli & Walnuts",
+      "description": "romano, olive oil, locatelli cheese",
+      "section": "pasta",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-40",
+      "restaurant_id": 11,
+      "name": "FRESH BASIL PESTO",
+      "description": "pinenuts, walnuts, locatelli cheese",
+      "section": "pasta",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-41",
+      "restaurant_id": 11,
+      "name": "**VEGAN** BASIL PESTO",
+      "description": "pinenuts, walnuts, vegan romano",
+      "section": "pasta",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": "**VEGAN**"
+    },
+    {
+      "dish_id": "11-42",
+      "restaurant_id": 11,
+      "name": "HOT VODKA",
+      "description": "spicy hot tomato oil & pink vodka cream, locatelli cheese",
+      "section": "pasta",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-43",
+      "restaurant_id": 11,
+      "name": "HOT TOM ALFREDO",
+      "description": "spicy hot tomato oil & alfredo, locatelli cheese",
+      "section": "pasta",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-44",
+      "restaurant_id": 11,
+      "name": "SPICY BOLO",
+      "description": "spicy hot tomato oil & bolognese, parmigiano-reggiano",
+      "section": "pasta",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-45",
+      "restaurant_id": 11,
+      "name": "PESTO FREDO",
+      "description": "basil-walnut pesto & alfredo, walnuts, pinenuts, locatelli",
+      "section": "pasta",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-46",
+      "restaurant_id": 11,
+      "name": "50/50 SAUCE",
+      "description": "house tomato sauce & spicy hot tomato oil",
+      "section": "pasta",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-47",
+      "restaurant_id": 11,
+      "name": "sausage",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-48",
+      "restaurant_id": 11,
+      "name": "housemade meatballs",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-49",
+      "restaurant_id": 11,
+      "name": "vegan meatballs",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-50",
+      "restaurant_id": 11,
+      "name": "grilled, blackened or breaded chicken",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-51",
+      "restaurant_id": 11,
+      "name": "broccoli (plain or with garlic butter)",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-52",
+      "restaurant_id": 11,
+      "name": "grilled marinated portobello mushroom",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-53",
+      "restaurant_id": 11,
+      "name": "large grilled or blackened shrimp",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-54",
+      "restaurant_id": 11,
+      "name": "DRIZZLE EXTRA SPICY HOT TOM SAUCE",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-55",
+      "restaurant_id": 11,
+      "name": "HOT HONEY DRIZZLE",
+      "description": "",
+      "section": "Toppings and Sides",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-56",
+      "restaurant_id": 11,
+      "name": "HOMEMADE SOFT-SERVE GELATO",
+      "description": "rotating flavors + toppings",
+      "section": "Dessert",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-57",
+      "restaurant_id": 11,
+      "name": "PECAN PIE BROWNIE",
+      "description": "vanilla gelato, salted caramel, pie crust crumble",
+      "section": "Dessert",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-58",
+      "restaurant_id": 11,
+      "name": "PEPPERMINT MOCHA TIRAMISU",
+      "description": "mascarpone, vanilla, peppermint liqueur, espresso, crushed candy canes",
+      "section": "Dessert",
+      "price": 11.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-59",
+      "restaurant_id": 11,
+      "name": "GINGERBREAD COOKIE BUTTER CAKE**Vegan**",
+      "description": "tart cranberry, cookie butter frosting",
+      "section": "Dessert",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": "**Vegan**"
+    },
+    {
+      "dish_id": "11-60",
+      "restaurant_id": 11,
+      "name": "CANNOLI PIE",
+      "description": "ricotta, mascarpone, toasted almonds, mini chips, graham cracker crust, chocolate sauce",
+      "section": "Dessert",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "11-61",
+      "restaurant_id": 11,
+      "name": "Chocolate Pot De Creme",
+      "description": "whipped cream, chocolate chip cookie slice",
+      "section": "Dessert",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,1139 @@
+{
+  "restaurant_id": 16,
+  "restaurant_name": "Guadalajara Mexican Restaurant",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:20",
+  "dishes": [
+    {
+      "dish_id": "16-1",
+      "restaurant_id": 16,
+      "name": "Coctel De Camaron",
+      "description": "Mexican Style Shrimp Cocktail made with our House Special Clamato Mix, Pico de Gallo, Avocado. Garnished with fresh Cilantro and a slice of Orange and Lime.",
+      "section": "APPETIZERS",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-2",
+      "restaurant_id": 16,
+      "name": "Chori Fries",
+      "description": "Our Mexican Fries topped with grilled Chorizo, Shredded Cheese, Queso, Sour Cream and Pico de Gallo.",
+      "section": "APPETIZERS",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-3",
+      "restaurant_id": 16,
+      "name": "Birria Fries",
+      "description": "Our Mexican Fries loaded with Birria Taco Meat, topped with Mozzarella Cheese, Chipotle Sauce, Sour Cream, Pico de Gallo and Fresh Guacamole",
+      "section": "APPETIZERS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-4",
+      "restaurant_id": 16,
+      "name": "Queso Fundido",
+      "description": "Chorizo, house queso, and tortillas.",
+      "section": "APPETIZERS",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-5",
+      "restaurant_id": 16,
+      "name": "Jalapeño Poppers (8)",
+      "description": "Fresh jalapeños filled with melted cheddar cheese and fried to golden perfection.",
+      "section": "APPETIZERS",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-6",
+      "restaurant_id": 16,
+      "name": "Guacamole Azteca",
+      "description": "Diced fresh avocado mixed with onions, tomatoes, cilantro, jalapeño peppers and lime.",
+      "section": "APPETIZERS",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-7",
+      "restaurant_id": 16,
+      "name": "Tex Mex Nachos",
+      "description": "A bed of Nachos topped with Fajita-style Chicken, Steak, Shrimp, Sautéed Bell Peppers, Onions, and Tomatoes. Then smothered with our House Queso",
+      "section": "APPETIZERS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-8",
+      "restaurant_id": 16,
+      "name": "House Queso",
+      "description": "",
+      "section": "APPETIZERS",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-9",
+      "restaurant_id": 16,
+      "name": "Guacamole",
+      "description": "",
+      "section": "APPETIZERS",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-10",
+      "restaurant_id": 16,
+      "name": "Hot Salsa (Tomatillo)",
+      "description": "",
+      "section": "APPETIZERS",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-11",
+      "restaurant_id": 16,
+      "name": "Pico De Gallo",
+      "description": "",
+      "section": "APPETIZERS",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-12",
+      "restaurant_id": 16,
+      "name": "Refried Beans Dip in House Queso",
+      "description": "",
+      "section": "APPETIZERS",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-13",
+      "restaurant_id": 16,
+      "name": "Carne Diped in House Queso",
+      "description": "",
+      "section": "APPETIZERS",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-14",
+      "restaurant_id": 16,
+      "name": "Taco Salad Fajitas",
+      "description": "A crispy flour tortilla with tender sliced grilled chicken or beef with bell peppers, onions, tomatoes, and cheese. Served with guacamole, sour cream, and beans",
+      "section": "SALAD",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-15",
+      "restaurant_id": 16,
+      "name": "Chicken Soup",
+      "description": "",
+      "section": "SOUP",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-16",
+      "restaurant_id": 16,
+      "name": "Caldo De Camaron (Shrimp Soup)",
+      "description": "",
+      "section": "SOUP",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-17",
+      "restaurant_id": 16,
+      "name": "Bean Burrito and Tostada with a cheese enchilada",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-18",
+      "restaurant_id": 16,
+      "name": "Bean Chalupa, cheese enchilada and beans",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-19",
+      "restaurant_id": 16,
+      "name": "Bean Burrito and Chalupa with cheese quesadilla",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-20",
+      "restaurant_id": 16,
+      "name": "Bean Tostaguac, Cheese enchilada and rice",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-21",
+      "restaurant_id": 16,
+      "name": "Bean Burrito, Cheese enchilada and quesadilla",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-22",
+      "restaurant_id": 16,
+      "name": "One Spinach and one mushroom quesadilla",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-23",
+      "restaurant_id": 16,
+      "name": "One potato and one creamy spinach\nburrito topped with burrito sauce and cheese",
+      "description": "",
+      "section": "VEGETARIAN",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-24",
+      "restaurant_id": 16,
+      "name": "Yolandas",
+      "description": "Three chicken enchiladas with a special sauce. Served with rice and crema salad.",
+      "section": "ENCHILADAS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-25",
+      "restaurant_id": 16,
+      "name": "La Mi Patria",
+      "description": "Three enchiladas: chicken with creamy house queso, beef with zesty green sauce, and cheese with red sauce. Served with rice and crema salad.",
+      "section": "ENCHILADAS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-26",
+      "restaurant_id": 16,
+      "name": "Enchiladas Supreme",
+      "description": "Four enchiladas:  beef, chicken, cheese, and bean covered with enchilada sauce, topped with lettuce, tomatoes, and sour cream",
+      "section": "ENCHILADAS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-27",
+      "restaurant_id": 16,
+      "name": "Enchiladas Verdes",
+      "description": "Three chicken enchiladas topped with green avocado salsa and fresh Mexican cheese. Served with rice and creama salad.",
+      "section": "ENCHILADAS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-28",
+      "restaurant_id": 16,
+      "name": "Baja Tacos",
+      "description": "Breaded and deep fried shrimp or tilapia served with lettuce, Pico de Gallo and Baha sauce with a side of rice and beans.",
+      "section": "TACOS",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-29",
+      "restaurant_id": 16,
+      "name": "Tacos Al Pastor",
+      "description": "Three grilled pork and pineapple tacos topped with onion and cilantro. Served with rice, beans.",
+      "section": "TACOS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-30",
+      "restaurant_id": 16,
+      "name": "Taco De Camaron",
+      "description": "Three shrimp tacos with lettuce, cheese, and special sauce.",
+      "section": "TACOS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-31",
+      "restaurant_id": 16,
+      "name": "Taco De Carne Asada",
+      "description": "Three Marinated Steak Tacos topped with Onions and Cilantro. Served with rice and beans.",
+      "section": "TACOS",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-32",
+      "restaurant_id": 16,
+      "name": "Taco A La Diabla",
+      "description": "Three steak chorizo tacos served with onion and cilantro.",
+      "section": "TACOS",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-33",
+      "restaurant_id": 16,
+      "name": "Taco De Carnitas",
+      "description": "Three mexican pork tacos served with onion and cilantro.",
+      "section": "TACOS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-34",
+      "restaurant_id": 16,
+      "name": "Tacos De Chorizo",
+      "description": "Three ground pork sausage tacos served with onion and cilantro.",
+      "section": "TACOS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-35",
+      "restaurant_id": 16,
+      "name": "Mar Y Tierra Taco",
+      "description": "Three surf ‘n’ turf (shrimp and steak) tacos topped with lettuce, cheese, and chipotle sauce. Served with rice and beans",
+      "section": "TACOS",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-36",
+      "restaurant_id": 16,
+      "name": "Tacos De Pollo Asado",
+      "description": "Three grilled chicken tacos topped with onion and cilantro. Served with rice and beans.",
+      "section": "TACOS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-37",
+      "restaurant_id": 16,
+      "name": "Birria Tacos",
+      "description": "Our fan-favourite birria: juicy, slow-braised marinated beef simmered with dried chiles, garlic, herbs and bold spices in a rich savoury broth. Topped with fresh onion and cilantro, served with rice and beans.",
+      "section": "TACOS",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-38",
+      "restaurant_id": 16,
+      "name": "Burritos Deluxe",
+      "description": "One chicken & bean and one beef & bean burrito topped with lettuce, sour cream, and tomatoes.",
+      "section": "BURRITOS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-39",
+      "restaurant_id": 16,
+      "name": "El Burrito Ranchero",
+      "description": "Two burritos with grilled chicken and cheese, topped with house queso, burrito sauce, pico de gallo, and choice of rice or beans",
+      "section": "BURRITOS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-40",
+      "restaurant_id": 16,
+      "name": "Santa Fe Burrito",
+      "description": "Grilled chicken with chipotle sauce wrapped and topped with house queso. Served with pico de gallo, sour cream, guacamole, rice, and beans.",
+      "section": "BURRITOS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-41",
+      "restaurant_id": 16,
+      "name": "Mucho Grande Burrito",
+      "description": "Your choice of grilled chicken or steak, cooked with onions, tomatoes, bell peppers topped with house queso and burrito sauce. Served with rice, beans, sour cream, and a crema salad.",
+      "section": "BURRITOS",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-42",
+      "restaurant_id": 16,
+      "name": "Primo Special",
+      "description": "12’’ burrito filled with grilled chicken and chorizo topped with house queso and burrito sauce. Served with rice and beans.",
+      "section": "BURRITOS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-43",
+      "restaurant_id": 16,
+      "name": "Burrito Jalisco",
+      "description": "Big deep-fried burrito with ground beef, chicken, rice, and beans inside. Topped with nacho house queso and burrito sauce. Served with carne asada, chicken flautas, and cheese quesadilla.",
+      "section": "BURRITOS",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-44",
+      "restaurant_id": 16,
+      "name": "Nachos Fajitas",
+      "description": "Nachos with cheese, grilled steak or chicken, onions, tomatoes, and bell peppers, topped with lettuce, tomatoes, sour cream and served with beans",
+      "section": "FAJITAS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-45",
+      "restaurant_id": 16,
+      "name": "Texas Fajitas",
+      "description": "Tender sliced and grilled beef, chicken, and shrimp with bell peppers, onions, and tomatoes. Served with guacamole salad, sour cream, rice beans, and two tortillas",
+      "section": "FAJITAS",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-46",
+      "restaurant_id": 16,
+      "name": "Fajitas",
+      "description": "Tender sliced grilled steak or chicken with bell peppers, onions and tomatoes. Served with guacamole, sour cream, rice, beans and two tortillas",
+      "section": "FAJITAS",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-47",
+      "restaurant_id": 16,
+      "name": "Mixed Fajitas",
+      "description": "Tender sliced grilled beef and chicken with bell peppers, onions, and tomatoes. Served with guacamole salad, sour cream, rice, beans, and 2 tortillas",
+      "section": "FAJITAS",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-48",
+      "restaurant_id": 16,
+      "name": "Vegetable Fajitas",
+      "description": "Grilled Broccoli, cauliflower, mushrooms, and carrots with onions, tomatoes, and bell peppers. Served with guacamole salad, sour cream, rice, beans and two tortillas",
+      "section": "FAJITAS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-49",
+      "restaurant_id": 16,
+      "name": "Shrimp Fajitas",
+      "description": "Shrimp with bell peppers, onions, and tomatoes. Served with guacamole salad, two tortillas, rice and beans",
+      "section": "FAJITAS",
+      "price": 25.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-50",
+      "restaurant_id": 16,
+      "name": "Fajitas Del Mar",
+      "description": "Grilled onions, tomatoes, bell peppers, shrimp, fish, octopus and oysters. Served with rice, beans, guacamole salad, and two tortillas",
+      "section": "FAJITAS",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-51",
+      "restaurant_id": 16,
+      "name": "Quesadilla Deluxe",
+      "description": "Quesadilla with grilled shrimp, cooked with onions, tomatoes, bell peppers, and topped with house queso. Served with rice and crema salad.",
+      "section": "QUESADILAS",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-52",
+      "restaurant_id": 16,
+      "name": "Fajitas Quesadilla",
+      "description": "Flour quesadilla with your choice of steak, chicken slices, chorizo, or carnitas with bell peppers, onions,\ntomatoes, and topped with house queso. Served with sour cream, guacamole, pico de gallo, rice and beans.",
+      "section": "QUESADILAS",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-53",
+      "restaurant_id": 16,
+      "name": "Quesadilla Roja",
+      "description": "Quesadilla with your choice of ground beef, grilled chicken or beans as well as your choice of red ranchero or verde sauce. Served with lettuce, sour cream, and rice.",
+      "section": "QUESADILAS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-54",
+      "restaurant_id": 16,
+      "name": "Quesadilla Verde",
+      "description": "Quesadilla with your choice of ground beef, grilled chicken or beans as well as your choice of red ranchero or verde sauce. Served with lettuce, sour cream, and rice.",
+      "section": "QUESADILAS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-55",
+      "restaurant_id": 16,
+      "name": "Cheese Steak Quesadilla",
+      "description": "Steak and onion quesadilla covered with house queso. Served with rice and crema salad",
+      "section": "QUESADILAS",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-56",
+      "restaurant_id": 16,
+      "name": "Birria Quesadilla",
+      "description": "Delicious slow-cooked beef, dried chiles, garlic, herbs, and spices cooked in broth. Then grilled with cheese in a flour tortilla. Served with marinated birria consume, rice, and a creama salad.",
+      "section": "QUESADILAS",
+      "price": 25.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-57",
+      "restaurant_id": 16,
+      "name": "Chicken Flautas",
+      "description": "Three Fried Chicken Taquitos made with Corn Tortillas, topped with House Queso. Served with our Mexican Rice and crema salad.",
+      "section": "CHICKEN",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-58",
+      "restaurant_id": 16,
+      "name": "Mole Ranchero",
+      "description": "Freshly Sliced Grilled Chicken with our Signature Mole Sauce and Sesame Seeds, served with our Mexican Rice and Beans. Accompanied with Flour Tortillas.",
+      "section": "CHICKEN",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-59",
+      "restaurant_id": 16,
+      "name": "Arroz Con Pollo",
+      "description": "Freshly sliced Grilled Chicken, Sautéed to perfection with Bell Peppers, Onions, and Tomatoes. Served over a bed of Fresh Mexican Rice, then topped with our House Queso.",
+      "section": "CHICKEN",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-60",
+      "restaurant_id": 16,
+      "name": "Pollo Con Crema",
+      "description": "Shredded chicken cooked in our special house cream salsa. Served with rice, beans & tortillas.",
+      "section": "CHICKEN",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-61",
+      "restaurant_id": 16,
+      "name": "Pollo Asado",
+      "description": "Grilled chicken breast cooked with onions, topped with house queso. Served with rice, beans, and two tortillas.",
+      "section": "CHICKEN",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-62",
+      "restaurant_id": 16,
+      "name": "Pollo Diabla",
+      "description": "Grilled chicken breast cooked with chipotle and tomatillo sauce. Served with rice, with sautéed onions, beans, crema salad, and two tortillas.",
+      "section": "CHICKEN",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-63",
+      "restaurant_id": 16,
+      "name": "Chori Pollo",
+      "description": "Mexican sausage, grilled chicken breast with queso cheese, rice, beans & tortillas",
+      "section": "CHICKEN",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-64",
+      "restaurant_id": 16,
+      "name": "Pollo Feliz",
+      "description": "Grilled chicken breast cooked with sautéed onions topped with creamy spinach, mushrooms and queso cheese. Served with rice, sauteed onions, beans, and tortillas",
+      "section": "CHICKEN",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-65",
+      "restaurant_id": 16,
+      "name": "Carnitas",
+      "description": "Tender pork tips with rice and beans, pico de gallo, jalapeño peppers & two tortillas",
+      "section": "PORK",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-66",
+      "restaurant_id": 16,
+      "name": "Carnitas Mexicanas",
+      "description": "Tender Pulled Pork sautéed with Onions and Nopal (cactus). Served on a bed of fresh Lettuce, Jalapeños, and Pico de Gallo. Accompanied with our Mexican Rice, beans, and (2) Tortillas.",
+      "section": "PORK",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-67",
+      "restaurant_id": 16,
+      "name": "Chile Verde",
+      "description": "Authentic Mexican Pork Dish, Pan Seared with Onions and our Signature Green Salsa. Served with our Mexican Rice, Beans, Pico de Gallo, Crema Salad and (2) tortillas.",
+      "section": "PORK",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-68",
+      "restaurant_id": 16,
+      "name": "Pescado Jalisco",
+      "description": "Grilled fish with shrimp and house queso. Served with rice and crema salad",
+      "section": "SEAFOOD",
+      "price": 25.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-69",
+      "restaurant_id": 16,
+      "name": "Camarones Al Chipotle",
+      "description": "Shrimp cooked with chipotle cream cause. Served with rice, beans, crema salad and two tortillas",
+      "section": "SEAFOOD",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-70",
+      "restaurant_id": 16,
+      "name": "Camarones A La Diabla",
+      "description": "Shrimp suited in extra spicy sauce. Served with rice, beans, crema salad, and tortillas",
+      "section": "SEAFOOD",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-71",
+      "restaurant_id": 16,
+      "name": "Camarones Al Mojo De Ajo",
+      "description": "Grilled shrimp cooked in garlic sauce. Served with lettuce, tomatoes, crema salad, rice, beans and two tortillas",
+      "section": "SEAFOOD",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-72",
+      "restaurant_id": 16,
+      "name": "Seafood Soup",
+      "description": "Chef's special seafood soup, made to order with shrimp, mussels, squid, and tilapia, simmered to perfection with fresh California-style vegetables.",
+      "section": "SEAFOOD",
+      "price": 36.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-73",
+      "restaurant_id": 16,
+      "name": "Carne Asada",
+      "description": "Tender beef served with rice and beans, sautéed onions, crema salad, and two tortillas",
+      "section": "BEEF/STEAK",
+      "price": 25.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-74",
+      "restaurant_id": 16,
+      "name": "Steak Chipotle",
+      "description": "Tender beef served with rice and beans, tomatillo sauce, sautéed onions, guacamole salad, and two tortillas",
+      "section": "BEEF/STEAK",
+      "price": 26.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-75",
+      "restaurant_id": 16,
+      "name": "Steak Poblano",
+      "description": "Grilled ribeye steak with poblano pepper, covered with ranchero sauce. Served with rice, sautéed onions, beans, and two tortillas",
+      "section": "BEEF/STEAK",
+      "price": 29.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-76",
+      "restaurant_id": 16,
+      "name": "Special Steak",
+      "description": "Grilled ribeye steak with jumbo shrimp sautéed with house vegetables. Served with rice, crema salad & two tortillas",
+      "section": "BEEF/STEAK",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-77",
+      "restaurant_id": 16,
+      "name": "Steak Jalisco",
+      "description": "Grilled ribeye steak cooked with onions & shrimp, topped with house queso, pineapple, and pico de gallo. Served with rice, beans and tortillas",
+      "section": "BEEF/STEAK",
+      "price": 31.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-78",
+      "restaurant_id": 16,
+      "name": "Steak Con Camarones",
+      "description": "Ribeye steak topped with shrimp and house queso. Served with rice, beans, crema salad, with sautéed onions and tortillas",
+      "section": "BEEF/STEAK",
+      "price": 30.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-79",
+      "restaurant_id": 16,
+      "name": "Chile Colorado",
+      "description": "Steak cooked in our homemade hot sauce. Served with two tortillas, rice, and beans",
+      "section": "BEEF/STEAK",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-80",
+      "restaurant_id": 16,
+      "name": "EL Volcan",
+      "description": "Our Signature Dish - Juicy Carne Asada (steak), Chicken and Shrimp. Alongside Chicken Taquitos covered with fresh sliced Avocado, Jalapeños, Pico de Gallo, and House Queso. And on the side Rice, Beans and Flour Tortillas.",
+      "section": "CHEFS SPECIALS",
+      "price": 42.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-81",
+      "restaurant_id": 16,
+      "name": "Pina Tropical",
+      "description": "Grilled Chicken, Steak and Shrimp sautéed with Bell Peppers, Onions, Tomatoes, and diced Pineapples, then smothered in our House Queso. All served inside a freshly half cut Pineapple with Rice, Guacamole Salad on the side with a Flour Tortilla.",
+      "section": "CHEFS SPECIALS",
+      "price": 31.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-82",
+      "restaurant_id": 16,
+      "name": "Fajita Loca",
+      "description": "Sizzling Grilled Steak, Chicken, Shrimp, Chorizo and Carnitas (pork). Sautéed within Bell Pepper, Tomatoes, and Onions! Served with fresh Frijoles (beans), Guacamole Salad, and Tortillas on the side.",
+      "section": "CHEFS SPECIALS",
+      "price": 33.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-83",
+      "restaurant_id": 16,
+      "name": "Hot Tamales",
+      "description": "Two Shredded Chicken House Made Tamales, covered with our signature Queso and your choice of Mole or Verde Sauce. Served with rice & beans.",
+      "section": "CHEFS SPECIALS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-84",
+      "restaurant_id": 16,
+      "name": "Chile Poblanos",
+      "description": "Two House Made Cheese Stuffed Chile Poblanos, topped with our Ranchero Sauce. Served with Rice, Beans and flour tortillas.",
+      "section": "CHEFS SPECIALS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-85",
+      "restaurant_id": 16,
+      "name": "Chimichangas",
+      "description": "Two soft or fried tortillas, filled with your choice of Ground Beef, Chicken, or Pork topped with Special Sauce and House Queso. Accompanied by a side of Beans and Crema Salad.",
+      "section": "CHEFS SPECIALS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-86",
+      "restaurant_id": 16,
+      "name": "Tortas",
+      "description": "Your choice of Carnitas, Steak, or Chicken. Topped with Lettuce, Tomatoes, Onions, Jalapenos, Shredded Cheese, avocado, and beans served on Torta bread with a side of fries.",
+      "section": "CHEFS SPECIALS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-87",
+      "restaurant_id": 16,
+      "name": "El Combo",
+      "description": "",
+      "section": "CHEFS SPECIALS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-88",
+      "restaurant_id": 16,
+      "name": "Delicious Chalupa, a home made Chile Relleno, Taco, Enchilada, Burrito, with a side of Rice and Beans. (your choice of protein: beef, chicken, bean, or cheese)",
+      "description": "",
+      "section": "",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-89",
+      "restaurant_id": 16,
+      "name": "Taco And Enchilada",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-90",
+      "restaurant_id": 16,
+      "name": "Taco And Burrito",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-91",
+      "restaurant_id": 16,
+      "name": "Taco Or Enchilada, Rice Or Beans",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-92",
+      "restaurant_id": 16,
+      "name": "Quesadilla And Fries",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-93",
+      "restaurant_id": 16,
+      "name": "Quesadilla And Rice",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-94",
+      "restaurant_id": 16,
+      "name": "Corn Dog And Fries",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-95",
+      "restaurant_id": 16,
+      "name": "Chicken Fingers And Fries",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-96",
+      "restaurant_id": 16,
+      "name": "Cheese Sticks",
+      "description": "",
+      "section": "KIDS MENU",
+      "price": 9.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-97",
+      "restaurant_id": 16,
+      "name": "Mexican Pizza",
+      "description": "Fried Corn Tortilla, Ground Beef, Frijoles, Cheese, Tomatoes and Special Sauce served with crispy Mexican Fries",
+      "section": "KIDS MENU",
+      "price": 9.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-98",
+      "restaurant_id": 16,
+      "name": "Sour Cream",
+      "description": "",
+      "section": "SIDES",
+      "price": 2.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-99",
+      "restaurant_id": 16,
+      "name": "Guacamole Salad",
+      "description": "",
+      "section": "SIDES",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-100",
+      "restaurant_id": 16,
+      "name": "Corn Tortillas (2)",
+      "description": "",
+      "section": "SIDES",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-101",
+      "restaurant_id": 16,
+      "name": "Flour Tortillas (2)",
+      "description": "",
+      "section": "SIDES",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-102",
+      "restaurant_id": 16,
+      "name": "Side Of Rice",
+      "description": "",
+      "section": "SIDES",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-103",
+      "restaurant_id": 16,
+      "name": "Side Of Beans",
+      "description": "",
+      "section": "SIDES",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-104",
+      "restaurant_id": 16,
+      "name": "Chopped Onion",
+      "description": "",
+      "section": "SIDES",
+      "price": 2.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-105",
+      "restaurant_id": 16,
+      "name": "Chopped Tomato",
+      "description": "",
+      "section": "SIDES",
+      "price": 2.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-106",
+      "restaurant_id": 16,
+      "name": "Jalapeno Peppers",
+      "description": "",
+      "section": "SIDES",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-107",
+      "restaurant_id": 16,
+      "name": "French Fries",
+      "description": "",
+      "section": "SIDES",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-108",
+      "restaurant_id": 16,
+      "name": "Churros",
+      "description": "",
+      "section": "DESSERTS",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-109",
+      "restaurant_id": 16,
+      "name": "Flan – Mexican Custard",
+      "description": "",
+      "section": "DESSERTS",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-110",
+      "restaurant_id": 16,
+      "name": "Fried Ice Cream",
+      "description": "",
+      "section": "DESSERTS",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-111",
+      "restaurant_id": 16,
+      "name": "Churro Cake",
+      "description": "",
+      "section": "DESSERTS",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-112",
+      "restaurant_id": 16,
+      "name": "Xangos",
+      "description": "Cheesecake wrapped in a tortilla and dusted with cinnamon and sugar",
+      "section": "DESSERTS",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "16-113",
+      "restaurant_id": 16,
+      "name": "Homemade Churro Cookie Sandwich",
+      "description": "",
+      "section": "DESSERTS",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

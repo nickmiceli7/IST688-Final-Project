@@ -1,0 +1,309 @@
+{
+  "restaurant_id": 18,
+  "restaurant_name": "Kofta Burger",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:22",
+  "dishes": [
+    {
+      "dish_id": "18-1",
+      "restaurant_id": 18,
+      "name": "Kofta Burger",
+      "description": "Spiced beef patty, sumac onion, tomato, parsley, white cheddar, garlic sauce",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-2",
+      "restaurant_id": 18,
+      "name": "Greek Smashburger",
+      "description": "Two angus smash patties, lettuce, tomato, cucumber, mint, tzatziki sauce, feta cheese",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-3",
+      "restaurant_id": 18,
+      "name": "Spicy Harissa-Jalapeño",
+      "description": "lettuce, tomato, cheddar, sliced jalapeño, spicy harissa sauce",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-4",
+      "restaurant_id": 18,
+      "name": "Mushroom & Tahini",
+      "description": "Wild mushrooms, tahini sauce, lettuce, tomato, cheddar",
+      "section": "Burgers",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-5",
+      "restaurant_id": 18,
+      "name": "Fried Chicken Burger",
+      "description": "Crispy chicken thigh, lettuce, tomato, onion, banana peppers, red pepper ranch",
+      "section": "Burgers",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-6",
+      "restaurant_id": 18,
+      "name": "All American",
+      "description": "Two angus smash patties, lettuce, tomato, American cheese, burger sauce",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-7",
+      "restaurant_id": 18,
+      "name": "Avocado Lover",
+      "description": "Lettuce, tomato, cheddar, sliced avocado, pomegranate molasses",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-8",
+      "restaurant_id": 18,
+      "name": "Gochujang Smash",
+      "description": "Two angus smash patties, grilled onion, lettuce, tomato, jalapeño, gochujang aioli",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-9",
+      "restaurant_id": 18,
+      "name": "Pomegranate BBQ",
+      "description": "Fried shallots, cheddar, lettuce, tomato, pomegranate BBQ",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-10",
+      "restaurant_id": 18,
+      "name": "Falafel Smashburger",
+      "description": "Smashed chickpea patty, lettuce, tomato, cheddar, mango sauce",
+      "section": "Burgers",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-11",
+      "restaurant_id": 18,
+      "name": "Macaroni & Cheese",
+      "description": "Cavatappi pasta, spiced cheddar cream sauce",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-12",
+      "restaurant_id": 18,
+      "name": "Garlic Chicken Mac",
+      "description": "",
+      "section": "Burgers",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-13",
+      "restaurant_id": 18,
+      "name": "Lamb & Harissa Mac",
+      "description": "",
+      "section": "Burgers",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-14",
+      "restaurant_id": 18,
+      "name": "Plain Jane",
+      "description": "",
+      "section": "Burgers",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-15",
+      "restaurant_id": 18,
+      "name": "Toasted Shawarma",
+      "description": "Choice of chicken or lamb, tomato, sumac onion, pickles, tahini",
+      "section": "Wraps",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-16",
+      "restaurant_id": 18,
+      "name": "Cheeseburger Shawarma",
+      "description": "Four smash patties, American cheese, tomato, onion, pickles, burger sauce",
+      "section": "Wraps",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-17",
+      "restaurant_id": 18,
+      "name": "Samosa Nachos",
+      "description": "Crispy corn chips, beef, potato, chickpea, onion and tomato topped with chutney, and fresh cilantro",
+      "section": "Pitas",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-18",
+      "restaurant_id": 18,
+      "name": "Lamp Pita Pocket",
+      "description": "grilled lamb, pomegranate, sumac onion, tahini",
+      "section": "Pitas",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-19",
+      "restaurant_id": 18,
+      "name": "Chicken Pita",
+      "description": "Chicken, tomato, pickles, parsley, tzatziki",
+      "section": "Pitas",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-20",
+      "restaurant_id": 18,
+      "name": "Veggie Pita",
+      "description": "Roosted eggplant, chickpeas, sumac onion, cucumber, garlic sauce",
+      "section": "Pitas",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-21",
+      "restaurant_id": 18,
+      "name": "Garlic Caesar",
+      "description": "Crisp romaine, garlic dressing, za’atar croutons",
+      "section": "Salads",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-22",
+      "restaurant_id": 18,
+      "name": "Avocado & Feta",
+      "description": "Mixed greens, sliced avocado, onion, chickpea, feta, tzatziki",
+      "section": "Salads",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-23",
+      "restaurant_id": 18,
+      "name": "Crispy Chicken & Jalapeno",
+      "description": "Mixed greens, crispy chicken, onion, fresh jalapenos, cheddar cheese, tortilla strips, red pepper ranch",
+      "section": "Salads",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-24",
+      "restaurant_id": 18,
+      "name": "Side Salad",
+      "description": "Mixed greens, cucumber, tomato, onion, chickpeas, sumac vinaigrette",
+      "section": "Salads",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-25",
+      "restaurant_id": 18,
+      "name": "Lamb Bowl",
+      "description": "Basmati Rice, tomato, onion, banana pepper cucumber, pickles, garlic sauce",
+      "section": "Bowls",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-26",
+      "restaurant_id": 18,
+      "name": "Chicken Bowl",
+      "description": "Basmati Rice, tomato, onion, banana pepper cucumber, pickles, tzatziki sauce",
+      "section": "Bowls",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-27",
+      "restaurant_id": 18,
+      "name": "Eggplant Bowl",
+      "description": "Basmati Rice, tomato, onion, banana pepper cucumber, pickles, tahini sauce",
+      "section": "Bowls",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-28",
+      "restaurant_id": 18,
+      "name": "6 Piece",
+      "description": "Curry spiced, served with BBQ",
+      "section": "Chicken tenders",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-29",
+      "restaurant_id": 18,
+      "name": "10 Piece",
+      "description": "Curry spiced, served with BBQ",
+      "section": "Chicken tenders",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "18-30",
+      "restaurant_id": 18,
+      "name": "Baklava",
+      "description": "",
+      "section": "Sweets",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,419 @@
+{
+  "restaurant_id": 12,
+  "restaurant_name": "Oh My Darling",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:16",
+  "dishes": [
+    {
+      "dish_id": "12-1",
+      "restaurant_id": 12,
+      "name": "Cheesy Hash & Greens",
+      "description": "",
+      "section": "Featured Items",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-2",
+      "restaurant_id": 12,
+      "name": "Country Sausage Gravy + Biscuits",
+      "description": "flaky biscuits smothered with sausage gravy - served with greens",
+      "section": "Featured Items",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-3",
+      "restaurant_id": 12,
+      "name": "Side Eggs (2)",
+      "description": "",
+      "section": "Featured Items",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-4",
+      "restaurant_id": 12,
+      "name": "Avocado Toast",
+      "description": "soft boiled egg, sprouts, toasted baguette",
+      "section": "Good Morning, Darling",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-5",
+      "restaurant_id": 12,
+      "name": "Breakfast Flatbread",
+      "description": "scrambled eggs, cheddar, mushrooms",
+      "section": "Good Morning, Darling",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-6",
+      "restaurant_id": 12,
+      "name": "Caesar Salad",
+      "description": "Romaine, with sliced red onions, roasted red peppers, baked croutons, and Caesar dressing.",
+      "section": "Good Morning, Darling",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-7",
+      "restaurant_id": 12,
+      "name": "Caprese",
+      "description": "fresh mozzarella, tomatoes, basil, balsamic reduction",
+      "section": "Good Morning, Darling",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-8",
+      "restaurant_id": 12,
+      "name": "Chicken + Waffles",
+      "description": "maple aioli, pickles and greens",
+      "section": "Good Morning, Darling",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-9",
+      "restaurant_id": 12,
+      "name": "Classic Egg",
+      "description": "two eggs your style, choice of bacon, turkey sausage or ham, homefries, greens",
+      "section": "Good Morning, Darling",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-10",
+      "restaurant_id": 12,
+      "name": "Cornbread Loaf w/Honeybutter",
+      "description": "",
+      "section": "Good Morning, Darling",
+      "price": 7.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-11",
+      "restaurant_id": 12,
+      "name": "Croque Madam",
+      "description": "",
+      "section": "Good Morning, Darling",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-12",
+      "restaurant_id": 12,
+      "name": "Darling Parfait",
+      "description": "fresh fruit, granola, honey",
+      "section": "Good Morning, Darling",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-13",
+      "restaurant_id": 12,
+      "name": "Farmer's Omelette",
+      "description": "ham, gruyere, asparagus, homefries, mixed greens",
+      "section": "Good Morning, Darling",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-14",
+      "restaurant_id": 12,
+      "name": "Full Housemade Mac + Cheese",
+      "description": "gruyere, sharp cheddar, parmesan, breadcrumbs, garlic bread",
+      "section": "Good Morning, Darling",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-15",
+      "restaurant_id": 12,
+      "name": "Banana Bread French Toast",
+      "description": "bananas, powdered sugar - served with greens and your choice of protein - contains walnuts*",
+      "section": "Griddle",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-16",
+      "restaurant_id": 12,
+      "name": "Lemon Ricotta Pancakes",
+      "description": "topped with homemade lemon custard and fresh fruit - served with greens and your choice of protein",
+      "section": "Griddle",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-17",
+      "restaurant_id": 12,
+      "name": "Side Of Eggs",
+      "description": "",
+      "section": "Griddle",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-18",
+      "restaurant_id": 12,
+      "name": "Cinnamon Roll Buttermilk Pancakes",
+      "description": "",
+      "section": "Griddle",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-19",
+      "restaurant_id": 12,
+      "name": "Classic Benedict",
+      "description": "homemade hollandaise, two poached eggs over thick sliced ham served on a Portuguese muffin - served with homefries and greens",
+      "section": "Benedicts",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-20",
+      "restaurant_id": 12,
+      "name": "California Benedict",
+      "description": "avocado, spinach, homemade jalapeno hollandaise, Portuguese muffin - served with homefries + greens",
+      "section": "Benedicts",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-21",
+      "restaurant_id": 12,
+      "name": "Salmon Benedict",
+      "description": "homemade hollandaise, two poached eggs over thick sliced salmon served on a Portuguese muffin - served with homefries and greens",
+      "section": "Benedicts",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-22",
+      "restaurant_id": 12,
+      "name": "Portobello Benedict",
+      "description": "portobello base, goat cheese and poached eggs over a Portuguese muffin - served with homefries + greens",
+      "section": "Benedicts",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-23",
+      "restaurant_id": 12,
+      "name": "Brunch Burger",
+      "description": "Pat LaFrieda beef, sunny side up egg, bacon, hollandaise on a portuguese muffin - served with truffle fries",
+      "section": "Handhelds",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-24",
+      "restaurant_id": 12,
+      "name": "Impossible Burger",
+      "description": "",
+      "section": "Handhelds",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-25",
+      "restaurant_id": 12,
+      "name": "Lee Lee's Chicken Sandwich",
+      "description": "grilled chicken, provolone, avocado, sprouts, herb aioli, truffle fries. Served on a brioche bun",
+      "section": "Handhelds",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-26",
+      "restaurant_id": 12,
+      "name": "Taragon Chicken Salad Sandwich",
+      "description": "apples, celery and pecans on a portuguese muffin - served with truffle fries",
+      "section": "Handhelds",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-27",
+      "restaurant_id": 12,
+      "name": "The Crispy Chick",
+      "description": "buttermilk fried chicken breast, pimento, lettuce, tomato, chipotle aiolo, pickles and truffle fries",
+      "section": "Handhelds",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-28",
+      "restaurant_id": 12,
+      "name": "Darling BLAT",
+      "description": "",
+      "section": "Handhelds",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-29",
+      "restaurant_id": 12,
+      "name": "Scrambled Eggs + a Pancake",
+      "description": "",
+      "section": "Oliver's Corner (12 + under pls)",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-30",
+      "restaurant_id": 12,
+      "name": "Grilled Cheese",
+      "description": "served with plain fries",
+      "section": "Oliver's Corner (12 + under pls)",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-31",
+      "restaurant_id": 12,
+      "name": "Angus Hamburger",
+      "description": "served with plain fries",
+      "section": "Oliver's Corner (12 + under pls)",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-32",
+      "restaurant_id": 12,
+      "name": "Kids Mac + Cheese",
+      "description": "served with plain fries",
+      "section": "Oliver's Corner (12 + under pls)",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-33",
+      "restaurant_id": 12,
+      "name": "Chicken Quesadilla",
+      "description": "served with plain fries",
+      "section": "Oliver's Corner (12 + under pls)",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-34",
+      "restaurant_id": 12,
+      "name": "Side of bacon",
+      "description": "",
+      "section": "Sides",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-35",
+      "restaurant_id": 12,
+      "name": "Side bacon",
+      "description": "",
+      "section": "Sides",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-36",
+      "restaurant_id": 12,
+      "name": "Side of white toast",
+      "description": "",
+      "section": "Sides",
+      "price": 2.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-37",
+      "restaurant_id": 12,
+      "name": "Side Turkey Sausage",
+      "description": "",
+      "section": "Sides",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-38",
+      "restaurant_id": 12,
+      "name": "Parmesan Truffled French Fries",
+      "description": "",
+      "section": "Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-39",
+      "restaurant_id": 12,
+      "name": "Sweet Potato Fries",
+      "description": "",
+      "section": "Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-40",
+      "restaurant_id": 12,
+      "name": "Side Housemade Mac + Cheese",
+      "description": "",
+      "section": "Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "12-41",
+      "restaurant_id": 12,
+      "name": "Smashed Syracuse Salt Potatoes - GF",
+      "description": "",
+      "section": "Sides",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": "GF"
+    }
+  ],
+  "rejected": []
+}

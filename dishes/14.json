@@ -1,0 +1,239 @@
+{
+  "restaurant_id": 14,
+  "restaurant_name": "Apizza Regionale",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:17",
+  "dishes": [
+    {
+      "dish_id": "14-1",
+      "restaurant_id": 14,
+      "name": "ANTIPASTI BOWL",
+      "description": "Farro, mixed greens, Prosciutto di Parma, sharp provolone, artichoke hearts,\nroasted red peppers, banana peppers, soppressata chips, red wine vinaigrette",
+      "section": "SALADS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-2",
+      "restaurant_id": 14,
+      "name": "MISTICANZA",
+      "description": "Mixed greens, pickled shallots, Grana, torn croutons, red wine vinaigrette",
+      "section": "SALADS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-3",
+      "restaurant_id": 14,
+      "name": "PANZANELLA SALAD",
+      "description": "Local heirloom cherry tomatoes, peaches, local corn, croutons, homemade\nricotta, basil vinaigrette",
+      "section": "SALADS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-4",
+      "restaurant_id": 14,
+      "name": "APIZZA",
+      "description": "Tomato sauce, mozzarella, caciocavallo, fresh basil, Grana",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-5",
+      "restaurant_id": 14,
+      "name": "SALSICCIA",
+      "description": "Tomato sauce, mozzarella, caciocavallo, house sausage, onion agrodolce, shishito peppers",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-6",
+      "restaurant_id": 14,
+      "name": "THE CALABRIAN",
+      "description": "Tomato sauce, soppressata, mozzarella, caciocavallo, fresh oregano,\nCalabrian chili infused local honey",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-7",
+      "restaurant_id": 14,
+      "name": "MEATBALL",
+      "description": "Tomato sauce, sliced meatballs, caramelized onions, mozzarella, Pecorino\nRomano, fresh basil",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-8",
+      "restaurant_id": 14,
+      "name": "PATATA",
+      "description": "Yukon gold potatoes, caramelized onion, aged gouda, fresh rosemary",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-9",
+      "restaurant_id": 14,
+      "name": "RUCOLO",
+      "description": "Smoked prosciutto, mozzarella, fontina cheese, arugula, red wine vinaigrette",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-10",
+      "restaurant_id": 14,
+      "name": "GARLIC & BROCCOLINI",
+      "description": "House garlic oil, broccolini, peppadews, slivered red onion, mozzarella, caciocavallo, chives",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-11",
+      "restaurant_id": 14,
+      "name": "SHRIMP OREGANATA",
+      "description": "Gulf shrimp, garlic, oregano, mozzarella, caciocavallo, breadcrumbs, basil, lemon",
+      "section": "PIZZA",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-12",
+      "restaurant_id": 14,
+      "name": "MEATBALLS",
+      "description": "Grass-fed beef & local pork, tomato sauce, Pecorino, basil",
+      "section": "ANTIPASTI",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-13",
+      "restaurant_id": 14,
+      "name": "ZUCCHINE FRITTE",
+      "description": "Zucchini, fried crispy, served with a lemon caper aioli",
+      "section": "ANTIPASTI",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-14",
+      "restaurant_id": 14,
+      "name": "OLIVES & CHEESE",
+      "description": "House-marinated assorted Italian olives with Grana Padano chunks",
+      "section": "ANTIPASTI",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-15",
+      "restaurant_id": 14,
+      "name": "PORK STORE ARANCINI",
+      "description": "House sausage, risotto, mozzarella, tomato sauce, Grana",
+      "section": "ANTIPASTI",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-16",
+      "restaurant_id": 14,
+      "name": "CAVOLETTI",
+      "description": "Brussels sprouts, cipollini, pancetta, pomegranate, grana, mustard glaze",
+      "section": "ANTIPASTI",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-17",
+      "restaurant_id": 14,
+      "name": "FRITTELLE DI ZUCCHINE",
+      "description": "Fritters made with fresh zucchini and corn, lemon basil aioli",
+      "section": "ANTIPASTI",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-18",
+      "restaurant_id": 14,
+      "name": "CHICKEN PARMIGIANA & LINGUINE",
+      "description": "Crispy chicken breast, tomato sauce, mozzarella, Grana, fresh basil",
+      "section": "PASTAS (During Dinner Only)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-19",
+      "restaurant_id": 14,
+      "name": "SHRIMP BOLOGNESE",
+      "description": "Linguine, gulf shrimp, tomato sauce, pickled peppers, calabrian chili, fresh herbs",
+      "section": "PASTAS (During Dinner Only)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-20",
+      "restaurant_id": 14,
+      "name": "CANNERONE",
+      "description": "Homemade local lamb sausage, roasted cherry tomato and zucchini, broccoli rabe, pecorino",
+      "section": "PASTAS (During Dinner Only)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-21",
+      "restaurant_id": 14,
+      "name": "BUDINO",
+      "description": "classic French custard",
+      "section": "DESSERT",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-22",
+      "restaurant_id": 14,
+      "name": "PISTACHIO CRÈME BRÛLÉE",
+      "description": "Our Italian spin on a",
+      "section": "DESSERT",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "14-23",
+      "restaurant_id": 14,
+      "name": "OLIVE OIL CAKE",
+      "description": "Whipped mascarpone, lemon, seasonal fruit",
+      "section": "DESSERT",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

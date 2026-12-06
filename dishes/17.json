@@ -1,0 +1,1609 @@
+{
+  "restaurant_id": 17,
+  "restaurant_name": "Dakshin Indian Cuisine",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:21",
+  "dishes": [
+    {
+      "dish_id": "17-1",
+      "restaurant_id": 17,
+      "name": "Vegan Samosa",
+      "description": "3 Pieces, crisp pastries filled with spiced potatoes",
+      "section": "Vegetarian Appetizers",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-2",
+      "restaurant_id": 17,
+      "name": "Mixed Veg Pakora",
+      "description": "Seasonal vegetable fritters. Gluten free. VG & GF",
+      "section": "Vegetarian Appetizers",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-3",
+      "restaurant_id": 17,
+      "name": "Dakshins Veg Sample",
+      "description": "Melange of vegetable starters. (samosa, pakora, aloo tikki & bhel puri). VG",
+      "section": "Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": "Vegan"
+    },
+    {
+      "dish_id": "17-4",
+      "restaurant_id": 17,
+      "name": "Masala Fries",
+      "description": "Indian seasoned fries served with tikka sauce. VG",
+      "section": "Vegetarian Appetizers",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": "Vegan"
+    },
+    {
+      "dish_id": "17-5",
+      "restaurant_id": 17,
+      "name": "Gobi Manchurian",
+      "description": "Battered cauliflower florets tossed in soy based sauce",
+      "section": "Vegetarian Appetizers",
+      "price": 10.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-6",
+      "restaurant_id": 17,
+      "name": "Paneer Manchurian",
+      "description": "Battered cottage cheese cubes tossed in a soy based sauce",
+      "section": "Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-7",
+      "restaurant_id": 17,
+      "name": "Chilli Paneer",
+      "description": "Battered cottage cheese tossed in chilli sauce",
+      "section": "Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-8",
+      "restaurant_id": 17,
+      "name": "Lasoni Gobi",
+      "description": "Breaded cauliflower florets tossed with garlic chilli sauce. VG",
+      "section": "Vegetarian Appetizers",
+      "price": 10.99,
+      "price_known": true,
+      "dietary_text": "Vegan"
+    },
+    {
+      "dish_id": "17-9",
+      "restaurant_id": 17,
+      "name": "Karivepaku Paneer",
+      "description": "Crispy Cottage cheese cubes, chopped curry leaves with Dakshin masala",
+      "section": "Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-10",
+      "restaurant_id": 17,
+      "name": "Mulligatawny Soup",
+      "description": "Made with yellow lentil, coconut milk & vegetables seasoned with cumin & turmeric. GF & VG",
+      "section": "Salad and Soup",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-11",
+      "restaurant_id": 17,
+      "name": "Tomato Fennel Soup",
+      "description": "Made with tomato, cream & herbs (Vegan option available). GF",
+      "section": "Salad and Soup",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-12",
+      "restaurant_id": 17,
+      "name": "Garden Salad",
+      "description": "Freshly cut veggies with simple dressing. VG, GF",
+      "section": "Salad and Soup",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-13",
+      "restaurant_id": 17,
+      "name": "Chickpea Salad",
+      "description": "Chickpeas, fresh veggies & mint dressing. VG & GF",
+      "section": "Salad and Soup",
+      "price": 6.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-14",
+      "restaurant_id": 17,
+      "name": "Mango Olive Salad",
+      "description": "Julienne of mango, carrot, bell peppers, black olives with homemade dressing.",
+      "section": "Salad and Soup",
+      "price": 6.99,
+      "price_known": true,
+      "dietary_text": "Vegan"
+    },
+    {
+      "dish_id": "17-15",
+      "restaurant_id": 17,
+      "name": "Tamarind Eggplant",
+      "description": "Crispy eggplant, chickpea, onion, tomato, drizzled with tamarind chutney. GF",
+      "section": "Chaat Corner",
+      "price": 9.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-16",
+      "restaurant_id": 17,
+      "name": "Bhel Puri",
+      "description": "Puffed rice mixed with onion, tomato, potato & mint chutney",
+      "section": "Chaat Corner",
+      "price": 8.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-17",
+      "restaurant_id": 17,
+      "name": "Samosa Chaat",
+      "description": "Crushed samosa, onion , tomato, thin sev drizzled with yogurt & chutney.",
+      "section": "Chaat Corner",
+      "price": 9.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-18",
+      "restaurant_id": 17,
+      "name": "Papdi Chaat",
+      "description": "Wheat chips, onion, tomato, thin sev drizzled with yogurt & chutneys.",
+      "section": "Chaat Corner",
+      "price": 8.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-19",
+      "restaurant_id": 17,
+      "name": "Aloo Tikki Chaat",
+      "description": "Potato patties, onion, tomato, chickpea, drizzled with yogurt & chutneys.",
+      "section": "Chaat Corner",
+      "price": 8.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-20",
+      "restaurant_id": 17,
+      "name": "Tandoori Wings",
+      "description": "Chicken wings marinated with Indian spices grilled in tandoor. GF",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 11.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-21",
+      "restaurant_id": 17,
+      "name": "Chicken Tikka Naan",
+      "description": "Stuffed with chopped chicken tikka served with raita.",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 6.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-22",
+      "restaurant_id": 17,
+      "name": "Chicken 65",
+      "description": "Marinated in aromatic spices, fried. Flavorful bite",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-23",
+      "restaurant_id": 17,
+      "name": "Karivepaku Chicken",
+      "description": "Tender chicken cubes, curry leaves. Bold aromatic flavor",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-24",
+      "restaurant_id": 17,
+      "name": "Chilli Chicken",
+      "description": "Battered fried chicken tossed in chili sauce.",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-25",
+      "restaurant_id": 17,
+      "name": "Chicken Manchurian",
+      "description": "Chicken battered tossed in soy based sauce.",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-26",
+      "restaurant_id": 17,
+      "name": "Apolo (Chicken, Shrimp or Fish)",
+      "description": "Tossed in yogurt sauce, spices & herbs",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-27",
+      "restaurant_id": 17,
+      "name": "Chicken",
+      "description": "",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-28",
+      "restaurant_id": 17,
+      "name": "Shrimp",
+      "description": "",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-29",
+      "restaurant_id": 17,
+      "name": "Fish",
+      "description": "",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-30",
+      "restaurant_id": 17,
+      "name": "Calamari Cochin",
+      "description": "Marinated squid, fried and sautéed with red onions and bell pepper",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-31",
+      "restaurant_id": 17,
+      "name": "Bagari Shrimp",
+      "description": "Our signature. Mustard and curry leaves, cream sauce with poori.",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-32",
+      "restaurant_id": 17,
+      "name": "Fish 65",
+      "description": "Fish strips marinated in aromatic spices. crispy",
+      "section": "Non-Vegetarian Appetizers",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-33",
+      "restaurant_id": 17,
+      "name": "Vegan Entre (GF)",
+      "description": "",
+      "section": "Vegan Entre (GF)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-34",
+      "restaurant_id": 17,
+      "name": "Aloo Gobi",
+      "description": "Potato & cauliflower, onion, tomato stir fry.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-35",
+      "restaurant_id": 17,
+      "name": "Channa Masala",
+      "description": "Chickpeas cooked in onion, tomato curried sauce.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-36",
+      "restaurant_id": 17,
+      "name": "Tadka Dal",
+      "description": "Yellow lentil, turmeric, garlic cooked & tempered with mustard seeds, curry leaves",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-37",
+      "restaurant_id": 17,
+      "name": "Okra Masala",
+      "description": "Okra, onion, tomato, bell pepper stir fry with chef’s special spices",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-38",
+      "restaurant_id": 17,
+      "name": "Coconut Vegetable or Mushroom",
+      "description": "Coconut milk, onion tomato puree, mustard seeds, curry powder.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-39",
+      "restaurant_id": 17,
+      "name": "Kadai Vegetable",
+      "description": "Mixed veggies, ginger, tomato, spices",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-40",
+      "restaurant_id": 17,
+      "name": "Palak/Saag",
+      "description": "Pureed spinach, coconut milk, ginger, tomato & spices.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-41",
+      "restaurant_id": 17,
+      "name": "Vindaloo Veggie",
+      "description": "Pickled red chilli paste, mixed veggies, potato & vinegar.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3"
+    },
+    {
+      "dish_id": "17-42",
+      "restaurant_id": 17,
+      "name": "Chetinad Vegetable",
+      "description": "Black Pepper, fennel, cumin, coriander seeds, star anise, coconut paste with fresh vegetable.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-43",
+      "restaurant_id": 17,
+      "name": "Bagara Baingan",
+      "description": "Baby eggplant, coconut, tamarind, sesame seeds & peanut sauce.",
+      "section": "Vegan Entre (GF)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-44",
+      "restaurant_id": 17,
+      "name": "Chicken Entre (GF)",
+      "description": "",
+      "section": "Chicken Entre (GF)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-45",
+      "restaurant_id": 17,
+      "name": "Chicken Tikka Masala",
+      "description": "Marinated & grilled chicken breast simmered in a rich creamy tomato sauce. (Mild)",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-46",
+      "restaurant_id": 17,
+      "name": "Butter (Makhni) Chicken Masala",
+      "description": "Tender chicken breast cooked in a onion, tomato creamy sauce. (Mild)",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-47",
+      "restaurant_id": 17,
+      "name": "Chicken Korma",
+      "description": "Chicken cubes cooked in cashew & almond cream sauce. (Mild",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-48",
+      "restaurant_id": 17,
+      "name": "Chicken Aamwala",
+      "description": "Grilled chicken breast, ripe mango & cream sauce, ginger, curry leaves. (Mild)",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-49",
+      "restaurant_id": 17,
+      "name": "Chetinad Chicken",
+      "description": "Black Pepper, fennel, cumin, coriander seeds, star anise, coconut paste with chicken. (Spicy) DF",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2\n\nDairy Free"
+    },
+    {
+      "dish_id": "17-50",
+      "restaurant_id": 17,
+      "name": "Andra Chicken Curry",
+      "description": "Fiery blend of Andhra style spices, tomato, coconut & chicken. (Spicy) DF",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3\n\nDairy Free"
+    },
+    {
+      "dish_id": "17-51",
+      "restaurant_id": 17,
+      "name": "Chicken Tikka Saag",
+      "description": "Grilled chicken tikka, spinach puree, cream, ginger. (Mild)",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-52",
+      "restaurant_id": 17,
+      "name": "Coconut Chicken",
+      "description": "Coconut milk, mustard seeds, curry leaves cooked with chicken. (Medium) DF",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Dairy Free"
+    },
+    {
+      "dish_id": "17-53",
+      "restaurant_id": 17,
+      "name": "Vindaloo Chicken",
+      "description": "Pickled red chilli paste, chicken, vinegar & potato. DF",
+      "section": "Chicken Entre (GF)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3\n\nDairy Free"
+    },
+    {
+      "dish_id": "17-54",
+      "restaurant_id": 17,
+      "name": "Pepper Chicken",
+      "description": "Chicken, onion, green chilli, crushed pepper corn cooked in a curry reduction. (Spicy) DF",
+      "section": "Chicken Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Dairy Free\n\nSpicy-3"
+    },
+    {
+      "dish_id": "17-55",
+      "restaurant_id": 17,
+      "name": "Lamb Entre (GF)",
+      "description": "",
+      "section": "Lamb Entre (GF)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-56",
+      "restaurant_id": 17,
+      "name": "Lamb Kebab Masala",
+      "description": "Lamb cubes grilled cooked in a tomato creamy sauce. (Mild)",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-57",
+      "restaurant_id": 17,
+      "name": "Lamb Madras",
+      "description": "Lamb, mustard seeds, curry leaves. (Medium) DF",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Dairy Free"
+    },
+    {
+      "dish_id": "17-58",
+      "restaurant_id": 17,
+      "name": "Lamb Roganjosh",
+      "description": "Lamb slow cooked with tomato, yogurt & warm spices. (Medium) DF",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Dairy Free\n\nSpicy-2"
+    },
+    {
+      "dish_id": "17-59",
+      "restaurant_id": 17,
+      "name": "Lamb Korma",
+      "description": "Lamb cooked with turmeric, cashew & almond creamy sauce. (Mild)",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-60",
+      "restaurant_id": 17,
+      "name": "Chetinad Lamb",
+      "description": "Black Pepper, fennel, cumin, coriander seeds, star anise, coconut paste with Lamb. (Spicy)",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2\n\nDairy Free"
+    },
+    {
+      "dish_id": "17-61",
+      "restaurant_id": 17,
+      "name": "Pepper Lamb Fry",
+      "description": "Lamb, onion, green chilli, crushed pepper corn cooked in a curry reduction. (Spicy) DF",
+      "section": "Lamb Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3\n\nDairy Free"
+    },
+    {
+      "dish_id": "17-62",
+      "restaurant_id": 17,
+      "name": "Vindaloo Lamb",
+      "description": "Pickled red chilli paste, lamb, vinegar & potato. DF",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Dairy Free\n\nSpicy-3"
+    },
+    {
+      "dish_id": "17-63",
+      "restaurant_id": 17,
+      "name": "Lamb Saag",
+      "description": "Spinach puree, cumin, garlic, ginger & cream.",
+      "section": "Lamb Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-64",
+      "restaurant_id": 17,
+      "name": "Goat Entre (GF)",
+      "description": "",
+      "section": "Goat Entre (GF)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-65",
+      "restaurant_id": 17,
+      "name": "Goat Roganjosh",
+      "description": "Slow cooked with tomato, yogurt & warm spices. (Medium)",
+      "section": "Goat Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-66",
+      "restaurant_id": 17,
+      "name": "Chetinad Goat",
+      "description": "Black Pepper, fennel, cumin, coriander seeds, star anise, coconut paste with goat. (Medium)",
+      "section": "Goat Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-67",
+      "restaurant_id": 17,
+      "name": "Goat Madras",
+      "description": "Coconut, succulent goat, mustard seeds, curry leaves. (Medium)",
+      "section": "Goat Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-68",
+      "restaurant_id": 17,
+      "name": "Goat Pepper Fry",
+      "description": "Lamb, onion, green chilli, crushed pepper corn cooked in a curry reduction. (Spicy)",
+      "section": "Goat Entre (GF)",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3"
+    },
+    {
+      "dish_id": "17-69",
+      "restaurant_id": 17,
+      "name": "Gongura Mutton",
+      "description": "Sour spinach pickle , five spice masala , bone-in goat cubes simmered",
+      "section": "Goat Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3"
+    },
+    {
+      "dish_id": "17-70",
+      "restaurant_id": 17,
+      "name": "Aandra Goat Curry",
+      "description": "Fiery blend of andhra style spices, tomato, coconut & chicken. (Spicy)",
+      "section": "Goat Entre (GF)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3"
+    },
+    {
+      "dish_id": "17-71",
+      "restaurant_id": 17,
+      "name": "Seafood Entre (GF)",
+      "description": "",
+      "section": "Seafood Entre (GF)",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-72",
+      "restaurant_id": 17,
+      "name": "Bagari Jhinga",
+      "description": "Creamy tomato sauce, jumbo shrimp, mustard seeds & curry leaves. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-73",
+      "restaurant_id": 17,
+      "name": "Shrimp Tikka Masala",
+      "description": "Tikka sauce, shrimp, methi leaves. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-74",
+      "restaurant_id": 17,
+      "name": "Shrimp Mango Curry",
+      "description": "Shrimp, coconut sauce, curry leaves, ginger & mustard seeds. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-75",
+      "restaurant_id": 17,
+      "name": "Mangalorean Shrimp",
+      "description": "Our Signature. Tomato & coconut curry reduction with ginger & shrimp. (Medium)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-76",
+      "restaurant_id": 17,
+      "name": "Shrimp Vindaloo",
+      "description": "Pickled red chilli paste, potato & shrimp. (Spicy)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": "Spicy-3"
+    },
+    {
+      "dish_id": "17-77",
+      "restaurant_id": 17,
+      "name": "Saag Shrimp",
+      "description": "Spinach puree, cream, ginger & cumin. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-78",
+      "restaurant_id": 17,
+      "name": "Kerala Fish Curry",
+      "description": "Fish of the day, black tamarind, tangy tomato & coconut sauce. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-79",
+      "restaurant_id": 17,
+      "name": "Coconut Salmon Curry",
+      "description": "Our Signature. Salmon simmered in tangy coconut curry sauce. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-80",
+      "restaurant_id": 17,
+      "name": "Salmon Tikka Masala",
+      "description": "Salmon cooked in a tomato creamy sauce. (Mild)",
+      "section": "Seafood Entre (GF)",
+      "price": 21.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-81",
+      "restaurant_id": 17,
+      "name": "Vegetable Aamwala",
+      "description": "Ripe mango cream sauce, mixed veggies, curry leaves & mildly spiced.",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-82",
+      "restaurant_id": 17,
+      "name": "Vegetable Tikka Masala",
+      "description": "Tomato & cream sauce with mixed veggies.",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-83",
+      "restaurant_id": 17,
+      "name": "Navarathna Korma",
+      "description": "Cashew, almond cream sauce, turmeric & fresh veggies.",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-84",
+      "restaurant_id": 17,
+      "name": "Malai Kofta",
+      "description": "Croquette made of vegetable & cottage cheese cooked in cashew, almond cream sauce.",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": "Spicy-1"
+    },
+    {
+      "dish_id": "17-85",
+      "restaurant_id": 17,
+      "name": "Kadai Paneer",
+      "description": "Cottage cheese, bell pepper, onion, tomato & spices.",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2"
+    },
+    {
+      "dish_id": "17-86",
+      "restaurant_id": 17,
+      "name": "Paneer Masala",
+      "description": "Cottage cheese, tomato & cream sauce. (Mild)",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-87",
+      "restaurant_id": 17,
+      "name": "Shahi Paneer",
+      "description": "Cottage cheese, almond & cream sauce, methi. (Mild)",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-88",
+      "restaurant_id": 17,
+      "name": "Mattar Paneer",
+      "description": "Cottage cheese, green peas, ginger, tomato & nutty sauce. (Mild)",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-89",
+      "restaurant_id": 17,
+      "name": "Paneer Kurchan",
+      "description": "Grated cottage cheese, cooked in tomato creamy sauce. (Mild)",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-90",
+      "restaurant_id": 17,
+      "name": "Palak Paneer",
+      "description": "Puréed spinach, cumin, cream, ginger , tomato and mildly spiced.",
+      "section": "Vegetarian Entree (GF)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-91",
+      "restaurant_id": 17,
+      "name": "Plain Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 2.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-92",
+      "restaurant_id": 17,
+      "name": "Butter Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 2.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-93",
+      "restaurant_id": 17,
+      "name": "Rosemary Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-94",
+      "restaurant_id": 17,
+      "name": "Honey & Ginger Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-95",
+      "restaurant_id": 17,
+      "name": "Nuts & Raisin Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-96",
+      "restaurant_id": 17,
+      "name": "Garlic Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-97",
+      "restaurant_id": 17,
+      "name": "Garlic Cheese Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-98",
+      "restaurant_id": 17,
+      "name": "Garlic Chili Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-99",
+      "restaurant_id": 17,
+      "name": "Onion Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-100",
+      "restaurant_id": 17,
+      "name": "Onion Chili Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-101",
+      "restaurant_id": 17,
+      "name": "Onion Cheese Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-102",
+      "restaurant_id": 17,
+      "name": "Paneer Kulcha",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-103",
+      "restaurant_id": 17,
+      "name": "Tandoori Roti VG",
+      "description": "Vegan",
+      "section": "Naan and Roties",
+      "price": 3.5,
+      "price_known": true,
+      "dietary_text": "VG\n\nVegan"
+    },
+    {
+      "dish_id": "17-104",
+      "restaurant_id": 17,
+      "name": "Poori VG",
+      "description": "Vegan",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": "VG\n\nVegan"
+    },
+    {
+      "dish_id": "17-105",
+      "restaurant_id": 17,
+      "name": "Aloo Paratha VG",
+      "description": "Vegan",
+      "section": "Naan and Roties",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": "VG\n\nVegan"
+    },
+    {
+      "dish_id": "17-106",
+      "restaurant_id": 17,
+      "name": "Kerala Paratha (2pcs)",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-107",
+      "restaurant_id": 17,
+      "name": "Coconut Naan",
+      "description": "",
+      "section": "Naan and Roties",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-108",
+      "restaurant_id": 17,
+      "name": "Dum Biryani",
+      "description": "Fragrant basmati rice, marinated choice of protein cooked with caramelized onion, served with raita.",
+      "section": "Biryani",
+      "price": 14.99,
+      "price_known": true,
+      "dietary_text": "Vegetable GF"
+    },
+    {
+      "dish_id": "17-109",
+      "restaurant_id": 17,
+      "name": "Paneer GF",
+      "description": "",
+      "section": "Biryani",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-110",
+      "restaurant_id": 17,
+      "name": "Chicken B/L GF",
+      "description": "",
+      "section": "Biryani",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-111",
+      "restaurant_id": 17,
+      "name": "Chicken Bone in GF",
+      "description": "",
+      "section": "Biryani",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-112",
+      "restaurant_id": 17,
+      "name": "Chicken 65",
+      "description": "",
+      "section": "Biryani",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-113",
+      "restaurant_id": 17,
+      "name": "Lamb GF",
+      "description": "",
+      "section": "Biryani",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-114",
+      "restaurant_id": 17,
+      "name": "Goat GF",
+      "description": "",
+      "section": "Biryani",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-115",
+      "restaurant_id": 17,
+      "name": "Shrimp GF",
+      "description": "",
+      "section": "Biryani",
+      "price": 20.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-116",
+      "restaurant_id": 17,
+      "name": "Egg (3pcs)",
+      "description": "",
+      "section": "Biryani",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-117",
+      "restaurant_id": 17,
+      "name": "Gongura Biryani",
+      "description": "Sour spinach pickle, fragrant basmati rice, marinated & cooked with caramelized onion, served with raita.",
+      "section": "Biryani",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-118",
+      "restaurant_id": 17,
+      "name": "Paneer GF",
+      "description": "",
+      "section": "Gongura Biryani",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-119",
+      "restaurant_id": 17,
+      "name": "Chicken B/L GF",
+      "description": "",
+      "section": "Gongura Biryani",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-120",
+      "restaurant_id": 17,
+      "name": "Chicken Bone-in GF",
+      "description": "",
+      "section": "Gongura Biryani",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-121",
+      "restaurant_id": 17,
+      "name": "Goat",
+      "description": "",
+      "section": "Gongura Biryani",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-122",
+      "restaurant_id": 17,
+      "name": "Ghee Roast Pulao",
+      "description": "A rich flavorful delicacy from south India, basmati rice, ghee roasted spices, caramelized onion, with served with raita",
+      "section": "Biryani",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-123",
+      "restaurant_id": 17,
+      "name": "Gobi 65 (Cauliflower) VG",
+      "description": "",
+      "section": "Ghee Roast Pulao",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "VG"
+    },
+    {
+      "dish_id": "17-124",
+      "restaurant_id": 17,
+      "name": "Hakka Noodles",
+      "description": "Bold & savory blend of soy, ginger, garlic & spices. Delivers indo umami flavor",
+      "section": "Noodles (Indo-chinese)",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-125",
+      "restaurant_id": 17,
+      "name": "Paneer",
+      "description": "",
+      "section": "Noodles (Indo-chinese)",
+      "price": 14.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-126",
+      "restaurant_id": 17,
+      "name": "Egg",
+      "description": "",
+      "section": "Noodles (Indo-chinese)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-127",
+      "restaurant_id": 17,
+      "name": "Chicken",
+      "description": "",
+      "section": "Noodles (Indo-chinese)",
+      "price": 16.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-128",
+      "restaurant_id": 17,
+      "name": "Shrimp",
+      "description": "",
+      "section": "Noodles (Indo-chinese)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-129",
+      "restaurant_id": 17,
+      "name": "Mixed",
+      "description": "",
+      "section": "Noodles (Indo-chinese)",
+      "price": 18.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-130",
+      "restaurant_id": 17,
+      "name": "Sezwan Noodles",
+      "description": "Spicy, tangy made of red chilli , garlic & spices adds a bold kick to any dish.",
+      "section": "Noodles (Indo-chinese)",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-131",
+      "restaurant_id": 17,
+      "name": "Hakka Fried Rice GF",
+      "description": "Basmati rice, your choice of protein, ginger, garlic & spices delivers perfect indo-umami flavor.",
+      "section": "Noodles (Indo-chinese)",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": "Spicy-2\n\nGluten Free"
+    },
+    {
+      "dish_id": "17-132",
+      "restaurant_id": 17,
+      "name": "Sezwan Fried Rice",
+      "description": "Basmati Rice, your choice of protein, ginger, garlic & pickled chilli paste adds a bold kick to any dish.",
+      "section": "Noodles (Indo-chinese)",
+      "price": 13.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nSpicy-3"
+    },
+    {
+      "dish_id": "17-133",
+      "restaurant_id": 17,
+      "name": "Paneer Tikka GF",
+      "description": "",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-134",
+      "restaurant_id": 17,
+      "name": "Chicken Tikka GF",
+      "description": "",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 17.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-135",
+      "restaurant_id": 17,
+      "name": "Tandoori Shimp GF",
+      "description": "",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 22.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-136",
+      "restaurant_id": 17,
+      "name": "Vegetable Tandoori",
+      "description": "Melange of fresh vegetables and paneer grilled in tandoori.",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 14.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-137",
+      "restaurant_id": 17,
+      "name": "Tandoori Chicken Half",
+      "description": "Chicken on the bone tandoori cooked. G",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 15.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-138",
+      "restaurant_id": 17,
+      "name": "Tandoori Chicken Full",
+      "description": "Chicken on the bone tandoori cooked. G",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 22.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-139",
+      "restaurant_id": 17,
+      "name": "Fish Tikka (Mahi Mahi or Salmon)",
+      "description": "Marinated In spices cooked in tandoor. GF",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 22.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-140",
+      "restaurant_id": 17,
+      "name": "Whole Pomfret Tawa Roast",
+      "description": "South-Indian marination seared in griddle.",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-141",
+      "restaurant_id": 17,
+      "name": "Lamb Kebab",
+      "description": "Lamb cubes marinated & cooked in tandoor.",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 19.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-142",
+      "restaurant_id": 17,
+      "name": "Mixed Grill",
+      "description": "Tandoori chicken, chicken tikka, malai kebab, shrimp, wings & fish",
+      "section": "Tandoori (From The Clay Oven)",
+      "price": 24.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-143",
+      "restaurant_id": 17,
+      "name": "Papadam 2pcs VG, GF",
+      "description": "Vegan",
+      "section": "Sides",
+      "price": 2.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-144",
+      "restaurant_id": 17,
+      "name": "Raita 8oz GF",
+      "description": "",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-145",
+      "restaurant_id": 17,
+      "name": "Basmati Rice GF, VG",
+      "description": "Vegan",
+      "section": "Sides",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-146",
+      "restaurant_id": 17,
+      "name": "Tikka Masala Sauce 8oz GF",
+      "description": "",
+      "section": "Sides",
+      "price": 5.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nSpicy-1"
+    },
+    {
+      "dish_id": "17-147",
+      "restaurant_id": 17,
+      "name": "Mint Chutney GF",
+      "description": "",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "17-148",
+      "restaurant_id": 17,
+      "name": "Tamarind & Plum Chutney VG GF",
+      "description": "Vegan",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-149",
+      "restaurant_id": 17,
+      "name": "Mango Chutney VG",
+      "description": "",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-150",
+      "restaurant_id": 17,
+      "name": "Hot mixed Indian Pickle VG, GF",
+      "description": "Vegan",
+      "section": "Sides",
+      "price": 3.99,
+      "price_known": true,
+      "dietary_text": "Gluten Free\n\nVegan"
+    },
+    {
+      "dish_id": "17-151",
+      "restaurant_id": 17,
+      "name": "Bagari Shrimp",
+      "description": "Baby shrimp simmered in mildly seasoned creamy tomato sauce. Served with mini poori.",
+      "section": "Kids Menu",
+      "price": 12.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-152",
+      "restaurant_id": 17,
+      "name": "Chicken Tikka Naan & Fries",
+      "description": "Naan Stuffed with minced chicken tikka served with fries & tikka sauce.",
+      "section": "Kids Menu",
+      "price": 11.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-153",
+      "restaurant_id": 17,
+      "name": "Brownie Sizzler",
+      "description": "Chocolate chip brownie, vanilla ice cream & chocolate syrup",
+      "section": "Dessert",
+      "price": 8.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-154",
+      "restaurant_id": 17,
+      "name": "Brownie Sizzler",
+      "description": "",
+      "section": "Dessert",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-155",
+      "restaurant_id": 17,
+      "name": "Rice Pudding",
+      "description": "Rice, milk, sugar & cardamom Nuts-free option available",
+      "section": "Dessert",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-156",
+      "restaurant_id": 17,
+      "name": "Gulab Jamun",
+      "description": "Soft Indian dough balls in rose-flavored sugar syrup",
+      "section": "Dessert",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-157",
+      "restaurant_id": 17,
+      "name": "Rasmalai",
+      "description": "Homemade mini cheese patties in sweet saffron milk",
+      "section": "Dessert",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "17-158",
+      "restaurant_id": 17,
+      "name": "Turmeric Latte (Golden Milk)",
+      "description": "Turmeric, dry ginger, crushed peppercorns, cashew & almond, cardamom. VG",
+      "section": "Dessert",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": "VG"
+    },
+    {
+      "dish_id": "17-159",
+      "restaurant_id": 17,
+      "name": "ABC Malt",
+      "description": "Apple, beetroot, carrot, Cashew, almond cardamom, palm candy. VG",
+      "section": "Dessert",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": "VG"
+    },
+    {
+      "dish_id": "17-160",
+      "restaurant_id": 17,
+      "name": "Paruthi Paal",
+      "description": "Cotton seeds, coconut, Palm candy, ashwagandha, athimathuram, nuts. VG",
+      "section": "Dessert",
+      "price": 4.99,
+      "price_known": true,
+      "dietary_text": "VG"
+    }
+  ],
+  "rejected": []
+}

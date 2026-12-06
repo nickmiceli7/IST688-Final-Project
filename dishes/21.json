@@ -1,0 +1,309 @@
+{
+  "restaurant_id": 21,
+  "restaurant_name": "The Fish Friar",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:23",
+  "dishes": [
+    {
+      "dish_id": "21-1",
+      "restaurant_id": 21,
+      "name": "Shrimp Scampi",
+      "description": "six sauteed, parsley, garlic butter. *Contains Shellfish and Dairy (Clarified Garlic Butter)*",
+      "section": "Snacks",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": "*Contains Shellfish and Dairy (Clarified Garlic Butter)*"
+    },
+    {
+      "dish_id": "21-2",
+      "restaurant_id": 21,
+      "name": "Calamari",
+      "description": "fried cherry peppers, lemon mayo, shaved locatelli. *Contains Shellfish, Gluten and Dairy*",
+      "section": "Snacks",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": "*Contains Shellfish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-3",
+      "restaurant_id": 21,
+      "name": "Crispy Shrimp",
+      "description": "6 BAP certified shrimp, fried in our signature house breading. *Contains Shellfish, Gluten and Dairy*",
+      "section": "Snacks",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": "*Contains Shellfish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-4",
+      "restaurant_id": 21,
+      "name": "Poutine",
+      "description": "French fries, curry gravy, extra sharp cheddar cheese, scallions. *Contains Soy, Gluten, and Dairy*",
+      "section": "Snacks",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": "*Contains Soy, Gluten, and Dairy*"
+    },
+    {
+      "dish_id": "21-5",
+      "restaurant_id": 21,
+      "name": "French Fries W/ Spicy Chili Mayo",
+      "description": "",
+      "section": "Snacks",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "21-6",
+      "restaurant_id": 21,
+      "name": "Fish & Chips",
+      "description": "fried haddock, fries, house tartar, coleslaw. *Contains Fish, Gluten, and Dairy*",
+      "section": "Wild Caught Haddock",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Gluten, and Dairy*"
+    },
+    {
+      "dish_id": "21-7",
+      "restaurant_id": 21,
+      "name": "Fish & Rice",
+      "description": "broiled haddock, rice pilaf, clarified garlic butter. *Contains Fish and Dairy (Clarified Garlic Butter)*",
+      "section": "Wild Caught Haddock",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish and Dairy (Clarified Garlic Butter)*"
+    },
+    {
+      "dish_id": "21-8",
+      "restaurant_id": 21,
+      "name": "Family Feast",
+      "description": "3 Fillets of Fried Haddock, 12 Pieces of Fried Shrimp, 2 Sides of Cocktail Sauce, 2 Sides of Tartar Sauce, 1 Side of Macaroni Salad, 1 Side of Potato Salad, 1 Side of Coleslaw, 4 Sides of French Fries. *Contains Fish, Shellfish, Gluten and Dairy*",
+      "section": "Wild Caught Haddock",
+      "price": 75.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Shellfish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-9",
+      "restaurant_id": 21,
+      "name": "The Captain's Platter",
+      "description": "fried haddock, 3 crispy shrimp, fries, coleslaw, house tartar, house cocktail. *Contains Fish, Shellfish, Gluten and Dairy*",
+      "section": "Wild Caught Haddock",
+      "price": 28.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Shellfish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-10",
+      "restaurant_id": 21,
+      "name": "Just the Fish",
+      "description": "wild caught haddock. *Contains Fish, Gluten and Dairy*",
+      "section": "Wild Caught Haddock",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-11",
+      "restaurant_id": 21,
+      "name": "Fish Sammy",
+      "description": "A beautiful piece of wild-caught Haddock in our signature breading, served on a roll w/ lettuce, tomato, house tartar. *Contains Fish, Gluten and Dairy*",
+      "section": "Wild Caught Haddock",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-12",
+      "restaurant_id": 21,
+      "name": "House Chowder",
+      "description": "fresh seafood of the moment, ask your server. *Contains Fish, Shellfish, Gluten and Dairy*",
+      "section": "Soups",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Shellfish, Gluten and Dairy*"
+    },
+    {
+      "dish_id": "21-13",
+      "restaurant_id": 21,
+      "name": "Spicy Haddock Bisque",
+      "description": "tomato, sherry, cream, haddock. *Contains Fish and Dairy*",
+      "section": "Soups",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish and Dairy*"
+    },
+    {
+      "dish_id": "21-14",
+      "restaurant_id": 21,
+      "name": "Maine Cobb",
+      "description": "honey mustard, smoked salmon, hardboiled egg, fried pickled reds, carrots, tomatoes *Contains Fish, Egg, Dairy, and Gluten*",
+      "section": "Salads",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Egg, Dairy, and Gluten*"
+    },
+    {
+      "dish_id": "21-15",
+      "restaurant_id": 21,
+      "name": "Caesar",
+      "description": "house caesar, fried pickled reds, shaved locatelli. *Contains Dairy, Gluten, and Fish (Dressing)*",
+      "section": "Salads",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": "*Contains Dairy, Gluten, and Fish (Dressing)*"
+    },
+    {
+      "dish_id": "21-16",
+      "restaurant_id": 21,
+      "name": "Friar Salad",
+      "description": "friar dressing, fries, carrots, pickled reds, tomatoes",
+      "section": "Salads",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "21-17",
+      "restaurant_id": 21,
+      "name": "Spicy Boy",
+      "description": "Our signature crispy shrimp w/ spicy chili mayo, lettuce, tomato No roll? Make it a bowl (over rice pilaf). *crispy shrimp contains shellfish, gluten, dairy, and eggs",
+      "section": "Crispy Shrimp Po'Boys",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": "*crispy shrimp contains shellfish, gluten, dairy, and eggs"
+    },
+    {
+      "dish_id": "21-18",
+      "restaurant_id": 21,
+      "name": "Cool Boy",
+      "description": "Signature crispy shrimp w/ lemon mayo, coleslaw, lettuce No roll? Make it a bowl (over rice pilaf). *crispy shrimp contains shellfish, gluten, dairy, and eggs",
+      "section": "Crispy Shrimp Po'Boys",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": "*crispy shrimp contains shellfish, gluten, dairy, and eggs"
+    },
+    {
+      "dish_id": "21-19",
+      "restaurant_id": 21,
+      "name": "Fat Boy",
+      "description": "lemon mayo, spicy chili mayo, pickled reds, fries, coleslaw, lettuce, tomato No roll? Make it a bowl (over rice pilaf). *crispy shrimp contains shellfish, gluten, dairy, and eggs",
+      "section": "Crispy Shrimp Po'Boys",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": "*crispy shrimp contains shellfish, gluten, dairy, and eggs"
+    },
+    {
+      "dish_id": "21-20",
+      "restaurant_id": 21,
+      "name": "Honey Boy",
+      "description": "honey mustard, fried pickled reds, lettuce No roll? Make it a bowl (over rice pilaf). *crispy shrimp contains shellfish, gluten, dairy, and eggs",
+      "section": "Crispy Shrimp Po'Boys",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": "*crispy shrimp contains shellfish, gluten, dairy, and eggs"
+    },
+    {
+      "dish_id": "21-21",
+      "restaurant_id": 21,
+      "name": "Banh Mi Boy",
+      "description": "spicy chili mayo, pickled reds, cilantro, cucumber, cherry peppers, carrot No roll? Make it a bowl (over rice pilaf). *crispy shrimp contains shellfish, gluten, dairy, and eggs",
+      "section": "Crispy Shrimp Po'Boys",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": "*crispy shrimp contains shellfish, gluten, dairy, and eggs"
+    },
+    {
+      "dish_id": "21-22",
+      "restaurant_id": 21,
+      "name": "Home Boy",
+      "description": "friar dressing, pickled reds, lettuce No roll? Make it a bowl (over rice pilaf) *crispy shrimp contains shellfish, gluten, dairy, and eggs",
+      "section": "Crispy Shrimp Po'Boys",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": "*crispy shrimp contains shellfish, gluten, dairy, and eggs"
+    },
+    {
+      "dish_id": "21-23",
+      "restaurant_id": 21,
+      "name": "Spicy Scallop Roll",
+      "description": "spicy chili mayo, pickled reds, lettuce. No roll? Make it a bowl (over rice pilaf). *Contains Shellfish and Gluten*",
+      "section": "Scallop Rolls",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": "*Contains Shellfish and Gluten*"
+    },
+    {
+      "dish_id": "21-24",
+      "restaurant_id": 21,
+      "name": "Classic Scallop Roll",
+      "description": "lemon mayo, scallions, lettuce No roll? Make it a bowl (over rice pilaf). *Contains Shellfish and Gluten*",
+      "section": "Scallop Rolls",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": "*Contains Shellfish and Gluten*"
+    },
+    {
+      "dish_id": "21-25",
+      "restaurant_id": 21,
+      "name": "Coleslaw",
+      "description": "House made coleslaw with the finest and freshest ingredients.",
+      "section": "Sides",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "21-26",
+      "restaurant_id": 21,
+      "name": "Potato Salad",
+      "description": "House made potato salad with the finest and freshest ingredients.",
+      "section": "Sides",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "21-27",
+      "restaurant_id": 21,
+      "name": "Macaroni Salad",
+      "description": "House made Mac Salad with the finest and freshest ingredients. *Contains Gluten*",
+      "section": "Sides",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": "*Contains Gluten*"
+    },
+    {
+      "dish_id": "21-28",
+      "restaurant_id": 21,
+      "name": "Rice Pilaf",
+      "description": "",
+      "section": "Sides",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "21-29",
+      "restaurant_id": 21,
+      "name": "Mushy Peas",
+      "description": "",
+      "section": "Sides",
+      "price": 4.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "21-30",
+      "restaurant_id": 21,
+      "name": "Burrito",
+      "description": "wild caught haddock, rice, slaw, salsa, pickled red onions, spicy chili mayo *Contains Fish, Gluten, and Dairy* AVAILABLE ON TUESDAYS ONLY!",
+      "section": "Burrito",
+      "price": 14.0,
+      "price_known": true,
+      "dietary_text": "*Contains Fish, Gluten, and Dairy*"
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,399 @@
+{
+  "restaurant_id": 24,
+  "restaurant_name": "The Sweet Praxis",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:25",
+  "dishes": [
+    {
+      "dish_id": "24-1",
+      "restaurant_id": 24,
+      "name": "Croissants - Traditional",
+      "description": "**MAY NOT BE AVAILABLE UNTIL 8:30am - 9am due to proofing times each morning. Yeasted doughs need time to rise before they are ready to bake and that timing is not always predictable. Some days proof times take longer than others.",
+      "section": "Bakery Goods / Croissants",
+      "price": 4.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-2",
+      "restaurant_id": 24,
+      "name": "Croissants - Vegan",
+      "description": "**MAY NOT BE AVAILABLE UNTIL 8:30am - 9am due to proofing times each morning. Yeasted doughs need time to rise before they are ready to bake and that timing is not always predictable. Some days proof times take longer than others.",
+      "section": "Bakery Goods / Croissants",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-3",
+      "restaurant_id": 24,
+      "name": "Sweet Danish",
+      "description": "Our flaky croissant dough filled with seasonal fruit compote and drizzled with an icing. **contains tofu, cashews, coconut",
+      "section": "Bakery Goods / Croissants",
+      "price": 5.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-4",
+      "restaurant_id": 24,
+      "name": "Donuts - Filled",
+      "description": "VEGAN. WEEKENDS ONLY. Our fluffy donut brioche is lightly fried then filled with seasonal custard or homemade jam",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 4.5,
+      "price_known": true,
+      "dietary_text": "VEGAN. WEEKENDS ONLY."
+    },
+    {
+      "dish_id": "24-5",
+      "restaurant_id": 24,
+      "name": "Donuts",
+      "description": "VEGAN. WEEKENDS ONLY. Made from fluffy brioche dough, our donuts are hand cut and lightly fried, then dipped in glaze or filled with vegan pastry cream. Our vegan donuts have been awarded one of the BEST DONUTS in the country by PETA!",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 3.5,
+      "price_known": true,
+      "dietary_text": "VEGAN. WEEKENDS ONLY."
+    },
+    {
+      "dish_id": "24-6",
+      "restaurant_id": 24,
+      "name": "Dough Knot",
+      "description": "VEGAN. WEEKENDS ONLY. Our donut brioche shaped into a knot, lightly fried until fluffy & golden, then tossed in cinnamon sugar.",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 3.25,
+      "price_known": true,
+      "dietary_text": "VEGAN. WEEKENDS ONLY."
+    },
+    {
+      "dish_id": "24-7",
+      "restaurant_id": 24,
+      "name": "Muffin: Sunrise Zucchini",
+      "description": "GF + Vegan. Our best selling muffins! This hearty jumbo muffin is packed with fiber and nutrients as well as flavor. Ingredients include zucchini, carrot, flaxmeal, maple syrup, apple sauce, and pecans.",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 4.75,
+      "price_known": true,
+      "dietary_text": "GF + Vegan."
+    },
+    {
+      "dish_id": "24-8",
+      "restaurant_id": 24,
+      "name": "Muffin: Gingerbread",
+      "description": "VEGAN. One of our seasonal varieties. A fluffy muffin made with warming gingerbread spices, topped with demerara sugar and a drizzle of gingerbread glaze.",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 4.75,
+      "price_known": true,
+      "dietary_text": "VEGAN."
+    },
+    {
+      "dish_id": "24-9",
+      "restaurant_id": 24,
+      "name": "Cider Donut",
+      "description": "GLUTEN FREE & VEGAN. A classic and customer favorite, a baked apple cider cake donut tossed in cinnamon sugar.",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 3.5,
+      "price_known": true,
+      "dietary_text": "GLUTEN FREE & VEGAN."
+    },
+    {
+      "dish_id": "24-10",
+      "restaurant_id": 24,
+      "name": "Scone - Cranberry Orange",
+      "description": "VEGAN. Our flaky buttery scone is mixed with cranberries and orange zest, then garnished a tart berry icing.",
+      "section": "Bakery Goods / Breakfast Pastries",
+      "price": 4.25,
+      "price_known": true,
+      "dietary_text": "VEGAN."
+    },
+    {
+      "dish_id": "24-11",
+      "restaurant_id": 24,
+      "name": "Hand Pie",
+      "description": "flaky all-butter pie crust with seasonal compote filling and sweet glaze",
+      "section": "Bakery Goods / Sweet Treats",
+      "price": 4.85,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-12",
+      "restaurant_id": 24,
+      "name": "Salt City Brownie",
+      "description": "GF & Vegan optional. One of our original recipes, always on the counter! This brownie is rich & fudgy, made with melted dark chocolate (sourced bean to bar from our friends at Nostalgia Chocolate), local eggs from Landry Farms, and topped with local flake salt from Syracuse Salt Co for the perfect balance of flavor. This decadent dessert is packed with local flavor.",
+      "section": "Bakery Goods / Sweet Treats",
+      "price": 4.35,
+      "price_known": true,
+      "dietary_text": "GF & Vegan optional."
+    },
+    {
+      "dish_id": "24-13",
+      "restaurant_id": 24,
+      "name": "Christmas Tree Brownie",
+      "description": "Our fudgy regular brownie is now CHRISTMAS TREE shaped, garnished with festive naturally colored sprinkles. One of our original recipes, always on the counter! This brownie is rich & fudgy, made with melted dark chocolate, local eggs, and topped with local flake salt",
+      "section": "Bakery Goods / Sweet Treats",
+      "price": 4.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-14",
+      "restaurant_id": 24,
+      "name": "Loaded Peppermint Brownie",
+      "description": "GLUTEN FREE & VEGAN. This brownie is rich & fudgy, made with melted dark chocolate and topped with local flake salt for the perfect balance of flavor. Then we’re topping it with a swirl of vegan peppermint buttercream and topped with crushed candy cane.",
+      "section": "Bakery Goods / Sweet Treats",
+      "price": 4.95,
+      "price_known": true,
+      "dietary_text": "GLUTEN FREE & VEGAN."
+    },
+    {
+      "dish_id": "24-15",
+      "restaurant_id": 24,
+      "name": "Cookie Sandwich: Fauxreo",
+      "description": "Gluten-Free + Vegan. Our version of the classic \"oreo\": two chocolate shortbread cookies sandwiching a creamy vanilla filling.",
+      "section": "Bakery Goods / Sweet Treats",
+      "price": 3.95,
+      "price_known": true,
+      "dietary_text": "Gluten-Free + Vegan."
+    },
+    {
+      "dish_id": "24-16",
+      "restaurant_id": 24,
+      "name": "Cookie: Spiced Oatmeal Chocolate Chip",
+      "description": "VEGAN AND GLUTEN-FREE. A soft oatmeal cookie with winter spices and mini chocolate chips",
+      "section": "Bakery Goods / Sweet Treats",
+      "price": 3.0,
+      "price_known": true,
+      "dietary_text": "VEGAN AND GLUTEN-FREE."
+    },
+    {
+      "dish_id": "24-17",
+      "restaurant_id": 24,
+      "name": "Cookie Dough Truffle",
+      "description": "VEGAN. Hand-rolled funfetti edible cookie dough balls dipped in dark chocolate. (Sprinkles contain artificial dye)",
+      "section": "Pastry Case",
+      "price": 2.5,
+      "price_known": true,
+      "dietary_text": "VEGAN."
+    },
+    {
+      "dish_id": "24-18",
+      "restaurant_id": 24,
+      "name": "Peanut Butter Buckeye",
+      "description": "Gluten-Free and Vegan. Sweetened peanut butter balls dipped in 100% dark chocolate.",
+      "section": "Pastry Case",
+      "price": 2.25,
+      "price_known": true,
+      "dietary_text": "Gluten-Free and Vegan."
+    },
+    {
+      "dish_id": "24-19",
+      "restaurant_id": 24,
+      "name": "Apple Cider Tart",
+      "description": "A butter shortcrust baked with a pie custard filling. It's sweetened with local Beak & Skiff cider that has been slow simmered until the liquid reduces to a caramel. Full of apple cider flavor!",
+      "section": "Pastry Case",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-20",
+      "restaurant_id": 24,
+      "name": "Gingerbread Snack Cake",
+      "description": "GLUTEN FREE & VEGAN. Our twist on a nostalgic lunchbox classic cupcake – gingerbread cake filled with vanilla frosting, with a nostalgic swirl on top.",
+      "section": "Pastry Case",
+      "price": 5.0,
+      "price_known": true,
+      "dietary_text": "GLUTEN FREE & VEGAN."
+    },
+    {
+      "dish_id": "24-21",
+      "restaurant_id": 24,
+      "name": "Cake Slice of the Moment",
+      "description": "seasonal cake by the slice. Sometimes GF + Vegan",
+      "section": "Pastry Case",
+      "price": 7.5,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-22",
+      "restaurant_id": 24,
+      "name": "Pumpkin Chai Tart",
+      "description": "a butter shortbread crust filled with chai-spiced pumpkin pie custard",
+      "section": "Pastry Case",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-23",
+      "restaurant_id": 24,
+      "name": "Pesto Egg & Cheese Sandwich",
+      "description": "vegan optional // GF optional. an over-easy farm fresh egg (or tofu scramble) with a sunflower seed & kale pesto, arugula, and herbed whipped goat cheese or vegan PMA feta **tofu scramble contains cashews",
+      "section": "Sandwiches",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": "vegan optional // GF optional."
+    },
+    {
+      "dish_id": "24-24",
+      "restaurant_id": 24,
+      "name": "Apple Cheddar Melt",
+      "description": "GF optional. Served on toasted rosemary focaccia: sliced sweet apples, caramelized onions, melted white cheddar cheese (vegan cheddar cheese optional), arugula and dijonaise.",
+      "section": "Sandwiches",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": "GF optional."
+    },
+    {
+      "dish_id": "24-25",
+      "restaurant_id": 24,
+      "name": "Classic Egg + Cheese Sandwich",
+      "description": "GF optional. Served on your choice of bread, an over-easy farm fresh egg with white cheddar cheese, spicy chipotle aioli, and our toasted everything spice blend.",
+      "section": "Sandwiches",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": "GF optional."
+    },
+    {
+      "dish_id": "24-26",
+      "restaurant_id": 24,
+      "name": "Seitan + Egg + Cheese Sandwich",
+      "description": "Served on your choice of bread, an over-easy farm fresh egg with our sweet & spicy marinated seitan (from local Susie's Seitan in Ithaca), cheddar cheese, spicy chipotle aioli, and our toasted everything spice blend.",
+      "section": "Sandwiches",
+      "price": 9.85,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-27",
+      "restaurant_id": 24,
+      "name": "Vegan Brunchy Sandwich",
+      "description": "Vegan. GF optional. Served on your choice of bread, a seasoned tofu scramble with smoky seitan, local PMA Foods \"feta\", chipotle aioli, and our toasted everything spice blend. **tofu scramble is made with cashews",
+      "section": "Sandwiches",
+      "price": 11.5,
+      "price_known": true,
+      "dietary_text": "Vegan. GF optional."
+    },
+    {
+      "dish_id": "24-28",
+      "restaurant_id": 24,
+      "name": "Egg + Avo Sandwich",
+      "description": "VEGAN optional // GF optional. Served on rosemary focaccia: an over-easy farm fresh egg with our chickpea-avocado spread, your choice of cheddar cheese or dairy-free cheddar, spicy aioli, and everything spice",
+      "section": "Sandwiches",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": "VEGAN optional // GF optional."
+    },
+    {
+      "dish_id": "24-29",
+      "restaurant_id": 24,
+      "name": "Sweet + Spicy Sandwich",
+      "description": "vegan optional // GF optional. Served on rosemary focaccia: choice of an over-easy farm fresh egg or tofu scramble with harissa-roasted sweet potato, cheese, spicy chipotle aioli, arugula, and zingy pickled onion * GF focaccia is vegan **tofu scramble contains cashews**",
+      "section": "Sandwiches",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": "vegan optional // GF optional."
+    },
+    {
+      "dish_id": "24-30",
+      "restaurant_id": 24,
+      "name": "Biscuit Sausage Sandwich",
+      "description": "NEW!! gluten-free. Served on our GF buttermilk biscuit, Beyond sausage patty, an over-easy farm fresh egg with white cheddar cheese, spicy chipotle aioli, and our toasted everything spice blend.",
+      "section": "Sandwiches",
+      "price": 10.75,
+      "price_known": true,
+      "dietary_text": "NEW!! gluten-free."
+    },
+    {
+      "dish_id": "24-31",
+      "restaurant_id": 24,
+      "name": "Yogurt + Granola Bowl",
+      "description": "Chobani greek yogurt, seasonal fruit compote, housemade crunchy cinnamon granola, optional local honey, coconut flakes",
+      "section": "Breakfast Bowls",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-32",
+      "restaurant_id": 24,
+      "name": "Morning Oats",
+      "description": "Gluten-free rolled oats served warm with your choice of toppings.",
+      "section": "Breakfast Bowls",
+      "price": 6.5,
+      "price_known": true,
+      "dietary_text": "Gluten-free"
+    },
+    {
+      "dish_id": "24-33",
+      "restaurant_id": 24,
+      "name": "Spicy Potato Bowl",
+      "description": "Gluten Free. Vegan Optional. Roasted potato hash with roasted bell peppers, sauteed onions and kale, spicy aioli, parsley, chili crisp, and topped with your choice of : a local over easy egg or tofu scramble **tofu scramble contains cashews.",
+      "section": "Breakfast Bowls",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free. Vegan Optional."
+    },
+    {
+      "dish_id": "24-34",
+      "restaurant_id": 24,
+      "name": "Avocado Chickpea Tartine",
+      "description": "Our best-selling tartine is back! This hearty spread is made with fresh avocado, chickpeas, parsley, green onion, celery. We slather a slice of toasted housemade sourdough and serve it open-faced with seasonal herbs, quick-pickled red onion and your choice of traditional feta or vegan PMA Foods \"feta\".",
+      "section": "Toasts & Tartines",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-35",
+      "restaurant_id": 24,
+      "name": "PB & J & Honey Toast",
+      "description": "",
+      "section": "Toasts & Tartines",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-36",
+      "restaurant_id": 24,
+      "name": "Crustless Quiche (GF)",
+      "description": "A creamy egg custard, cheese, and seasonal veggies in a convenient personal-sized portion. Served with a side of mixed organic greens.",
+      "section": "Quiche & Salads",
+      "price": 7.75,
+      "price_known": true,
+      "dietary_text": "(GF)"
+    },
+    {
+      "dish_id": "24-37",
+      "restaurant_id": 24,
+      "name": "Quiche Slice",
+      "description": "A creamy egg custard, cheese, and seasonal veggies in our flaky all butter crust. Served with a side of organic mixed greens.",
+      "section": "Quiche & Salads",
+      "price": 9.75,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "24-38",
+      "restaurant_id": 24,
+      "name": "Peanut Broccoli Salad",
+      "description": "GF+VEGAN. This is our signature grab-n-go salad! A bit spicy and always delicious. broccoli, carrot, red onion, sunflower & sesame seeds, mixed with a spicy peanut dressing",
+      "section": "Quiche & Salads",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": "GF+VEGAN"
+    },
+    {
+      "dish_id": "24-39",
+      "restaurant_id": 24,
+      "name": "Brownie Edges Bag",
+      "description": "Every Salt City Brownie on our counter is a “middle” piece, but the slightly-crunchy edges are soooo tasty too! Fudgy, dark chocolate from our friends at Nostalgia Chocolate and flake salt from Syracuse Salt Company.",
+      "section": "Marketplace & Grocery",
+      "price": 5.75,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}

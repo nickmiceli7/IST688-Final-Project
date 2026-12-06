@@ -48,5 +48,75 @@
     "name": "The Evergreen",
     "cuisine": "American",
     "evidence": "Classic Burger; Evergreen Poutine; Chicken Wings"
+  },
+  "10": {
+    "name": "Big Fella’s",
+    "cuisine": "American",
+    "evidence": "Cajun Chicken Pasta; Cajun Shrimp Pasta; Bacon Cheeseburger Eggrolls with Fries"
+  },
+  "11": {
+    "name": "Pastabilities",
+    "cuisine": "Italian",
+    "evidence": "FOUR CHEESE LASAGNA; CHICKEN PARMESAN; HOUSEMADE CHEESE RAVIOLI"
+  },
+  "12": {
+    "name": "Oh My Darling",
+    "cuisine": "Breakfast & Brunch",
+    "evidence": "Classic Benedict, Lemon Ricotta Pancakes, Chicken + Waffles"
+  },
+  "13": {
+    "name": "Lemon Grass",
+    "cuisine": "Thai",
+    "evidence": "PAD THAI; GREEN CURRY; MASSAMAN CURRY TENDERLOIN"
+  },
+  "14": {
+    "name": "Apizza Regionale",
+    "cuisine": "Italian",
+    "evidence": "APIZZA; PANZANELLA SALAD; CHICKEN PARMIGIANA & LINGUINE"
+  },
+  "15": {
+    "name": "The York",
+    "cuisine": "American",
+    "evidence": "The York Burger; Filet Mignon 8oz; Bacon Cheeseburger Mac 'n Cheese"
+  },
+  "16": {
+    "name": "Guadalajara Mexican Restaurant",
+    "cuisine": "Mexican",
+    "evidence": "Tacos Al Pastor; Enchiladas Verdes; Burritos Deluxe"
+  },
+  "17": {
+    "name": "Dakshin Indian Cuisine",
+    "cuisine": "Indian",
+    "evidence": "Chicken Tikka Masala, Samosa Chaat, Plain Naan"
+  },
+  "18": {
+    "name": "Kofta Burger",
+    "cuisine": "American",
+    "evidence": "Kofta Burger; All American; Fried Chicken Burger"
+  },
+  "19": {
+    "name": "Isla Caribbean Cuisine",
+    "cuisine": "Caribbean",
+    "evidence": "Stuffed Mofongo; Tostones; Bacalaitos con Salsa Criolla"
+  },
+  "20": {
+    "name": "LM Social",
+    "cuisine": "Italian",
+    "evidence": "Arancini; Cacio alla roman; Penne Alla Vodka"
+  },
+  "21": {
+    "name": "The Fish Friar",
+    "cuisine": "Seafood",
+    "evidence": "Fish & Chips; The Captain's Platter; Spicy Haddock Bisque"
+  },
+  "24": {
+    "name": "The Sweet Praxis",
+    "cuisine": "Cafe & Bakery",
+    "evidence": "Croissants - Traditional; Donuts - Filled; Pesto Egg & Cheese Sandwich"
+  },
+  "25": {
+    "name": "Water Street Bagel Co.",
+    "cuisine": "Breakfast & Brunch",
+    "evidence": "The ONE EGG Bacon Classic; Nova Salmon; Dozen (Bagels)"
   }
 }

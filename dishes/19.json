@@ -1,0 +1,329 @@
+{
+  "restaurant_id": 19,
+  "restaurant_name": "Isla Caribbean Cuisine",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:22",
+  "dishes": [
+    {
+      "dish_id": "19-1",
+      "restaurant_id": 19,
+      "name": "Sancocho",
+      "description": "Hearty Beef & Root Vegetables Stew",
+      "section": "APPETIZERS",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-2",
+      "restaurant_id": 19,
+      "name": "Crujiente Panza de Cerdo Encebollada",
+      "description": "Crispy Pork Belly over Pickled Onions",
+      "section": "APPETIZERS",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-3",
+      "restaurant_id": 19,
+      "name": "Camarones en Escabeche con Tostones",
+      "description": "Shrimp Escabeche with a curated Pickled Vegetable Salad and Plantains",
+      "section": "APPETIZERS",
+      "price": 15.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-4",
+      "restaurant_id": 19,
+      "name": "Arepas Rellenas de Ropa Vieja & Sour Cream (2)",
+      "description": "Caribbean Style Tacos with Pulled Beef, fresh Cheese and Sour Cream",
+      "section": "APPETIZERS",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "19-5",
+      "restaurant_id": 19,
+      "name": "Chicharrón de Pollo con Salsa Nacional",
+      "description": "Boneless Crispy Chicken Bites with ISLA Sauce",
+      "section": "APPETIZERS",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-6",
+      "restaurant_id": 19,
+      "name": "Bacalaitos con Salsa Criolla (5)",
+      "description": "Salted Codfish Fritters with a Tomato Garlic Creole Sauce",
+      "section": "APPETIZERS",
+      "price": 13.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "19-7",
+      "restaurant_id": 19,
+      "name": "Empanada de Picadillo y Queso (3)",
+      "description": "Ground Beef & Cheese Empanada",
+      "section": "APPETIZERS",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-8",
+      "restaurant_id": 19,
+      "name": "Queso Frito con Salsa de Guayaba",
+      "description": "Fried Cheese tossed with Guava Sauce",
+      "section": "APPETIZERS",
+      "price": 12.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-9",
+      "restaurant_id": 19,
+      "name": "Pinchos de Pollo con Glaseado de Mango y Chile, & Congri",
+      "description": "Chicken Skewers with a Mango–Chile Glaze, served with Congrí (Cuban Black Bean Rice)",
+      "section": "MAIN DISH",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-10",
+      "restaurant_id": 19,
+      "name": "Churrasco Con Chimichurri, Acompañado De Un Majado De Yuca Y Ajo Asado",
+      "description": "Cast Ironed Skirt Steak with a parsley–oregano chimichurri of citrus, garlic, and olive oil, over with roasted-garlic yuca mash",
+      "section": "MAIN DISH",
+      "price": 43.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-11",
+      "restaurant_id": 19,
+      "name": "Sandwich Cubano Con Yuca Frita",
+      "description": "Toasted Cuban sandwich with Roasted Pork, Ham, Swiss Cheese, and a pickle-and-mustard Caribbean-style spread, served with Yuca Fries and Isla sauce",
+      "section": "MAIN DISH",
+      "price": 23.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-12",
+      "restaurant_id": 19,
+      "name": "Piñón Boricua De Plátano Maduro Con Arroz Mamposte",
+      "description": "Puerto Rican Style Lasagna made with Sweet Plantains served over a bed of Puerto Rican Wok Fried Rice (Arroz Mamposteao)",
+      "section": "MAIN DISH",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-13",
+      "restaurant_id": 19,
+      "name": "Calabaza Rostizada, Con Salsa De Recao Y Congri",
+      "description": "Roasted West Indies Pumpkin with a Recao Herb sauce on the side, served with Congri (Cuban Black Bean Rice)",
+      "section": "MAIN DISH",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free  Vegan"
+    },
+    {
+      "dish_id": "19-14",
+      "restaurant_id": 19,
+      "name": "Pollo Guisado Con Mamposteao",
+      "description": "Dominican-Style slow Braised Chicken served with Puerto Rican Wok Fried Rice (Arroz Mamposteao)",
+      "section": "MAIN DISH",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-15",
+      "restaurant_id": 19,
+      "name": "Ensalada Ceasar con Pollo y Crutones de Mofongo",
+      "description": "Chicken Caesar Salad, Parmesan Cheese & Mofongo Croutons",
+      "section": "MAIN DISH",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-16",
+      "restaurant_id": 19,
+      "name": "Dorado sobre Caldo de Chorizo y Almejas",
+      "description": "Mahi Mahi Fish Filet set atop a flavorful Chorizo and Clam Broth, paired with toasted Garlic Bread",
+      "section": "MAIN DISH",
+      "price": 38.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "19-17",
+      "restaurant_id": 19,
+      "name": "Arroz Frito Al Estilo De Luis, Salteado Al Wok",
+      "description": "Acompañado De Plátanos Maduros. Luis-style Fried Rice, wok-tossed with juicy chicken, crispy pork belly, sliced skirt steak, diced ham, and scrambled egg, finished with scallions and a light soy, served with sweet plantains",
+      "section": "MAIN DISH",
+      "price": 39.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-18",
+      "restaurant_id": 19,
+      "name": "Chillo Entero Frito Servido Con Tostones Y Mojo Isleño",
+      "description": "Whole fried Red Snapper with a crispy exterior, served with fresh tostones and a Puerto Rican Mojo Isleño",
+      "section": "MAIN DISH",
+      "price": 49.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-19",
+      "restaurant_id": 19,
+      "name": "Chuleta Kan-kan Crujiente Con Un Mojo De Ajo",
+      "description": "Acompañada De Arroz Mamposteao Y Tostones. Crispy Tomahawk Porkchop finished with a citrus-garlic mojo, served with Puerto Rican mamposteao rice and tostones",
+      "section": "MAIN DISH",
+      "price": 48.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-20",
+      "restaurant_id": 19,
+      "name": "Atún Sellado Al Sartén Con Salsa De Ron Añejo, Sobre Un Majado De Yuca",
+      "description": "Pan-seared Tuna Filet finished with an aged Rum Sauce Drizzle, atop a creamy Roasted-garlic Yuca Mash",
+      "section": "MAIN DISH",
+      "price": 47.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-21",
+      "restaurant_id": 19,
+      "name": "Paella Caribeña De Mariscos Estilo Isla",
+      "description": "Caribbean-style Seafood Paella—lobster, shrimp, squid, and mussels— finished with Isla sofrito",
+      "section": "MAIN DISH",
+      "price": 52.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "19-22",
+      "restaurant_id": 19,
+      "name": "Stuffed Mofongo Of Mashed Green Plantains",
+      "description": "With Garlic And Pork Cracklings.",
+      "section": "MAIN DISH",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-23",
+      "restaurant_id": 19,
+      "name": "Mamposteao",
+      "description": "",
+      "section": "SIDES",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-24",
+      "restaurant_id": 19,
+      "name": "Congri",
+      "description": "",
+      "section": "SIDES",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-25",
+      "restaurant_id": 19,
+      "name": "Yuca Fries",
+      "description": "",
+      "section": "SIDES",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-26",
+      "restaurant_id": 19,
+      "name": "Yuca Mash",
+      "description": "",
+      "section": "SIDES",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-27",
+      "restaurant_id": 19,
+      "name": "Tostones",
+      "description": "",
+      "section": "SIDES",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-28",
+      "restaurant_id": 19,
+      "name": "Amarillos",
+      "description": "",
+      "section": "SIDES",
+      "price": 6.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-29",
+      "restaurant_id": 19,
+      "name": "Side Salad With Cheese And Sweet Plantains",
+      "description": "",
+      "section": "SIDES",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-30",
+      "restaurant_id": 19,
+      "name": "Flan De Queso",
+      "description": "Cheese Caramel Custard Sauté Bananas",
+      "section": "DESSERT",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-31",
+      "restaurant_id": 19,
+      "name": "Tembleque",
+      "description": "Puerto Rican Coconut Pudding with Cinnamon",
+      "section": "DESSERT",
+      "price": 8.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    },
+    {
+      "dish_id": "19-32",
+      "restaurant_id": 19,
+      "name": "Mousse De Chocolate Con Salsa De Parcha",
+      "description": "Chocolate Mousse with Passion Fruit Sauce",
+      "section": "DESSERT",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": "Gluten Free"
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,569 @@
+{
+  "restaurant_id": 13,
+  "restaurant_name": "Lemon Grass",
+  "model": "gpt-5-mini",
+  "extracted_at": "2026-12-06 14:17",
+  "dishes": [
+    {
+      "dish_id": "13-1",
+      "restaurant_id": 13,
+      "name": "SEAFOOD TOWER",
+      "description": "Seasonal Oysters, Shrimp Cocktail, Green Lipped Mussel\nceviche, Tuna tataki, Whole Lobster.\nServes 2-4 guests",
+      "section": "BY THE GLASS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-2",
+      "restaurant_id": 13,
+      "name": "FRESH OYSTERS (CHANGES DAILY)",
+      "description": "Crisp shallot, Sriracha hot sauce.",
+      "section": "BY THE GLASS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-3",
+      "restaurant_id": 13,
+      "name": "SHRIMP OR 8OZ LOBSTER TAIL COCKTAIL",
+      "description": "Coctail sauce, lemon.",
+      "section": "BY THE GLASS",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-4",
+      "restaurant_id": 13,
+      "name": "SHRIMP DUMPLINGS **",
+      "description": "Sauce of crisp garlic, sesame oil, black bean puree. Balsamic\nreduction, chives, chili dark soy vinaigrette.",
+      "section": "BY THE GLASS",
+      "price": 21.0,
+      "price_known": true,
+      "dietary_text": "**"
+    },
+    {
+      "dish_id": "13-5",
+      "restaurant_id": 13,
+      "name": "VEGAN DUMPLINGS 🏵V",
+      "description": "Garlic, cashew nuts, onion, brown tofu, palm sugar.",
+      "section": "BY THE GLASS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": "🏵V"
+    },
+    {
+      "dish_id": "13-6",
+      "restaurant_id": 13,
+      "name": "TUNA TATAKI",
+      "description": "Quick seared, 7 Japanese spices, cucumber filet, mirin orange\nvinaigrette. (Not GF!)",
+      "section": "BY THE GLASS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-7",
+      "restaurant_id": 13,
+      "name": "KANPACHI SASHIMI",
+      "description": "Fresh from Kailua-Kona, HI.",
+      "section": "BY THE GLASS",
+      "price": 28.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-8",
+      "restaurant_id": 13,
+      "name": "TUNA TARTARE",
+      "description": "Roughly minced Yellow Fin Tuna, Soba wheat noodles,\nshredded young cucumber, pickled ginger, seaweed salad,\nspicy sesame and herb sauce. (Not GF!)",
+      "section": "BY THE GLASS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-9",
+      "restaurant_id": 13,
+      "name": "COCO SHRIMP **",
+      "description": "Sweet coconut flake encrusted shrimp, flash fried, chili\ntamarind sauce.",
+      "section": "BY THE GLASS",
+      "price": 22.0,
+      "price_known": true,
+      "dietary_text": "**"
+    },
+    {
+      "dish_id": "13-10",
+      "restaurant_id": 13,
+      "name": "FRIED CHIVE CAKES 🏵V",
+      "description": "Steamed chive, triple flours (rice, glutenous, tapioca), sesame\noil, concentrate vegetable stock. Sauce of soy, fermented chili.",
+      "section": "BY THE GLASS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": "🏵V"
+    },
+    {
+      "dish_id": "13-11",
+      "restaurant_id": 13,
+      "name": "SALMON SASHIMI",
+      "description": "Fresh Norwegian King Salmon.",
+      "section": "BY THE GLASS",
+      "price": 28.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-12",
+      "restaurant_id": 13,
+      "name": "GRILLED EGGPLANT 🏵V GF",
+      "description": "Grilled baby eggplant, roasted pepper. Served cold.",
+      "section": "BY THE GLASS",
+      "price": 19.0,
+      "price_known": true,
+      "dietary_text": "🏵V GF"
+    },
+    {
+      "dish_id": "13-13",
+      "restaurant_id": 13,
+      "name": "CHICKEN SATAY",
+      "description": "Marinated chicken with lemongrass, galangal, turmeric,\nMadras curry, and sweet cream. Served with peanut sauce\nand cucumber ajad.",
+      "section": "BY THE GLASS",
+      "price": 20.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-14",
+      "restaurant_id": 13,
+      "name": "SEAFOOD COCKTAIL & RAW",
+      "description": "Most can be made GF with Tamari instead of soy sauce.\n🏵VEGETARIAN | V VEGAN",
+      "section": "SEAFOOD COCKTAIL & RAW",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-15",
+      "restaurant_id": 13,
+      "name": "CLASSIC APPETIZERS",
+      "description": "",
+      "section": "CLASSIC APPETIZERS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-16",
+      "restaurant_id": 13,
+      "name": "STEAKHOUSE WEDGE SALAD GF",
+      "description": "Heart of petit romaine, heirlom tomato, red onion, bacon,\ncreamy crumbly blue dressing.",
+      "section": "SALADS & SOUP",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": "GF"
+    },
+    {
+      "dish_id": "13-17",
+      "restaurant_id": 13,
+      "name": "HOUSE SALAD 🏵V",
+      "description": "House mixed green lettuce, field greens, sliced onion, grape\ntomato, cucumber. Choice of balsamic or peanut dressing.",
+      "section": "SALADS & SOUP",
+      "price": 10.0,
+      "price_known": true,
+      "dietary_text": "🏵V"
+    },
+    {
+      "dish_id": "13-18",
+      "restaurant_id": 13,
+      "name": "HOUSE SPRING ROLLS",
+      "description": "Shrimp, pork, crab, woodear mushrooms, bean threads\nwrapped and fried. With sweet carrot sauce.",
+      "section": "CLASSIC APPETIZERS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-19",
+      "restaurant_id": 13,
+      "name": "ASIAN PEAR & GOAT CHEESE SALAD 🏵",
+      "description": "Arugula, frisee, beets, lettuce, candied walnuts, goji berries,\nzibibblo, honey vinaigrette.",
+      "section": "CLASSIC APPETIZERS",
+      "price": 17.0,
+      "price_known": true,
+      "dietary_text": "🏵"
+    },
+    {
+      "dish_id": "13-20",
+      "restaurant_id": 13,
+      "name": "SAI OUA **",
+      "description": "Northern Thai style housemade ground filet of beef with\nrendered A5 wagyu fat sausage, galangal, kaffir lime leaf,\ngarlic, chili, tumeric, other spices. Baby romaine and roasted\nsesame dressing.",
+      "section": "CLASSIC APPETIZERS",
+      "price": 24.0,
+      "price_known": true,
+      "dietary_text": "**"
+    },
+    {
+      "dish_id": "13-21",
+      "restaurant_id": 13,
+      "name": "KING ROLL (FRESH CRAB SPRING ROLL) FOR 2",
+      "description": "Crab meat,shreded baby English cucumber, marinated tofu,\nsprouts, Thai sausage wrapped in French sesame crepe.\nBrown tamarind, mustard vinaigrette.",
+      "section": "CLASSIC APPETIZERS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-22",
+      "restaurant_id": 13,
+      "name": "STEAKY BACON",
+      "description": "Pork belly roasted and braised with all-spice & herbs. Chili\nand fresh garlic vinaigrette. Sweet buns.",
+      "section": "CLASSIC APPETIZERS",
+      "price": 18.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-23",
+      "restaurant_id": 13,
+      "name": "SOUP OF THE DAY",
+      "description": "Please inquire with your server.",
+      "section": "CLASSIC APPETIZERS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-24",
+      "restaurant_id": 13,
+      "name": "TOMAHAWK",
+      "description": "45-50oz. Product of USA, this is the type of bone-in Choice\nribeye steak. Only served medium, medium-rare or rare.",
+      "section": "STEAKS | CHOPS",
+      "price": 120.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-25",
+      "restaurant_id": 13,
+      "name": "PAD THAI 🏵 GF",
+      "description": "Rice noodle, egg, peanut, sprouts, chives, tamarind sauce. Filet\nmignon and fish not available.",
+      "section": "CLASSIC ENTREES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "🏵 GF"
+    },
+    {
+      "dish_id": "13-26",
+      "restaurant_id": 13,
+      "name": "SAUTÉED FOREST MUSHROOMS 🏵 GF",
+      "description": "Forest mushrooms, baby bok choy, sausage (optional)",
+      "section": "CLASSIC ENTREES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "🏵 GF"
+    },
+    {
+      "dish_id": "13-27",
+      "restaurant_id": 13,
+      "name": "PRIEW WAN 🏵V",
+      "description": "",
+      "section": "CLASSIC ENTREES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "🏵V"
+    },
+    {
+      "dish_id": "13-28",
+      "restaurant_id": 13,
+      "name": "MASSAMAN CURRY TENDERLOIN GF",
+      "description": "Slowly braised beef tenderloin, pearl onions, potatoes,\ncashews with spices. Contains peanut in the curry.",
+      "section": "SPECIALTY CURRIES",
+      "price": 42.0,
+      "price_known": true,
+      "dietary_text": "GF"
+    },
+    {
+      "dish_id": "13-29",
+      "restaurant_id": 13,
+      "name": "CHILI TAMARIND ** GF",
+      "description": "3 chilis, fresh garlic, rice wine vinegar, baby bok choy. Available\nwith tofu, paneer, shrimp, scallop, lobster, fish of the day,\nseafood combo.",
+      "section": "SPECIALTY CURRIES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "** GF"
+    },
+    {
+      "dish_id": "13-30",
+      "restaurant_id": 13,
+      "name": "HIMALAYAN MANGO 🏵",
+      "description": "Sautéed garlic, ginger, cashew nuts, green & white onion, dried\nred pepper (optional), rice wine, brown bean sauce. Available\nwith tofu, chicken, shrimp.",
+      "section": "SPECIALTY CURRIES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "🏵"
+    },
+    {
+      "dish_id": "13-31",
+      "restaurant_id": 13,
+      "name": "PANANG CURRY SHORT RIB ** GF",
+      "description": "Certified Angus Beef short rib slowly braised with coconut, 44\nfresh herbs and Panang curry. Lychee, cashews, cinnamon\nbasil, Thai chili. Contains peanut in the curry.",
+      "section": "SPECIALTY CURRIES",
+      "price": 44.0,
+      "price_known": true,
+      "dietary_text": "** GF"
+    },
+    {
+      "dish_id": "13-32",
+      "restaurant_id": 13,
+      "name": "SWEET TAMARIND",
+      "description": "Wild mushroom, green onion, fried garlic, shallot & cilantro\nsprigs, baby bok choy. Available with tofu, paneer, shrimp,\nscallop, lobster, fish of the day, seafood combo.",
+      "section": "SPECIALTY CURRIES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-33",
+      "restaurant_id": 13,
+      "name": "PRIG POW GF **",
+      "description": "Double roasted chili with lemongrass, garlic, shallots. Finished\nwith cinnamon basil and long hot Italian peppers.",
+      "section": "SPECIALTY CURRIES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "GF **"
+    },
+    {
+      "dish_id": "13-34",
+      "restaurant_id": 13,
+      "name": "GREEN CURRY ** GF",
+      "description": "Cinnamon basil and Thai Chili.",
+      "section": "SPECIALTY CURRIES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "** GF"
+    },
+    {
+      "dish_id": "13-35",
+      "restaurant_id": 13,
+      "name": "BUTTER CHICKEN **",
+      "description": "Marinade chicken in yogurt, Masala spice, tomato curry.",
+      "section": "SPECIALTY CURRIES",
+      "price": 38.0,
+      "price_known": true,
+      "dietary_text": "**"
+    },
+    {
+      "dish_id": "13-36",
+      "restaurant_id": 13,
+      "name": "ROASTED DUCK",
+      "description": "Orange tamarind sauce, baby bok choy. Recipient of the\nAward for the best recipe in the Northeast.",
+      "section": "CLASSIC ENTREES",
+      "price": 43.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-37",
+      "restaurant_id": 13,
+      "name": "CLASSIC ENTREES",
+      "description": "Tofu 33 🏵V | Paneer 36 🏵\nChicken 36 | Sliced Beef Tenderloin 40\nShrimp 40 | Seafood Combo MP | 12oz Lobster Tail 58",
+      "section": "CLASSIC ENTREES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-38",
+      "restaurant_id": 13,
+      "name": "RACK OF LAMB WITH RED CURRY ** GF",
+      "description": "14-16 oz. Served medium rare to medium. Japanese eggplant,\ncinnamon basil, chili pepper.",
+      "section": "SPECIALTY CURRIES",
+      "price": 56.0,
+      "price_known": true,
+      "dietary_text": "** GF"
+    },
+    {
+      "dish_id": "13-39",
+      "restaurant_id": 13,
+      "name": "GREEN CURRY SLICED BEEF TENDERLON ** GF",
+      "description": "Sliced filet mignon, cinnamon basil, chili pepper.",
+      "section": "SPECIALTY CURRIES",
+      "price": 40.0,
+      "price_known": true,
+      "dietary_text": "** GF"
+    },
+    {
+      "dish_id": "13-40",
+      "restaurant_id": 13,
+      "name": "RED CURRY ** GF",
+      "description": "Cinnamon basil, Japanese eggplant, and Thai Chili.\nBeef tenderloin and chicken not available.",
+      "section": "SPECIALTY CURRIES",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": "** GF"
+    },
+    {
+      "dish_id": "13-41",
+      "restaurant_id": 13,
+      "name": "PRIME NEW YORK STRIP",
+      "description": "16-18oz. Product of USA. Certified Angus Beef Prime Grade\nwhich is the highest grade in the US. Only top 3% of beef\nqualifies. Rich, tender, juicy, flavorful.",
+      "section": "STEAKS | CHOPS",
+      "price": 65.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-42",
+      "restaurant_id": 13,
+      "name": "FILET MIGNON",
+      "description": "8oz. Product of USA. USDA Choice. One of the leanest cut on\nthe menu.",
+      "section": "STEAKS | CHOPS",
+      "price": 68.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-43",
+      "restaurant_id": 13,
+      "name": "SURF ‘N TURF",
+      "description": "Create your own steak of choice and add on a whole\nlobster tail.",
+      "section": "STEAKS | CHOPS",
+      "price": 0.0,
+      "price_known": false,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-44",
+      "restaurant_id": 13,
+      "name": "BANGKOK BEEF **",
+      "description": "12-14 oz sliced ribeye. Flash marinated in molasses and pear\npuree. Quickly seared. Served with cellophane noodles,\nseasonal vegetables and wild mushrooms. Red bean, fresh\ngarlic and sesame sauce.",
+      "section": "STEAKS | CHOPS",
+      "price": 45.0,
+      "price_known": true,
+      "dietary_text": "**"
+    },
+    {
+      "dish_id": "13-45",
+      "restaurant_id": 13,
+      "name": "RACK OF LAMB",
+      "description": "14-16oz. New Zealand, grass-fed lamb, known for its\ntenderness, lean and robust flavor.\nServed medium to medium-rare.",
+      "section": "CLASSIC CURRIES",
+      "price": 56.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-46",
+      "restaurant_id": 13,
+      "name": "BRAISED SHORT RIBS",
+      "description": "Certified Angus Beef, red wine, fresh herbs, root\nvegetables, roasted garlic, green peppercorn. Served\nwith toasted garlic baguette.",
+      "section": "CLASSIC CURRIES",
+      "price": 44.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-47",
+      "restaurant_id": 13,
+      "name": "SALMON",
+      "description": "North Atlantic. Rich, buttery and firm. Served with\nButter-Lemon sauce, mashed potato and vegetable of\nthe day.",
+      "section": "CLASSIC CURRIES",
+      "price": 45.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-48",
+      "restaurant_id": 13,
+      "name": "SWORDFISH",
+      "description": "North Atlantic, young, line-caught, day-boat. Served with\nButter-Lemon sauce, mashed potato and vegetable of\nthe day.",
+      "section": "CLASSIC CURRIES",
+      "price": 40.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-49",
+      "restaurant_id": 13,
+      "name": "LOBSTER",
+      "description": "A whole (12oz) lobster tail. Broiled. Served with drawn\nbutter or Butter-Lemon sauce.",
+      "section": "SAUCE OPTIONS",
+      "price": 54.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-50",
+      "restaurant_id": 13,
+      "name": "MUSHROOMS",
+      "description": "A variety of mushrooms, clarified butter, herbs.",
+      "section": "SIDES & ADD ONS",
+      "price": 16.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-51",
+      "restaurant_id": 13,
+      "name": "FRENCH FRIES",
+      "description": "Idaho potato, standard medium-thin cut.",
+      "section": "SIDES & ADD ONS",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-52",
+      "restaurant_id": 13,
+      "name": "MASHED POTATO",
+      "description": "Yukon Gold potato, housemade with butter and cream.\nLight and fluffy",
+      "section": "SIDES & ADD ONS",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-53",
+      "restaurant_id": 13,
+      "name": "VEGETABLE OF THE DAY",
+      "description": "",
+      "section": "SIDES & ADD ONS",
+      "price": 9.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-54",
+      "restaurant_id": 13,
+      "name": "LOBSTER",
+      "description": "A whole (12oz) lobster tail. Broiled. Served with Butter-Lemon\nsauce, mashed potato or fries. Vegetable of the day.",
+      "section": "BISTRO | SEAFOOD",
+      "price": 58.0,
+      "price_known": true,
+      "dietary_text": ""
+    },
+    {
+      "dish_id": "13-55",
+      "restaurant_id": 13,
+      "name": "CHICKEN MALAI KOFTA **",
+      "description": "Minced chicken with herbs and spices, onion, garlic, ginger,\nroasted cumin seeds. Indian spiced-tomato curry.",
+      "section": "BISTRO | SEAFOOD",
+      "price": 38.0,
+      "price_known": true,
+      "dietary_text": "**"
+    },
+    {
+      "dish_id": "13-56",
+      "restaurant_id": 13,
+      "name": "AMERICAN WAGYU",
+      "description": "12-14oz New York Strip. Snake River Farm, CA. Certified Gold\nLabel. Deeply marbled, Complex and rich flavor.\nMedium rare recommended.",
+      "section": "BISTRO | SEAFOOD",
+      "price": 88.0,
+      "price_known": true,
+      "dietary_text": ""
+    }
+  ],
+  "rejected": []
+}
