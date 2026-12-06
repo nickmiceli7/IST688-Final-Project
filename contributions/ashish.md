@@ -1,6 +1,6 @@
 # Ashish Chaudhary: Part C (Live Checks: Checker and Auditor)
 
-**Status as of Nov 22, 2026:** all Part C code is written and passes 43 offline tests (fakes for Google, the county data and web pages). Inspections and action links work on real data. The Google Places part is plug-and-play: it hasn't run against Google yet (no key), and it starts working as soon as `GOOGLE_PLACES_API_KEY` is set, with no code changes or extra steps. Until then, every restaurant is kept as "not verified" with a phone link. Code is on branch `part-c-checker`: `check_candidates.py`, `places.py`, `resolve_place_ids.py`, `timecheck.py`, `action_links.py`, `statements.py`, `inspections.py`, `audit.py`, `checker_tool.py`, `matching.py`, `tests/test_checker.py`.
+**Status as of Dec 6, 2026:** all Part C code is merged to main (PRs #1 and #2) and passes 43 offline tests. Code: check_candidates.py, places.py, resolve_place_ids.py, timecheck.py, action_links.py, statements.py, inspections.py, audit.py, checker_tool.py, matching.py, tests/test_checker.py.
 
 ## Completed
 - `check_place(restaurant_id)`: reads Google Places (New) Place Details live with a small field mask (status, hours, dine-in, takeout, delivery, reservable, phone, website, Maps link). Results are cached in memory for 30 minutes. Nothing from Google is written to disk
@@ -16,11 +16,8 @@
 - The Auditor (`audit.py`): flags missing place IDs, Google statuses other than OPERATIONAL, changed menu pages, user reports, and one item to compare the list with the current Downtown guide. Writes `audit/audit_list_<date>.csv`; verifications go to an append-only `audit/audit_log.csv`
 - LangChain `StructuredTool` wrapper (`checker_tool.py`) so the Host can call the Checker as a tool
 
-## Not done yet (planned by Dec 6)
-- Google key: once it's set, run `python places.py --first10` (the milestone demo). Then, to store reviewed IDs: `python resolve_place_ids.py`, review `place_ids.csv`, `python resolve_place_ids.py --strip`
-- Fill and verify `action_links.csv` (reservation and delivery links are blank; the 10 prefilled ordering pages are not yet verified)
-- Review Dakshin (17): no county inspection record, and **Mr. Pho** was inspected at its address (216 Walton) on Nov 3. It may have closed
-- The audit run and its log (listed under Part A in the plan; the Auditor is ready for it)
+## Not done yet
+- Nothing open on Part C's side. The audit run and the Dakshin check belong to Part A (see "Needs from teammates").
 
 ## Changes from the Nov 15 plan
 - Inspections come from the **Onondaga County Restaurant Inspections** dataset (`tbxv-5tbd` on health.data.ny.gov), because the county does its own inspections. The same 1,924 Onondaga records also appear in the statewide set (`cnih-y5dw`)
