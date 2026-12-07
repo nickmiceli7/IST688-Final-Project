@@ -2,3 +2,5 @@ streamlit
 requests
 pandas
 tzdata
+openai
+chromadb==1.5.9
