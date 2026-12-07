@@ -1,6 +1,6 @@
 # Ashish Chaudhary: Part C (Live Checks: Checker and Auditor)
 
-**Status as of Nov 22, 2026:** all Part C code is written and passes 43 offline tests (fakes for Google, the county data and web pages). Inspections and action links work on real data. The Google Places part is plug-and-play: it hasn't run against Google yet (no key), and it starts working as soon as `GOOGLE_PLACES_API_KEY` is set, with no code changes or extra steps. Until then, every restaurant is kept as "not verified" with a phone link. Code is on branch `part-c-checker`: `check_candidates.py`, `places.py`, `resolve_place_ids.py`, `timecheck.py`, `action_links.py`, `statements.py`, `inspections.py`, `audit.py`, `checker_tool.py`, `matching.py`, `tests/test_checker.py`.
+**Status as of Dec 6, 2026:** all Part C code is merged to main (PRs #1 and #2) and passes 43 offline tests. Code: check_candidates.py, places.py, resolve_place_ids.py, timecheck.py, action_links.py, statements.py, inspections.py, audit.py, checker_tool.py, matching.py, tests/test_checker.py.
 
 ## Completed
 - `check_place(restaurant_id)`: reads Google Places (New) Place Details live with a small field mask (status, hours, dine-in, takeout, delivery, reservable, phone, website, Maps link). Results are cached in memory for 30 minutes. Nothing from Google is written to disk
@@ -10,17 +10,14 @@
   - Always checks business status. Checks hours only when "when" gives a day and time. Checks dine-in, takeout or delivery based on the mode
   - When Google doesn't say (None), the restaurant is never removed; it is kept with a note. When the Google call fails, the restaurant is kept with `verified: False`, so an outage can't empty the results
   - Reads "Friday 7 PM", "Fri 7pm", "tonight 8", "tomorrow at noon", "now", "Saturday 19:00" and blank. Handles hours that run past midnight. Uses Google's holiday-aware hours for the next 6 days (Thanksgiving week matters)
-- Action links: one per restaurant from `action_links.csv` (our own file). Reservation page, website (if Google says reservable) or phone for dine-in; the restaurant's own ordering page first for pickup; delivery link for delivery. 10 ordering pages prefilled from A's menu URLs
+- Action links: one per restaurant from `action_links.csv` (our own file). Reservation page, website (if Google says reservable) or phone for dine-in; the restaurant's own ordering page first for pickup; delivery link for delivery. Updated Dec 6 from Part A's ordering notes: 14 restaurants link to their own ordering page, Three Lives has a delivery link only, and the rest fall back to their phone number (Lemon Grass, Apizza and Pastabilities take phone orders only)
 - Allergy, source and inspection statements in `statements.py`, shown verbatim. A test scans every Part C string and fails if any describes a dish as risk-free
 - `get_inspection(restaurant_id)`: date of the last county inspection, the violations as the county wrote them, the critical count the county labels, and a link to the record. No score or grade. 24 of 25 restaurants matched in `inspection_ids.csv`
 - The Auditor (`audit.py`): flags missing place IDs, Google statuses other than OPERATIONAL, changed menu pages, user reports, and one item to compare the list with the current Downtown guide. Writes `audit/audit_list_<date>.csv`; verifications go to an append-only `audit/audit_log.csv`
 - LangChain `StructuredTool` wrapper (`checker_tool.py`) so the Host can call the Checker as a tool
 
-## Not done yet (planned by Dec 6)
-- Google key: once it's set, run `python places.py --first10` (the milestone demo). Then, to store reviewed IDs: `python resolve_place_ids.py`, review `place_ids.csv`, `python resolve_place_ids.py --strip`
-- Fill and verify `action_links.csv` (reservation and delivery links are blank; the 10 prefilled ordering pages are not yet verified)
-- Review Dakshin (17): no county inspection record, and **Mr. Pho** was inspected at its address (216 Walton) on Nov 3. It may have closed
-- The audit run and its log (listed under Part A in the plan; the Auditor is ready for it)
+## Not done yet
+- Nothing open on Part C's side. The audit run and the Dakshin check belong to Part A (see "Needs from teammates").
 
 ## Changes from the Nov 15 plan
 - Inspections come from the **Onondaga County Restaurant Inspections** dataset (`tbxv-5tbd` on health.data.ny.gov), because the county does its own inspections. The same 1,924 Onondaga records also appear in the statewide set (`cnih-y5dw`)
@@ -69,6 +66,6 @@ def build_reply(request: dict) -> str:
 
 ## Needs from teammates
 - **Abhishek (D):** the current `build_reply` uses keys `dish`, `price`, `hours`, `link` that B's real output doesn't have (see the snippet above). Please also replace the line "No dish is guaranteed safe." with `allergy_note`: the ethics rules say never to call a dish safe, even in the negative. For the report link, reports go in `reports.csv` (`restaurant_id, reported_on, text`) and the Auditor picks them up
-- **Part A:** check Dakshin (above). Three Lives and Margaritas show "closed every day" on Toast, which is likely paused online ordering; please verify their pickup links in `action_links.csv`. The audit run: `python audit.py`, then log each check with `python audit.py --record <id> "<finding>" "<action>" --by <name>`
-- **Part E:** add `GOOGLE_PLACES_API_KEY` to the Streamlit secrets. `requirements.txt` still lacks B's packages (chromadb, openai). Note: `.gitignore` was missing a newline (`.streamlit/secrets.toml.DS_Store`), so `secrets.toml` was **not** ignored. It's fixed, and it now also covers `.env*`, virtual environments and editor files. The fix is in this branch and in a small separate PR that can merge first. No keys were found in the git history
+- **Part A:** check Dakshin (17): it has no county inspection record, and Mr. Pho was inspected at its address. The audit run: `python audit.py`, then log each check with `python audit.py --record <id> "<finding>" "<action>" --by <name>`
+- **Part E:** `requirements.txt` still lacks B's packages (chromadb, openai). Keep `GOOGLE_PLACES_API_KEY` in the Streamlit secrets, not in GitHub. The `.gitignore` fix (secrets.toml was not being ignored) is merged, and no keys were found in the git history
 - **Everyone:** Google key setup: in Google Cloud, enable **Places API (New)**, create a key restricted to that API, and set it as `GOOGLE_PLACES_API_KEY`. The dine-in, takeout, delivery and reservable fields put Place Details in a higher billing tier with a smaller free monthly allowance, so the 30-minute cache matters
